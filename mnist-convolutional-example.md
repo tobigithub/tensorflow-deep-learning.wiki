@@ -29,10 +29,6 @@ Validation error: 84.6%
 
 ...
 
-Epoch 9.66
-Minibatch loss: 1.606, learning rate: 0.006302
-Minibatch error: 0.0%
-Validation error: 0.8%
 Epoch 9.77
 Minibatch loss: 1.596, learning rate: 0.006302
 Minibatch error: 0.0%
