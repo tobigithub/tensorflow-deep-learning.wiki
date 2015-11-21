@@ -7,7 +7,7 @@ Benchmarks can be geared towards accuracy, standard deviations/errors, memory co
 ----
 
 ### cifar10
-This collection of tensorflow cifar10 performance covers GPU and CPU performances from November 2015, sources are added below. 
+This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn/index.md) performance covers GPU and CPU performances from November 2015, sources are added below. 
 
 | Num | Platform              | examples/sec | sec/batch | comment           |
 |-----|-----------------------|--------------|-----------|-------------------|
