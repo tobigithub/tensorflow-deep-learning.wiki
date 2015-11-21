@@ -18,6 +18,24 @@ Recommended installation of tensorflow under WINDOWS:
 
 **LINUX and UBUNTU installation**
 
+0) Make directory tensorflow
+1) Download and save https://bootstrap.pypa.io/get-pip.py
+2) sudo python2.7 get-pip.py
+3) sudo python2.7 -m pip install https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.5.0-cp27-none-linux_x86_64.whl
+4) call python
+5) copy/paste first tensorflow program
+
+````
+# Hello World in TensorFlow
+import tensorflow as tf
+hello = tf.constant('Hello, TensorFlow!')
+sess = tf.Session()
+print sess.run(hello)
+# END
+````
+
+
+
 
 ---
 
