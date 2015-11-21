@@ -14,4 +14,8 @@ LINKS:
 
 [ConvNet Benchmarks] (https://github.com/soumith/convnet-benchmarks/blob/master/README.md) - benchmarking convolutional neural network implementations such as Narvana or caffe
 
-[Pick a DL algo](http://venturebeat.com/2015/11/14/deep-learning-frameworks/) - deep learning frameworks surveyed by VentureBeat
+[Pick a DL algorithm](http://venturebeat.com/2015/11/14/deep-learning-frameworks/) - deep learning frameworks surveyed by VentureBeat
+
+[Samsung Veles](https://velesnet.ml/benchmarks/) - Benchmarks for Samsung Veles deep learning
+
+
