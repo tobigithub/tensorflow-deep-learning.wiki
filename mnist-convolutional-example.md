@@ -46,7 +46,7 @@ Test error: 0.8%
 
 real	34m16.645s
 user	104m20.376s
-sys	33m22.867s
+sys     33m22.867s
 vm@ubuntu:~/tensorflow$ 
 
 ```
