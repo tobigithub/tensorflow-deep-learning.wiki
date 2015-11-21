@@ -26,6 +26,28 @@ Epoch 0.00
 Minibatch loss: 12.054, learning rate: 0.010000
 Minibatch error: 90.6%
 Validation error: 84.6%
+
+...
+
+Epoch 9.66
+Minibatch loss: 1.606, learning rate: 0.006302
+Minibatch error: 0.0%
+Validation error: 0.8%
+Epoch 9.77
+Minibatch loss: 1.596, learning rate: 0.006302
+Minibatch error: 0.0%
+Validation error: 0.9%
+Epoch 9.89
+Minibatch loss: 1.602, learning rate: 0.006302
+Minibatch error: 0.0%
+Validation error: 0.9%
+Test error: 0.8%
+
+real	34m16.645s
+user	104m20.376s
+sys	33m22.867s
+vm@ubuntu:~/tensorflow$ 
+
 ```
 
 ----
