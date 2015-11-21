@@ -33,5 +33,8 @@ Validation error: 84.6%
 **Links**
 
 [MNIST data set](http://yann.lecun.com/exdb/mnist/) - THE MNIST DATABASE of handwritten digits
+
 [LeNet 5 NN](http://yann.lecun.com/exdb/lenet/) - Short explanation of a LeNet 5 neural network
+
 [convolutional.py](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/mnist/convolutional.py) - The above discussed example hosted at Google Git
+
