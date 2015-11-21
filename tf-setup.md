@@ -16,7 +16,7 @@ Recommended installation of tensorflow under WINDOWS:
 
 ---
 
-**LINUX and UBUNTU installation**
+### **LINUX and UBUNTU installation**
 
 This installation setup works for UBUNTU. I tried CentOS but failed with yum, not sure why. Anyway, UBUNTU works fine. It is important to use the older Python 2.7 and **not Python 3.4** or others. Also if the PIP package manager is not installed yet it needs to be downloaded and installed. The installation requires root or sudo. 
 
@@ -43,7 +43,7 @@ print sess.run(hello)
 
 ---
 
-**MacOSX installation**
+### **MacOSX installation**
 
 That works, I have seen it. 
 
@@ -54,13 +54,13 @@ $ pip install https://storage.googleapis.com/tensorflow/mac/tensorflow-0.5.0-py2
 
 ---
 
-**Other issues** 
+### **Other issues** 
 
 Currently (Nov 2015) tensorflow depends on Python 2.7 and Bazel (make environment from Google) and pip (python package manager tool) and CUDA (NVIDIA GPU library). That means platforms that utilized Python 3.1 or OSs that have no binaries for Bazel or computers with AMD chips and GPUs are doomed. In principle. 
 
 ----
 
-**LINKS**
+### **LINKS**
 
 [tf install](http://tensorflow.org/get_started/os_setup.md) - TensorFlow installation instructions from Google.
 
