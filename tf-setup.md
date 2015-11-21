@@ -18,11 +18,18 @@ Recommended installation of tensorflow under WINDOWS:
 
 **LINUX and UBUNTU installation**
 
+This installation setup works for UBUNTU. I tried CentOS but failed with yum, not sure why. Anyway, UBUNTU works fine.
+
 0) Make directory tensorflow
+
 1) Download and save https://bootstrap.pypa.io/get-pip.py
+
 2) sudo python2.7 get-pip.py
+
 3) sudo python2.7 -m pip install https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.5.0-cp27-none-linux_x86_64.whl
+
 4) call python
+
 5) copy/paste first tensorflow program
 
 ````
