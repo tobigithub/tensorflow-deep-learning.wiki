@@ -8,7 +8,7 @@ The mnist/convolutional.py example is directly taken from the tensorflow/models/
 
 ````
 
-Then we can change to the tensorflow directory and call 
+Then we can change to the tensorflow directory and call   
 **python tensorflow/models/image/mnist/convolutional.py**
 
 ````
