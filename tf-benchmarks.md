@@ -7,13 +7,13 @@ Benchmarks can be geared towards accuracy, standard deviations/errors, memory co
 ----
 
 ### cifar10
-This collection of tensorflow cifar10 performance covers GPU and CPU performances from Nov 2015.
+This collection of tensorflow cifar10 performance covers GPU and CPU performances from November 2015, sources are added below. 
 
 | Num | Platform              | examples/sec | sec/batch | comment           |
 |-----|-----------------------|--------------|-----------|-------------------|
-| 1   | Xeon E5-2670 +1 GPU   |              |           | Amazon g2.2xlarge |
-| 2   | Xeon E5-2670 + 4 GPUs |              |           |                   |
-| 3   |                       |              |           |                   |
+| 1   | Xeon E5-2670 +1 GPU   | 325.2        |  0.394    | Amazon g2.2xlarge |
+| 2   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge |
+| 3   | Tesla K40             | 350.0        |  0.250    |                   |
 | 4   |                       |              |           |                   |
 | 5   |                       |              |           |                   |
 
