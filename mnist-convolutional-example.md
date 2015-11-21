@@ -1,4 +1,4 @@
-The mnist/convolutional.py example is directly taken from the tensorflow/models/image example folder. It will train a neural net based on the NIST handwriting data set. After the installation or download of the tensorflow repository a new subdirectory with the name **data** will be created. This is were four files will be installed.
+The mnist/convolutional.py example is directly taken from the tensorflow/models/image example folder. It will train a neural net based on the NIST handwriting data set. After the installation or download of the tensorflow repository a new subdirectory with the name **data** will be created. This is were four files will be installed. The data is taken from [http://yann.lecun.com/exdb/mnist/](http://yann.lecun.com/exdb/mnist/) which also nicely explains the details behind this data set.
 
 ````
 -rw-r--r-- 1 vm vm 1648877 Nov 20 18:59 t10k-images-idx3-ubyte.gz
