@@ -30,6 +30,6 @@ Validation error: 84.6%
 
 **Links**
 
-[]() - text  
+[MNIST data set](http://yann.lecun.com/exdb/mnist/) - THE MNIST DATABASE of handwritten digits
 []() - text  
 []() - text  
