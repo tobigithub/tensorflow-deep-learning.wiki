@@ -7,4 +7,4 @@ The tensorflow-deep-learning WIKI discusses examples and issues around Google's 
 *  tensorflow [cifar10 example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/cifar10-example)
 *  tensorflow [Benchmarks] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks)
 *  tensorflow [Data-scientists] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/)
-*  tensorflow [Links & Blogs] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/)
+*  tensorflow [Links & Blogs] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-links-blogs)
