@@ -25,3 +25,11 @@ Minibatch loss: 12.054, learning rate: 0.010000
 Minibatch error: 90.6%
 Validation error: 84.6%
 ```
+
+----
+
+**Links**
+
+[]() - text
+[]() - text
+[]() - text
