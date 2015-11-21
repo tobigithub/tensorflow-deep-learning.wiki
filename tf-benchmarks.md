@@ -13,8 +13,8 @@ This collection of tensorflow cifar10 performance covers GPU and CPU performance
 |-----|-----------------------|--------------|-----------|-------------------|
 | 1   | Xeon E5-2670 +1 GPU   | 325.2        |  0.394    | Amazon g2.2xlarge |
 | 2   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge |
-| 3   | Tesla K40             | 350.0        |  0.250    |                   |
-| 4   |                       |              |           |                   |
+| 3   | Tesla K40             | 350.0        |  0.250    | price: $3000      |
+| 4   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330       |
 | 5   |                       |              |           |                   |
 
 Speed:   
