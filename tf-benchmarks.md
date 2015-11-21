@@ -6,6 +6,30 @@ Benchmarks can be geared towards accuracy, standard deviations/errors, memory co
 
 ----
 
+### cifar10
+This collection of tensorflow cifar10 performance covers GPU and CPU performances from Nov 2015.
+
+| Num | Platform              | examples/sec | sec/batch | comment           |
+|-----|-----------------------|--------------|-----------|-------------------|
+| 1   | Xeon E5-2670 +1 GPU   |              |           | Amazon g2.2xlarge |
+| 2   | Xeon E5-2670 + 4 GPUs |              |           |                   |
+| 3   |                       |              |           |                   |
+| 4   |                       |              |           |                   |
+| 5   |                       |              |           |                   |
+
+Speed:   
+On a single Tesla K40, cifar10_train.py processes a single batch of 128 images
+in 0.25-0.35 sec (i.e. 350 - 600 images /sec). The model reaches ~86%
+accuracy after 100K steps in 8 hours of training time. ([source](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/cifar10/cifar10_eval.py))
+
+Speed:   
+On a g2.2xlarge: step 100, loss = 4.50 (325.2 examples/sec; 0.394 sec/batch)  
+On a g2.8xlarge: step 100, loss = 4.49 (337.9 examples/sec; 0.379 sec/batch)  
+doesn't seem like it is able to use the 4 GPU cards unfortunately :(  
+[Source](https://gist.github.com/erikbern/78ba519b97b440e10640) and
+[EC2 defs](https://aws.amazon.com/ec2/instance-types/)  
+
+
 ----
 
 LINKS:
