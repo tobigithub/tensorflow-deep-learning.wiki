@@ -20,19 +20,37 @@ Recommended installation of tensorflow under WINDOWS:
 
 This installation setup works for UBUNTU. I tried CentOS but failed with yum, not sure why. Anyway, UBUNTU works fine. It is important to use the older Python 2.7 and **not Python 3.4** or others. Also if the PIP package manager is not installed yet it needs to be downloaded and installed. The installation requires root or sudo. 
 
-0) Make directory tensorflow
+```
+# Google tensorflow installation for UBUNTU 13 
+# requires python 2.7
+ 
+# Make directory tensorflow
+mkdir tensorflow
 
-1) Download and save https://bootstrap.pypa.io/get-pip.py
+# Change to directory tensorflow
+cd tensorflow
 
-2) sudo python2.7 get-pip.py
+# Download and save https://bootstrap.pypa.io/get-pip.py
+wget https://bootstrap.pypa.io/get-pip.py
 
-3) sudo python2.7 -m pip install https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.5.0-cp27-none-linux_x86_64.whl
+# call python version 2.7 (important) and install get-pip.py using sudo (root access)
+sudo python2.7 get-pip.py
 
-4) call python
+# now install the latest tensorflow, make sure to update the version numbers
+sudo python2.7 -m pip install https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.5.0-cp27-none-linux_x86_64.whl
 
-5) copy/paste first tensorflow program
+# call python (make sure its 2.7 for tensorflow v 0.5)
+python
 
 ````
+
+Then you can copy/paste your first tensorflow program into python:
+
+````
+# Python 2.7.5+ (default, Feb 27 2014, 19:37:08) 
+# [GCC 4.8.1] on linux2
+# >>>
+
 # Hello World in TensorFlow
 import tensorflow as tf
 hello = tf.constant('Hello, TensorFlow!')
