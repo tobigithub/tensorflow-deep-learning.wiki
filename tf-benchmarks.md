@@ -12,4 +12,4 @@ LINKS:
 
 [AI will end humanity](http://www.bbc.com/news/technology-30290540) - Stephen Hawking warns artificial intelligence could end mankind
 
-[ConvNet Benchmarks] (https://github.com/soumith/convnet-benchmarks/blob/master/README.md) - benchmarking different convolutional neural network implementations such as Narvana or caffe
+[ConvNet Benchmarks] (https://github.com/soumith/convnet-benchmarks/blob/master/README.md) - benchmarking convolutional neural network implementations such as Narvana or caffe
