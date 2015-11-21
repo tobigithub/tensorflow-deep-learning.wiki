@@ -1,4 +1,4 @@
-Tensorflow benchmarks will tell if the Terminator comes sooner or later (read the news, [artificial intelligence is the biggest threat to humanity](http://www.dailymail.co.uk/sciencetech/article-3143275/Artificial-intelligence-real-threat-robots-wipe-humanity-ACCIDENT-claims-expert.html) since cockroaches invaded the earth together with those darn dinosaurs/squirrels).
+Tensorflow benchmarks will tell if the Terminator comes sooner or later (read the news, [artificial intelligence is the biggest threat to humanity](http://www.dailymail.co.uk/sciencetech/article-3143275/Artificial-intelligence-real-threat-robots-wipe-humanity-ACCIDENT-claims-expert.html) since cockroaches invaded the earth together with those [darn squirrels](https://www.google.com/?gws_rd=ssl#q=darn+squirrels)).
 
 Based on the ML principle "don't believe benchmarks that you did not falsify yourself" I will try to benchmark my own systems. Unfortunately the (stubborn) WINDOWS snubbing by tensorflow limits my benchmarks to VMs. Didn't Bill Gates recently save Google, they could be a bit more graceful, or was it [Apple](http://www.wired.com/2009/08/dayintech_0806/)? Anyway, here are some collections of benchmarks from different sources.
 
@@ -6,5 +6,5 @@ Based on the ML principle "don't believe benchmarks that you did not falsify you
 
 LINKS:
 
-[AI ends humanity](http://www.bbc.com/news/technology-30290540) - Stephen Hawking warns artificial intelligence could end mankind
+[AI will end humanity](http://www.bbc.com/news/technology-30290540) - Stephen Hawking warns artificial intelligence could end mankind
 
