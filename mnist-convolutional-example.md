@@ -26,9 +26,14 @@ Epoch 0.00
 Minibatch loss: 12.054, learning rate: 0.010000
 Minibatch error: 90.6%
 Validation error: 84.6%
+````
 
-...
+We can see now that tensorflow starts training and that the CPU use is quite interesting with 50% use of the 8 threads (4 CPU cores) and a sudden up-shoot to maximum utilization. Because the program is running in a Oracle VM VirtualBox using Ubuntu 13 this could be an artifact and can only be confirmed when running natively
 
+![tensorflow-mnist-memory-footprint-cpu-only](https://cloud.githubusercontent.com/assets/2569565/11316958/109daa32-8fd1-11e5-96b9-074b43d105bb.PNG)
+
+
+````
 Epoch 9.77
 Minibatch loss: 1.596, learning rate: 0.006302
 Minibatch error: 0.0%
@@ -45,6 +50,9 @@ sys	33m22.867s
 vm@ubuntu:~/tensorflow$ 
 
 ```
+
+We can see that benchmarking the **convolutional.py** using a two year old Core i7-2600K CPU (4.2 Ghz) and some random DDR memory with tensorflow in CPU-only mode (no CUDA or OPENCL) it will take around 34 minutes to finalize the example. 
+
 
 ----
 
