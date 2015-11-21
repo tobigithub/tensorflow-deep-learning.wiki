@@ -1,4 +1,4 @@
-The mnist/convolutional.py example is directly taken from the tensorflow/models/image example folder. It will train a neural net based on the NIST handwriting data set. More specifically a [LeNet-5 like convolutional neural network](http://yann.lecun.com/exdb/lenet/). The Google 
+The mnist/convolutional.py example is directly taken from the tensorflow/models/image example folder. It will train a neural net based on the NIST handwriting data set. More specifically a [LeNet-5 like convolutional neural network](http://yann.lecun.com/exdb/lenet/). The Google TensorFlow tutorials contain [beginners](http://tensorflow.org/tutorials/mnist/beginners/index.md) and [expert](http://tensorflow.org/tutorials/mnist/pros/index.md) code for better understanding of the machinery behind.
 
 After the installation or download of the tensorflow repository a new subdirectory with the name **data** will be created. This is were four files will be installed. The data is taken from [http://yann.lecun.com/exdb/mnist/](http://yann.lecun.com/exdb/mnist/) which also nicely explains the details behind this data set.
 
