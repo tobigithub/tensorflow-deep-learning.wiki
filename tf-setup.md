@@ -18,7 +18,7 @@ Recommended installation of tensorflow under WINDOWS:
 
 **LINUX and UBUNTU installation**
 
-This installation setup works for UBUNTU. I tried CentOS but failed with yum, not sure why. Anyway, UBUNTU works fine.
+This installation setup works for UBUNTU. I tried CentOS but failed with yum, not sure why. Anyway, UBUNTU works fine. It is important to use the older Python 2.7 and **not Python 3.4** or others. Also if the PIP package manager is not installed yet it needs to be downloaded and installed. The installation requires root or sudo. 
 
 0) Make directory tensorflow
 
