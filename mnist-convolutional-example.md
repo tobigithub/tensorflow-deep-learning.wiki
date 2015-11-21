@@ -38,3 +38,7 @@ Validation error: 84.6%
 
 [convolutional.py](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/mnist/convolutional.py) - The above discussed example hosted at Google Git
 
+[MNIST For ML Beginners ](http://tensorflow.org/tutorials/mnist/beginners/index.md) - Introduction to the MNIST hand writing problem
+
+[Deep MNIST for Experts ](http://tensorflow.org/tutorials/mnist/pros/index.md) - TensorFlow tutorial for the MNIST expert 
+
