@@ -51,7 +51,7 @@ vm@ubuntu:~/tensorflow$
 
 ```
 
-We can see that benchmarking the **convolutional.py** using a two year old Core i7-2600K CPU (4.2 Ghz) and some random DDR memory with tensorflow in CPU-only mode (no CUDA or OPENCL) it will take around 34 minutes to finalize the example. 
+We can see that benchmarking the **convolutional.py** using a three year old Core i7-2600K CPU (4.2 Ghz) and some random DDR memory with tensorflow in CPU-only mode (no CUDA or OPENCL) will take around **34 minutes** to finalize the example. 
 
 
 ----
