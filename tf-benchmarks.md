@@ -4,3 +4,7 @@ Based on the ML principle "don't believe benchmarks that you did not falsify you
 
 ----
 
+LINKS:
+
+[AI ends humanity](http://www.bbc.com/news/technology-30290540) - Stephen Hawking warns artificial intelligence could end mankind
+
