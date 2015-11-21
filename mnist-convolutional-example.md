@@ -28,7 +28,7 @@ Minibatch error: 90.6%
 Validation error: 84.6%
 ````
 
-We can see now that tensorflow starts training and that the CPU use is quite interesting with 50% use of the 8 threads (4 CPU cores) and a sudden up-shoot to maximum utilization. Because the program is running in a Oracle VM VirtualBox using Ubuntu 13 this could be an artifact and can only be confirmed when running natively
+We can see now that tensorflow starts training and that the CPU use is quite interesting with 50% use of the 8 threads (4 CPU cores) and a sudden up-shoot to maximum utilization. Because the program is running in a Oracle VM VirtualBox using Ubuntu 13 this could be an artifact and can only be confirmed when running natively without a virtual machine.
 
 ![tensorflow-mnist-memory-footprint-cpu-only](https://cloud.githubusercontent.com/assets/2569565/11316958/109daa32-8fd1-11e5-96b9-074b43d105bb.PNG)
 
