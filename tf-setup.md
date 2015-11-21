@@ -64,4 +64,8 @@ Currently (Nov 2015) tensorflow depends on Python 2.7 and Bazel (make environmen
 
 [tf install](http://tensorflow.org/get_started/os_setup.md) - TensorFlow installation instructions from Google.
 
+[TF EC2 install](https://gist.github.com/erikbern/78ba519b97b440e10640) - TensorFlow installation on a Amazon EC2 instance. 
+
+
+
 
