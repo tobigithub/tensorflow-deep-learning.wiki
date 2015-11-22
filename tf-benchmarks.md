@@ -14,21 +14,28 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 | 1   | Xeon E5-2670 +1 GPU   | 325.2        |  0.394    | Amazon g2.2xlarge |
 | 2   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge |
 | 3   | Tesla K40             | 350.0        |  0.250    | price: $3000      |
-| 4   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330       |
-| 5   |                       |              |           |                   |
+| 4   | Tesla K20             | NA           |  0.350    | price: $2000      |
+| 5   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330       |
+| 6   |                       |              |           |                   |
 
-Speed:   
+_Speed:_  
 On a single Tesla K40, cifar10_train.py processes a single batch of 128 images
 in 0.25-0.35 sec (i.e. 350 - 600 images /sec). The model reaches ~86%
 accuracy after 100K steps in 8 hours of training time. ([source](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/cifar10/cifar10_eval.py))
 
-Speed:   
+_Speed:_  
 On a g2.2xlarge: step 100, loss = 4.50 (325.2 examples/sec; 0.394 sec/batch)  
 On a g2.8xlarge: step 100, loss = 4.49 (337.9 examples/sec; 0.379 sec/batch)  
 doesn't seem like it is able to use the 4 GPU cards unfortunately :(  
 [Source](https://gist.github.com/erikbern/78ba519b97b440e10640) and
 [EC2 defs](https://aws.amazon.com/ec2/instance-types/)  
 
+_Speed:_  
+With batch_size 128.  
+System        | Step Time (sec/batch)  |     Accuracy  
+1 Tesla K20m  | 0.35-0.60              | ~86% at 60K steps  (5 hours)  
+1 Tesla K40m  | 0.25-0.35              | ~86% at 100K steps (4 hours)  
+[Source](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py)  
 
 ----
 
