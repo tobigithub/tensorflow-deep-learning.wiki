@@ -32,6 +32,11 @@ total 107100
 
 ```
 
+The performance curve below for a 8 thread (4 core) core i7-2600K @ 4.2 Ghz shows a different utilization from the MNIST10 example which had spikes. Here the CPU utilization in the VM is somewhat flat, but not at 100%. Outside testing shows that turbo boost > 4 Ghz is consistently on.
+
+![tensorflow-cifar10-cpu-profile](https://cloud.githubusercontent.com/assets/2569565/11321221/5bb0e56c-906b-11e5-8e3c-affd090c6768.PNG)
+
+
 Training result:
 According to the [source code] (https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py.
 
