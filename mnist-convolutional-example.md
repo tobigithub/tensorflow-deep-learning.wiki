@@ -19,7 +19,9 @@ After the installation or download of the tensorflow repository a new subdirecto
 ````
 
 Then we can change to the tensorflow directory and call   
-**python tensorflow/models/image/mnist/convolutional.py**
+```
+python tensorflow/models/image/mnist/convolutional.py
+```
 
 ````
 vm@ubuntu:~/tensorflow$python tensorflow/models/image/mnist/convolutional.py
