@@ -6,4 +6,4 @@
 *  tensorflow [Benchmarks] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks)
 *  tensorflow [TensorBoard] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard)
 *  tensorflow [Data-scientists] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/)
-*  tensorflow [Links & Blogs] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/)
+*  tensorflow [Links & Blogs] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-links-blogs)
