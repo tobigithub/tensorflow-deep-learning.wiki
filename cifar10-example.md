@@ -36,6 +36,7 @@ Training result:
 According to the [source code] (https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py.
 
 ````
+# Source: cifar10_train.py
 Speed: With batch_size 128.
 System        | Step Time (sec/batch)  |     Accuracy
 ------------------------------------------------------------------
