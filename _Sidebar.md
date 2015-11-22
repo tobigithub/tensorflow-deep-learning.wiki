@@ -1,5 +1,5 @@
 *  tensorflow [Home] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/)
-*  tensorflow [Overview] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/)
+*  tensorflow [Overview] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-overview)
 *  tensorflow [Setup] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-setup)
 *  tensorflow [MNIST example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/mnist-convolutional-example)
 *  tensorflow [cifar10 example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/cifar10-example)
