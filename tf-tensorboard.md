@@ -13,6 +13,16 @@ The datails of the TensorBoard are outlined in the [tf whitepaper](www.tensorflo
 
 Figure from TensorFlow [white paper](www.tensorflow.org/whitepaper2015.pdf)
 
+To start the external tensorboard application, we simply open a new command line terminal and start the application by using the /tmp/ path that holds the current running checkpoint or events.out.tfevents files. 
+
+```
+vm@ubuntu:~/tensorflow$ tensorboard --logdir /tmp/cifar10_train/
+Starting TensorBoard on port 6006
+(You can navigate to http://localhost:6006)
+```
+
+
+
 ---
 
 ### Links
