@@ -56,7 +56,7 @@ The performance curve below for a 8 thread (4 core) core i7-2600K @ 4.2 Ghz show
 
 ![tensorflow-cifar10-cpu-profile](https://cloud.githubusercontent.com/assets/2569565/11321221/5bb0e56c-906b-11e5-8e3c-affd090c6768.PNG)
 
-The program will then run endlessly on a CPU only. I suspected 4 hours on GPU (see benchmarks) and maybe 8 hours on a CPU only tensorflow. So far my hair is growing and getting gray. According to my task manager I am sitting here since 3 days and 6 hours. Well, instead of twiddling my thumbs I read all the tensorflow books (kidding) and learned about the application TensorBoard.  
+The program will then run endlessly on a CPU only. I suspected 4 hours on GPU (see benchmarks) and maybe 8 hours on a CPU only tensorflow. So far my hair is growing and getting gray. According to my task manager I am sitting here since 3 days and 6 hours. Well, instead of twiddling my thumbs I read all the tensorflow books (kidding) and learned about the independent but included application [TensorBoard](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard).  
 
 ```
 2015-11-21 17:11:43.034482: step 108870, loss = 0.59 (218.6 examples/sec; 0.586 sec/batch)
@@ -69,7 +69,7 @@ The program will then run endlessly on a CPU only. I suspected 4 hours on GPU (s
 2015-11-21 17:12:25.684618: step 108940, loss = 0.57 (216.6 examples/sec; 0.591 sec/batch)
 ```
 
-Using TensorBoard we will get real graphs and real information instead of 684618ms and step 108940 or loss = 0.57, my loss, your loss??? The TensorBoard started in my example via the command:
+Using [TensorBoard](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard) we will get real graphs and real information instead of 684618ms and step 108940 or loss = 0.57, my loss, your loss??? The TensorBoard application can be started for the cifar10 example via the command:
 
 ````
 tensorboard --logdir /tmp/cifar10_train/
@@ -85,10 +85,9 @@ Starting TensorBoard on port 6006
 127.0.0.1 - - [21/Nov/2015 19:40:22] "GET /lib/css/global.css HTTP/1.1" 200 -
 ````
 
-With that we can open the address http://localhost:6006 in a local web browser such as Edge (wait a minute) or Chrome or FF. There will be a number of issues unless everything is installed correctly, but we can now investigate what our cifar10.py program is actually doing. Very nice. Really. Much appreciated.
+With that we can open the address http://localhost:6006 in a local web browser such as Edge (wait a minute) or Chrome or FF. There will be a number of issues unless everything is installed correctly, but we can now investigate what our cifar10.py program is actually doing. Very nice. Really. Much appreciated. Below we can see the cifar-10 tensorboard.
 
 
-cifar-10 tensorboard
 ![cifar10-tensorboard](https://cloud.githubusercontent.com/assets/2569565/11321970/76676822-9089-11e5-88fa-fd33589d6c7d.PNG)
 
 
