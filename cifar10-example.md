@@ -23,7 +23,7 @@ python tensorflow/models/image/cifar10/cifar10.py
 
 
 
-After starting the program will create /tmp/cifar10_data
+After starting the program will create /tmp/cifar10_data with the downloaded files from the cifar-10 repository.
 
 ````
 vm@ubuntu:/tmp/cifar10_data/cifar-10-batches-bin$ ls -l
@@ -37,7 +37,7 @@ total 180104
 -rw-r--r-- 1 vm vm       88 Jun  4  2009 readme.html
 -rw-r--r-- 1 vm vm 30730000 Jun  4  2009 test_batch.bin
 ````
-and  /tmp/cifar10_train which contains run time checkpoints.
+and the script will create /tmp/cifar10_train which contains run time checkpoints. This seemingly random information will become important down the line (once we wait and age a lot) and will reveal itself with a beautiful picture in this WIKI. Stay with me. 
 
 ```
 vm@ubuntu:/tmp/cifar10_train$ ls -l
@@ -56,7 +56,7 @@ The performance curve below for a 8 thread (4 core) core i7-2600K @ 4.2 Ghz show
 
 ![tensorflow-cifar10-cpu-profile](https://cloud.githubusercontent.com/assets/2569565/11321221/5bb0e56c-906b-11e5-8e3c-affd090c6768.PNG)
 
-The program will then run endlessly on a CPU only. I suspected 4 hours on GPU (see benchmarks) and maybe 8 hours on a CPU only tensorflow. So far my hair is growing and getting gray. According to my task manager I am sitting here since 3 days and 6 hours.  
+The program will then run endlessly on a CPU only. I suspected 4 hours on GPU (see benchmarks) and maybe 8 hours on a CPU only tensorflow. So far my hair is growing and getting gray. According to my task manager I am sitting here since 3 days and 6 hours. Well, instead of twiddling my thumbs I read all the tensorflow books (kidding) and learned about the application TensorBoard.  
 
 ```
 2015-11-21 17:11:43.034482: step 108870, loss = 0.59 (218.6 examples/sec; 0.586 sec/batch)
@@ -68,6 +68,30 @@ The program will then run endlessly on a CPU only. I suspected 4 hours on GPU (s
 2015-11-21 17:12:19.716222: step 108930, loss = 0.70 (210.3 examples/sec; 0.609 sec/batch)
 2015-11-21 17:12:25.684618: step 108940, loss = 0.57 (216.6 examples/sec; 0.591 sec/batch)
 ```
+
+Using TensorBoard we will get real graphs and real information instead of 684618ms and step 108940 or loss = 0.57, my loss, your loss??? The TensorBoard started in my example via the command:
+
+````
+tensorboard --logdir /tmp/cifar10_train/
+````
+
+which will lead to the following terminal output below. Now we recognize why it is so important to debug and understand the most innard guts of each and every program. Because we knew already that the /tmp/cifar10_train/ directory was created by tightly monitoring all tensorflow I/O (could be stuxnet, right) we have now the advantage of passing the directory to the tensorboard application, because we already knew that it contained a number of event and checkpoint files.
+
+````
+vm@ubuntu:~/tensorflow$ tensorboard --logdir /tmp/cifar10_train/
+Starting TensorBoard on port 6006
+(You can navigate to http://localhost:6006)
+127.0.0.1 - - [21/Nov/2015 19:40:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/Nov/2015 19:40:22] "GET /lib/css/global.css HTTP/1.1" 200 -
+````
+
+With that we can open the address http://localhost:6006 in a local web browser such as Edge (wait a minute) or Chrome or FF. There will be a number of issues unless everything is installed correctly, but we can now investigate what our cifar10.py program is actually doing. Very nice. Really. Much appreciated.
+
+
+cifar-10 tensorboard
+![cifar10-tensorboard](https://cloud.githubusercontent.com/assets/2569565/11321970/76676822-9089-11e5-88fa-fd33589d6c7d.PNG)
+
+
 
 Training result:
 According to the [source code] (https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py.
