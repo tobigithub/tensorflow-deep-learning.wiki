@@ -70,6 +70,11 @@ That works, I have seen it.
 $ pip install https://storage.googleapis.com/tensorflow/mac/tensorflow-0.5.0-py2-none-any.whl
 ````
 
+### **CentOS installation**
+
+Read here:
+http://www.cnblogs.com/ahauzyy/p/4957520.html
+
 ---
 
 ### **Other issues** 
