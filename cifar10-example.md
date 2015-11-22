@@ -68,3 +68,5 @@ System        | Step Time (sec/batch)  |     Accuracy
 ----
 ### Links
 * [cifar10@Kaggle](http://blog.kaggle.com/2015/01/02/cifar-10-competition-winners-interviews-with-dr-ben-graham-phil-culliton-zygmunt-zajac/) - the cifar-10 Kaggle competition winner with 95.53% accuracy
+
+* [cifar10@qiita](http://qiita.com/naomi7325/items/789b256a2c61dbe8ed00) - cifar10 and TensorFlow (GPU版) を Ubuntu にインストールしてみた
