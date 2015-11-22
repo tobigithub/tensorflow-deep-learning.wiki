@@ -95,10 +95,7 @@ Starting TensorBoard on port 6006
 
 With that we can open the address http://localhost:6006 in a local web browser such as Edge (wait a minute) or Chrome or FF. There will be a number of issues unless everything is installed correctly, but we can now investigate what our cifar10.py program is actually doing. Very nice. Really. Much appreciated. Below we can see the cifar-10 tensorboard.
 
-
-![cifar10-tensorboard](https://cloud.githubusercontent.com/assets/2569565/11321970/76676822-9089-11e5-88fa-fd33589d6c7d.PNG)
-
-
+![cifar10-tensorboard-200k](https://cloud.githubusercontent.com/assets/2569565/11326513/5e8c42da-9120-11e5-8b56-53b42bf122bf.PNG)
 
 Training result:
 According to the [source code] (https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py.
