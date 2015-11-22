@@ -1,7 +1,36 @@
 The [cifar10.py example](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10.py)  is a classic example for image classifications using convolutional neural networks. As explained on the [cifar10 website](https://www.cs.toronto.edu/~kriz/cifar.html) this small dataset consists of  60,000 32x32 colour images in 10 classes (airplanes, automobiles, birds, cats, deers, dogs, frogs, horses, ships and trucks).
 
 Historically seen it is interesting that tensorflow also derives from an older Google Project XXX
-There was also a the cifar10 Kaggle competition  that used the same dataset.
+There was also a the cifar10 Kaggle competition  that used the same data set.
+
+After starting the program will create /tmp/cifar10_data
+
+````
+vm@ubuntu:/tmp/cifar10_data/cifar-10-batches-bin$ ls -l
+total 180104
+-rw-r--r-- 1 vm vm       61 Jun  4  2009 batches.meta.txt
+-rw-r--r-- 1 vm vm 30730000 Jun  4  2009 data_batch_1.bin
+-rw-r--r-- 1 vm vm 30730000 Jun  4  2009 data_batch_2.bin
+-rw-r--r-- 1 vm vm 30730000 Jun  4  2009 data_batch_3.bin
+-rw-r--r-- 1 vm vm 30730000 Jun  4  2009 data_batch_4.bin
+-rw-r--r-- 1 vm vm 30730000 Jun  4  2009 data_batch_5.bin
+-rw-r--r-- 1 vm vm       88 Jun  4  2009 readme.html
+-rw-r--r-- 1 vm vm 30730000 Jun  4  2009 test_batch.bin
+````
+and  /tmp/cifar10_train which contains run time checkpoints.
+
+```
+vm@ubuntu:/tmp/cifar10_train$ ls -l
+total 107100
+-rw-r--r-- 1 vm vm      395 Nov 21 16:01 checkpoint
+-rw-r--r-- 1 vm vm 66896835 Nov 21 16:02 events.out.tfevents.1448090579.ubuntu
+-rw-r--r-- 1 vm vm  8549875 Nov 21 15:41 model.ckpt-100000
+-rw-r--r-- 1 vm vm  8549875 Nov 21 15:51 model.ckpt-101000
+-rw-r--r-- 1 vm vm  8549875 Nov 21 16:01 model.ckpt-102000
+-rw-r--r-- 1 vm vm  8549875 Nov 21 15:21 model.ckpt-98000
+-rw-r--r-- 1 vm vm  8549875 Nov 21 15:31 model.ckpt-99000
+
+```
 
 
 
