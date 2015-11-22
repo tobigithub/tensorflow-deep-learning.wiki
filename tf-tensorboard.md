@@ -13,13 +13,53 @@ The datails of the TensorBoard are outlined in the [tf whitepaper](www.tensorflo
 
 Figure from TensorFlow [white paper](www.tensorflow.org/whitepaper2015.pdf)
 
-To start the external tensorboard application, we simply open a new command line terminal and start the application by using the /tmp/ path that holds the current running checkpoint or events.out.tfevents files. 
+To start the external tensorboard application, we simply open a new command line terminal and invoke the help command.
+
+````
+vm@ubuntu:~/tensorflow$ tensorboard --help
+usage: tensorboard [-h] [--logdir LOGDIR] [--debug DEBUG] [--nodebug]
+                   [--host HOST] [--port PORT]
+
+optional arguments:
+  -h, --help       show this help message and exit
+  --logdir LOGDIR  logdir specifies where TensorBoard will look to find
+                   TensorFlow event files that it can display. In the simplest
+                   case, logdir is a directory containing tfevents files.
+                   TensorBoard also supports comparing multiple TensorFlow
+                   executions: to do this, you can use directory whose
+                   subdirectories contain tfevents files, as in the following
+                   example: foo/bar/logdir/
+                   foo/bar/logdir/mnist_1/events.out.tfevents.1444088766
+                   foo/bar/logdir/mnist_2/events.out.tfevents.1444090064 You
+                   may also pass a comma seperated list of log directories,
+                   and you can assign names to individual log directories by
+                   putting a colon between the name and the path, as in
+                   tensorboard
+                   --logdir=name1:/path/to/logs/1,name2:/path/to/logs/2
+  --debug DEBUG    Whether to run the app in debug mode. This increases log
+                   verbosity to DEBUG.
+  --nodebug
+  --host HOST      What host to listen to. Defaults to allowing remote access,
+                   set to 127.0.0.1 to serve only on localhost.
+  --port PORT      What port to serve TensorBoard on.
+vm@ubuntu:~/tensorflow$ tensorboard /tmp/cifar10_train/
+usage: tensorboard [-h] [--logdir LOGDIR] [--debug DEBUG] [--nodebug]
+                   [--host HOST] [--port PORT]
+
+````
+
+For specific applications we can then pass the temporary directory using  --logdir  and start the application by using the /tmp/ path that holds the current running checkpoint or events.out.tfevents files. For the cifar10.py example from tensorflow that would look like this:
 
 ```
 vm@ubuntu:~/tensorflow$ tensorboard --logdir /tmp/cifar10_train/
 Starting TensorBoard on port 6006
 (You can navigate to http://localhost:6006)
 ```
+
+Once we conveniently click the provided web address we open a browser window which gives us a web based GUI where we can start to explore and click around.
+
+
+![cifar10-tensorboard](https://cloud.githubusercontent.com/assets/2569565/11321970/76676822-9089-11e5-88fa-fd33589d6c7d.PNG)
 
 
 
