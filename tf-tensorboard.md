@@ -64,10 +64,10 @@ Once we conveniently click the provided web address we open a browser window whi
 ---
 ### Criticism
 
-The Tensorboard is currently not geared towards general use.
-1. Explanations are missing in the board, what is logloss, what is entropy, when is higher better, when is lower better.
-2. Its slow, the local and online versions are slow. Maybe the sampling rates have to be adjusted.
-3. It may break, there are no inbuilt checks to make sure all required plugins are installed prior use.
+The Tensorboard is currently not geared towards general use.  
+1. Explanations are missing in the board, what is logloss, what is entropy, when is higher better, when is lower better.  
+2. Its slow, the local and online versions are slow. Maybe the sampling rates have to be adjusted.  
+3. It may break, there are no inbuilt checks to make sure all required plugins are installed prior use.  
 4. No regulation of the algorithm possible. Its just for visualization. But maybe another error metrics should be used, or maybe resources need to be reallocated. Currently its just for viewing.
 
 If you are comfortable with yourself to step in as novice such as [Homer Simpson](https://en.wikipedia.org/wiki/The_Simpsons) to supervise a nuclear power plant or to land a Boeing 777 - Tensorboard is for you. Or you are a full grown expert in deep learning neural networks then maybe too. The missing explanations are surely a big drawback. Similar to the source code of an operating system with all comments stripped away. Not really useful.
