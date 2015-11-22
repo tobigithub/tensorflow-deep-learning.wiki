@@ -9,14 +9,14 @@ Benchmarks can be geared towards accuracy, standard deviations/errors, memory co
 ### cifar10
 This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn/index.md) performance covers GPU and CPU performances from November 2015, sources are added below. 
 
-| Num | Platform              | examples/sec | sec/batch | comment           |
-|-----|-----------------------|--------------|-----------|-------------------|
-| 1   | Xeon E5-2670 +1 GPU   | 325.2        |  0.394    | Amazon g2.2xlarge |
-| 2   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge |
-| 3   | Tesla K40             | 350.0        |  0.250    | price: $3000      |
-| 4   | Tesla K20             | NA           |  0.350    | price: $2000      |
-| 5   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330       |
-| 6   | i7-3770K & GTX 970    | 641.4        |  0.200    |                   |
+| Num | Platform              | examples/sec | sec/batch | comment             |
+|-----|-----------------------|--------------|-----------|---------------------|
+| 1   | Xeon E5-2670 +1 GPU   | 325.2        |  0.394    | Amazon g2.2xlarge   |
+| 2   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge   |
+| 3   | Tesla K40             | 350.0        |  0.250    | price: $3000        |
+| 4   | Tesla K20             | NA           |  0.350    | price: $2000        |
+| 5   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330         |
+| 6   | i7-3770K & GTX 970    | 641.4        |  0.200    | price: $630 CPU+GPU |
 
  
 _Speed:_  
@@ -39,8 +39,8 @@ System        | Step Time (sec/batch)  |     Accuracy
 [Source](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py)  
 
 _Speed:_  
-GeForce GTX 970 (4 Gbyte RAM and 1.253 GHz clock rate, 7Ghz memory clock rate) with 1664 CUDA Cores
-CPU: i7-3770K CPU @ 3.50GHz  CPU has 8 threads and 4 cores
+GeForce GTX 970 (4 Gbyte RAM and 1.253 GHz clock rate, 7Ghz memory clock rate) with 1664 CUDA Cores  
+CPU: i7-3770K CPU @ 3.50GHz  CPU has 8 threads and 4 cores  
 [Source](http://qiita.com/naomi7325/items/789b256a2c61dbe8ed00)  
 
 ----
