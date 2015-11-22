@@ -7,6 +7,11 @@ This is where the TensorBoard comes in. It provides a graphical interface to man
 
 ![tensorboard-cifar](https://cloud.githubusercontent.com/assets/2569565/11321510/2fe562da-9077-11e5-97ed-6cfb0512f733.PNG)
 
+The datails of the TensorBoard are outlined in the [tf whitepaper](www.tensorflow.org/whitepaper2015.pdf). Basically nodes write information to local log files which is then picked up by the external TensorBoard software. Graphical output is then provided on different statistics, such as learning rate, cross-entropies and other figures of merit. 
+
+![tensorboard-paper](https://cloud.githubusercontent.com/assets/2569565/11321518/b185b54c-9077-11e5-8ac3-f34b75a6fff8.PNG)
+
+Figure from TensorFlow [white paper](www.tensorflow.org/whitepaper2015.pdf)
 
 ---
 
