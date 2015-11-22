@@ -5,7 +5,9 @@ The [cifar10.py example](https://tensorflow.googlesource.com/tensorflow/+/master
 Wikipedia catdog: Peter Hannan Productions.
 
 
-Historically seen it is interesting that tensorflow also derives from an older Google project **cuda-convnet** which is a high-performance C++/CUDA implementation of convolutional neural networks There was also a the cifar10 Kaggle competition  that used the same data set.
+Historically seen it is interesting that tensorflow also derives from an older Google project [cuda-convnet](https://code.google.com/p/cuda-convnet2/) which is a high-performance C++/CUDA implementation of convolutional neural networks. On a side note, there was also a the cifar10 Kaggle competition that used the same data set and achived  95.53% accuracy with a different algorithm.
+
+----
 
 Before we can start we need to clone tensorflow repository or download locally with
 
