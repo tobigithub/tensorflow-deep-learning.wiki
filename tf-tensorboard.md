@@ -11,7 +11,7 @@ This is where the TensorBoard comes in. It provides a graphical interface to man
 ---
 
 ### Links
-[Live Tensorboard](http://tensorflow.org/tensorboard/cifar.html) - A life tensorboard for teh cifar example with Tesla K20 and K40
+[Live Tensorboard](http://tensorflow.org/tensorboard/cifar.html) - A life tensorboard for the cifar example with Tesla K20 and K40
 
 
  
