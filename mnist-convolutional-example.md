@@ -1,6 +1,4 @@
-The [convolutional.py](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/mnist/convolutional.py) example is directly taken from the tensorflow/models/image example folder. It will train a neural net based on the NIST handwriting data set. More specifically a [LeNet-5 like convolutional neural network](http://yann.lecun.com/exdb/lenet/). The Google TensorFlow tutorials contain [beginners](http://tensorflow.org/tutorials/mnist/beginners/index.md) and [expert](http://tensorflow.org/tutorials/mnist/pros/index.md) code for better understanding of the machinery behind.
-
-Before we can start we need to download the python file from the repository or best clone the repository locally.
+The [convolutional.py](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/mnist/convolutional.py) example is directly taken from the tensorflow/models/image example folder. It will train a neural net based on the NIST handwriting data set. More specifically a [LeNet-5 like convolutional neural network](http://yann.lecun.com/exdb/lenet/). The Google TensorFlow tutorials contain [beginners](http://tensorflow.org/tutorials/mnist/beginners/index.md) and [expert](http://tensorflow.org/tutorials/mnist/pros/index.md) code for better understanding of the machinery behind. Before we can start we need to download the python file from the repository or best clone the repository locally.
 
 ````
 git clone https://tensorflow.googlesource.com/release
