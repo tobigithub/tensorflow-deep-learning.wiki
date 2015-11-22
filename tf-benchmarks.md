@@ -9,12 +9,12 @@ Benchmarks can be geared towards accuracy, standard deviations/errors, memory co
 ### cifar10
 This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn/index.md) performance covers GPU and CPU performances from November 2015, sources are added below. Some explanation the cifar10 program tries to distinguish camels from pigeons, cats from dogs etc. Example/batch - the higher the better and sec/batch the lower the better. The list is not sorted, thanks to the ... markdown language.
 
-| Num | Platform              | examples/sec | sec/batch | comment             | sss       |
+| Num | Platform              | examples/sec | sec/batch | comment             | Perf/$    |
 |-----|-----------------------|--------------|-----------|---------------------|-----------|
-| 1   | 2x Geforce TitanX     | 796.7        |  0.161    | price: $2060        |           |
-| 2   | 1x Geforce TitanX     | 550.1        |  0.233    | price: $1030        |           |
-| 3   | i7-3770K & GTX 970    | 641.4        |  0.200    | price: $630 CPU+GPU |           |
-| 4   | Xeon E5-2670 +1 GPU   | 325.2        |  0.394    | Amazon g2.2xlarge   |           |
+| 1   | 2x Geforce TitanX     | 796.7        |  0.161    | price: $2060        | 0.38          |
+| 2   | 1x Geforce TitanX     | 550.1        |  0.233    | price: $1030        | 0.53          |
+| 3   | i7-3770K & GTX 970    | 641.4        |  0.200    | price: $630 CPU+GPU | 1.01          |
+| 4   | Xeon E5-2670 + 1 GPU  | 325.2        |  0.394    | Amazon g2.2xlarge   |           |
 | 5   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge   |           |
 | 6   | Tesla K40             | 350.0        |  0.250    | price: $3000        |           |
 | 7   | Tesla K20             | NA           |  0.350    | price: $2000        |           |
@@ -34,7 +34,11 @@ accuracy after 100K steps in 8 hours of training time. ([source](https://github.
 
 _Speed:_  
 On a g2.2xlarge: step 100, loss = 4.50 (325.2 examples/sec; 0.394 sec/batch)  
+1x NVIDIA GRID K520 GPUs, each with 1,536 CUDA and 8 cores  Intel Xeon E5-2670
+
 On a g2.8xlarge: step 100, loss = 4.49 (337.9 examples/sec; 0.379 sec/batch)  
+4x NVIDIA GRID K520 GPUs, each with 1,536 CUDA cores and 32 threads of Intel Xeon E5-2670
+
 doesn't seem like it is able to use the 4 GPU cards unfortunately :(  
 [Source](https://gist.github.com/erikbern/78ba519b97b440e10640) and
 [EC2 defs](https://aws.amazon.com/ec2/instance-types/)  
