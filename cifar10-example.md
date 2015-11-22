@@ -1,5 +1,10 @@
 The [cifar10.py example](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10.py)  is a classic example for image classifications using convolutional neural networks. As explained on the [cifar10 website](https://www.cs.toronto.edu/~kriz/cifar.html) this small dataset consists of  60,000 32x32 colour images in 10 classes (airplanes, automobiles, birds, cats, deers, dogs, frogs, horses, ships and trucks).
 
+
+![catdog](https://cloud.githubusercontent.com/assets/2569565/11321975/923a262a-9089-11e5-8c4c-8ad9cd48da6c.jpeg)  
+Wikipedia catdog: Peter Hannan Productions.
+
+
 Historically seen it is interesting that tensorflow also derives from an older Google project **cuda-convnet** which is a high-performance C++/CUDA implementation of convolutional neural networks There was also a the cifar10 Kaggle competition  that used the same data set.
 
 Before we can start we need to clone tensorflow repository or download locally with
