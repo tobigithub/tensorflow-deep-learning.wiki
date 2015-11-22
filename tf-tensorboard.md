@@ -66,7 +66,7 @@ Once we conveniently click the provided web address we open a browser window whi
 ---
 
 ### Links
-[Live Tensorboard](http://tensorflow.org/tensorboard/cifar.html) - A life tensorboard for the cifar example with Tesla K20 and K40
-
+* [Live Tensorboard](http://tensorflow.org/tensorboard/cifar.html) - A life tensorboard for the cifar example with Tesla K20 and K40
+* [TB min examples](http://qiita.com/sergeant-wizard/items/af7a3bd90e786ec982d2) - TensorBoardでスカラのグラフを出力する minimum working examples
 
  
