@@ -4,7 +4,7 @@ This page collects some of the recent interesting articles regading the release 
 
 ### Blogs
 * [indico tf](https://indico.io/blog/indico-tensorflow/) - The indico Machine Learning Team’s Take on TensorFlow
-* []() - blogs
+* [kivantium@hatena](http://kivantium.hateblo.jp/entry/2015/11/18/233834) - no idea, but looks convincing
 * []() - blogs
 
 ### Links
