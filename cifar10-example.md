@@ -3,6 +3,20 @@ The [cifar10.py example](https://tensorflow.googlesource.com/tensorflow/+/master
 Historically seen it is interesting that tensorflow also derives from an older Google Project XXX
 There was also a the cifar10 Kaggle competition  that used the same data set.
 
+Before we can start we need to clone tensorflow repository or download locally with
+
+````
+git clone https://github.com/tensorflow/tensorflow.git
+````
+
+Then we can change into the tensorflow directory and start 
+
+````
+python tensorflow/models/image/cifar10/cifar10.py
+````
+
+
+
 After starting the program will create /tmp/cifar10_data
 
 ````
