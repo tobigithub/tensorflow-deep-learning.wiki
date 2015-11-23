@@ -5,5 +5,5 @@
 *  tensorflow [cifar10 example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/cifar10-example)
 *  tensorflow [Benchmarks] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks)
 *  tensorflow [TensorBoard] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard)
-*  tensorflow [Data-scientists] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/)
+*  tensorflow [Data-scientists] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/data-scientists)
 *  tensorflow [Links & Blogs] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-links-blogs)
