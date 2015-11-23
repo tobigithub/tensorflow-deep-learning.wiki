@@ -12,6 +12,7 @@ This page collects some of the recent interesting articles regarding the release
 
 
 ### Blogs
+* [Ben Thompson on TF] (https://stratechery.com/2015/tensorflow-and-monetizing-intellectual-property/) - Why did Alphabet give TensorFlow away?
 * [indico tf](https://indico.io/blog/indico-tensorflow/) - The indico Machine Learning Team’s Take on TensorFlow
 * [kivantium@hatena](http://kivantium.hateblo.jp/entry/2015/11/18/233834) - no idea, but looks convincing
 * [Pigeon AI] (http://www.theguardian.com/society/2015/nov/19/pigeons-can-identify-cancerous-tissue-on-x-rays-study-finds) - Pigeons are smarter than most AI
