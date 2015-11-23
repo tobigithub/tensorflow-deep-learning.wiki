@@ -5,12 +5,12 @@ This page collects some of the recent interesting articles regading the release 
 ### Blogs
 * [indico tf](https://indico.io/blog/indico-tensorflow/) - The indico Machine Learning Team’s Take on TensorFlow
 * [kivantium@hatena](http://kivantium.hateblo.jp/entry/2015/11/18/233834) - no idea, but looks convincing
-* []() - blogs
+ 
 
 ### Links
-* []() - links
-* []() - links
-* []() - links
+* [Wired](http://www.wired.com/2015/11/googles-open-source-ai-tensorflow-signals-fast-changing-hardware-world/) - Tensorflow will change the world
+* [Wired](http://www.wired.com/2015/11/tensorflow-alone-will-not-revolutionize-ai/) - Tensorflow will actually not change the world
+ 
 
 ### Deep Learning and more
 * [Ben Graham](http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/graham/) - deep net convolution networks
