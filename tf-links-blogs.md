@@ -18,7 +18,7 @@ This page collects some of the recent interesting articles regading the release 
 * [MRI classification](http://brage.bibsys.no/xmlui/bitstream/handle/11250/293860/15-00486-11%20Masteravhandling%20235135_1_1.pdf) - Automatic Classification of Alzheimer’s Disease from Structural MRI
 
 ### Deep learning systems
-* [Torch]() - by Facebook
+* [Torch](http://torch.ch/) - scientific computing framework with machine learning support by [Facebook AI Research](https://research.facebook.com/blog/879898285375829/fair-open-sources-deep-learning-modules-for-torch/)
 * [Veles](https://velesnet.ml/) - Distributed Deep Learning Platform by Samsung
 * []() - by Microsoft
 
