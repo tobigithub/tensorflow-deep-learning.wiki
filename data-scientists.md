@@ -1,7 +1,7 @@
 Well I got news for you, [pigeons](http://www.theguardian.com/society/2015/nov/19/pigeons-can-identify-cancerous-tissue-on-x-rays-study-finds) are smarter than artificial intelligence (AI) algorithms. So why bother becoming a data scientist and applying AI algorithms? Because demand is high, unless [pigeons](http://www.nbcnews.com/health/health-news/bird-brain-pigeons-make-good-pathologists-study-finds-n465787) take over. 
 
 ### So what does a data scientists do? 
-They try to make sense out of the soup ([source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8)). From big data interpretations (what does that mean?), to language recognition, cancer research, image classification, credit analysis to emerging trend analysis. Anything that can be solved with statistics, machine learning and AI applications.
+They try to make sense out of the soup ([source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8)). From big data interpretations (what does that mean?), to language recognition, cancer research, image classification, credit analysis, emerging trend analysis to paranoids monitoring. Anything that can be solved with statistics, machine learning and AI applications.
 
 ### How much does a data scientists earn?
 
@@ -16,7 +16,7 @@ They try to make sense out of the soup ([source](https://www.google.com/search?q
 
 ### Where do data scientists and ML/AI artists work?
 
-They actually work everywhere, insurers, banks, software companies (Yahoo, IBM), government, universities, start-ups. Plus in case you did not receive the memo also for 
+They actually work everywhere, insurers, banks, software companies (Yahoo, IBM), government, universities, start-ups. Plus in case you did not receive the memo also for [TensorFlow]()
 
 * Google [AI jobs](https://www.google.com/about/careers/search#t=sq&q=j&d=artificial%2520intelligence&li=10&j=artificial%2520intelligence) - Artificial Intelligence and ML careers at Alphabet
 
@@ -24,9 +24,9 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * Apple [Ml jobs](https://jobs.apple.com/us/search?#&ss=machine%20learning&t=0&so=&lo=0*USA&pN=0) - machine learning jobs at Apple
 
-* Lockheed Martin [Data Scientist Jobs](https://search.lockheedmartinjobs.com/ListJobs/ByKeyword/Data-Scientist/)
+* Lockheed Martin [Data Scientist Jobs](https://search.lockheedmartinjobs.com/ListJobs/ByKeyword/Data-Scientist/) - data scientist jobs at  Lockheed Martin
 
-
+* Yahoo [ML jobs](https://tas-yahoo.taleo.net/careersection/yahoo_global_cs/jobsearch.ftl?lang=en&ylng=en&yloc=gl&radiusType=K&searchExpanded=false&radius=1&portal=8140453570&keywordtmp=machine+learning&jobfield=-1&location=-1&keyword=machine+learning) - machine learning jobs at Yahoo
 
 
 
