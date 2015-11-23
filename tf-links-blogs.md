@@ -17,6 +17,10 @@ This page collects some of the recent interesting articles regading the release 
 * [DL tutorials](http://deeplearning.net/tutorial/) - deep learning tutorials
 * [MRI classification](http://brage.bibsys.no/xmlui/bitstream/handle/11250/293860/15-00486-11%20Masteravhandling%20235135_1_1.pdf) - Automatic Classification of Alzheimer’s Disease from Structural MRI
 
+### Deep learning systems
+* [Torch]() - by Facebook
+* [Veles](https://velesnet.ml/) - Distributed Deep Learning Platform by Samsung
+* []() - by Microsoft
 
 
 
