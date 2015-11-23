@@ -14,6 +14,7 @@ This page collects some of the recent interesting articles regarding the release
 ### Blogs
 * [indico tf](https://indico.io/blog/indico-tensorflow/) - The indico Machine Learning Team’s Take on TensorFlow
 * [kivantium@hatena](http://kivantium.hateblo.jp/entry/2015/11/18/233834) - no idea, but looks convincing
+* [Pigeon AI] (http://www.theguardian.com/society/2015/nov/19/pigeons-can-identify-cancerous-tissue-on-x-rays-study-finds) - Pigeons are smarter than most AI
  
  
 
@@ -23,9 +24,9 @@ This page collects some of the recent interesting articles regarding the release
 * [MRI classification](http://brage.bibsys.no/xmlui/bitstream/handle/11250/293860/15-00486-11%20Masteravhandling%20235135_1_1.pdf) - Automatic Classification of Alzheimer’s Disease from Structural MRI
 
 ### Deep learning systems
-* [Torch](http://torch.ch/) - scientific computing framework with machine learning support with modules from  [Facebook AI Research](https://research.facebook.com/blog/879898285375829/fair-open-sources-deep-learning-modules-for-torch/)
+* [Torch](http://torch.ch/) - scientific computing framework with machine learning support with additional modules from  [Facebook AI Research](https://research.facebook.com/blog/879898285375829/fair-open-sources-deep-learning-modules-for-torch/)
 * [Veles](https://velesnet.ml/) - Distributed Deep Learning Platform by Samsung
-* []() - by Microsoft
+* [DMTK](http://www.dmtk.io/) - Distributed Machine Learning Toolkit by Microsoft
 
 
 
