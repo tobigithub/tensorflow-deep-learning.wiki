@@ -14,9 +14,17 @@ They try to make sense out of the soup ([source](https://www.google.com/search?q
 
  Source: [Google](https://www.google.com/?gws_rd=ssl#q=data+scientist+income)
 
-Where do data scientists and ML/AI artists work?
+### Where do data scientists and ML/AI artists work?
 
-* Google [AI](https://www.google.com/about/careers/search#t=sq&q=j&d=artificial%2520intelligence&li=10&j=artificial%2520intelligence) - AI and ML careers
+They actually work everywhere, insurers, banks, software companies (Yahoo, IBM), government, universities, start-ups. Plus in case you did not receive the memo also for 
+
+* Google [AI jobs](https://www.google.com/about/careers/search#t=sq&q=j&d=artificial%2520intelligence&li=10&j=artificial%2520intelligence) - Artificial Intelligence and ML careers at Alphabet
+
+* Microsoft [ML jobs](https://careers.microsoft.com/search.aspx#&&p2=all&p1=all&p3=all&p4=all&p0=machine+learning&p5=all) - ML careers at Microsoft (no worries its not 500 open ML jobs just a bad search engine)
+
+* Apple [Ml jobs] (https://jobs.apple.com/us/search?#&ss=machine%20learning&t=0&so=&lo=0*USA&pN=0) - machine learning jobs at Apple
+
+
 
 
 
