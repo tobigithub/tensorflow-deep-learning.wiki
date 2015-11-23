@@ -3,7 +3,7 @@ Well I got news for you, [pigeons](http://www.theguardian.com/society/2015/nov/1
 ### So what does a data scientists do? 
 They try to make sense out of the soup [source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8). 
 
-### How much do data scientists earn? Source: [Google](https://www.google.com/?gws_rd=ssl#q=data+scientist+income)
+### How much do data scientists earn?
 
 | Job Title                | Salary   |
 |--------------------------|----------|
@@ -11,6 +11,8 @@ They try to make sense out of the soup [source](https://www.google.com/search?q=
 | Twitter Data Scientist   | $134,861 |
 | Microsoft Data Scientist | $117,846 |
 | Airbnb Data Scientist    | $119,110 |
+
+ Source: [Google](https://www.google.com/?gws_rd=ssl#q=data+scientist+income)
 
 
 
