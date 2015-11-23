@@ -10,6 +10,11 @@ This page collects some of the recent interesting articles regading the release 
 ### Links
 * [Wired](http://www.wired.com/2015/11/googles-open-source-ai-tensorflow-signals-fast-changing-hardware-world/) - Tensorflow will change the world
 * [Wired](http://www.wired.com/2015/11/tensorflow-alone-will-not-revolutionize-ai/) - Tensorflow will actually not change the world
+* [Stephen Hawking](http://www.bbc.com/news/technology-30290540) - AI will kill us
+* [Eric Horvitz](http://www.bbc.com/news/technology-31023741) - AI will not kill us 
+* [Isaac Asimov](https://en.wikipedia.org/wiki/Three_Laws_of_Robotics) - Three robotic laws will protect us
+* [Daniel Wilson](http://gizmodo.com/5260042/asimovs-laws-of-robotics-are-total-bs) - Three robotic laws will actually not protect us
+
  
 
 ### Deep Learning and more
@@ -18,7 +23,7 @@ This page collects some of the recent interesting articles regading the release 
 * [MRI classification](http://brage.bibsys.no/xmlui/bitstream/handle/11250/293860/15-00486-11%20Masteravhandling%20235135_1_1.pdf) - Automatic Classification of Alzheimer’s Disease from Structural MRI
 
 ### Deep learning systems
-* [Torch](http://torch.ch/) - scientific computing framework with machine learning support by [Facebook AI Research](https://research.facebook.com/blog/879898285375829/fair-open-sources-deep-learning-modules-for-torch/)
+* [Torch](http://torch.ch/) - scientific computing framework with machine learning support with modules from  [Facebook AI Research](https://research.facebook.com/blog/879898285375829/fair-open-sources-deep-learning-modules-for-torch/)
 * [Veles](https://velesnet.ml/) - Distributed Deep Learning Platform by Samsung
 * []() - by Microsoft
 
