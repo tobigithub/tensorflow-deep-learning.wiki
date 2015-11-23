@@ -1,4 +1,13 @@
-This page collects some of the recent interesting articles regading the release of tensorflow.
+This page collects some of the recent interesting articles regarding the release of tensorflow.
+
+
+### Links
+* [Wired](http://www.wired.com/2015/11/googles-open-source-ai-tensorflow-signals-fast-changing-hardware-world/) - Tensorflow will change the world
+* [Wired](http://www.wired.com/2015/11/tensorflow-alone-will-not-revolutionize-ai/) - Tensorflow will actually not change the world
+* [Stephen Hawking](http://www.bbc.com/news/technology-30290540) - AI will kill us
+* [Eric Horvitz](http://www.bbc.com/news/technology-31023741) - AI will actually not kill us 
+* [Isaac Asimov](https://en.wikipedia.org/wiki/Three_Laws_of_Robotics) - Three robotic laws will protect us
+* [Daniel Wilson](http://gizmodo.com/5260042/asimovs-laws-of-robotics-are-total-bs) - Three robotic laws will actually not protect us
 
 
 
@@ -6,15 +15,6 @@ This page collects some of the recent interesting articles regading the release 
 * [indico tf](https://indico.io/blog/indico-tensorflow/) - The indico Machine Learning Team’s Take on TensorFlow
 * [kivantium@hatena](http://kivantium.hateblo.jp/entry/2015/11/18/233834) - no idea, but looks convincing
  
-
-### Links
-* [Wired](http://www.wired.com/2015/11/googles-open-source-ai-tensorflow-signals-fast-changing-hardware-world/) - Tensorflow will change the world
-* [Wired](http://www.wired.com/2015/11/tensorflow-alone-will-not-revolutionize-ai/) - Tensorflow will actually not change the world
-* [Stephen Hawking](http://www.bbc.com/news/technology-30290540) - AI will kill us
-* [Eric Horvitz](http://www.bbc.com/news/technology-31023741) - AI will not kill us 
-* [Isaac Asimov](https://en.wikipedia.org/wiki/Three_Laws_of_Robotics) - Three robotic laws will protect us
-* [Daniel Wilson](http://gizmodo.com/5260042/asimovs-laws-of-robotics-are-total-bs) - Three robotic laws will actually not protect us
-
  
 
 ### Deep Learning and more
