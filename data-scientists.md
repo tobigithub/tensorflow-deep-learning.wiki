@@ -1,7 +1,7 @@
 Well I got news for you, [pigeons](http://www.theguardian.com/society/2015/nov/19/pigeons-can-identify-cancerous-tissue-on-x-rays-study-finds) are smarter than artificial intelligence (AI) algorithms. So why bother becoming a data scientist and applying AI algorithms? Because demand is high, unless [pigeons](http://www.nbcnews.com/health/health-news/bird-brain-pigeons-make-good-pathologists-study-finds-n465787) take over. 
 
 ### So what does a data scientists do? 
-They try to make sense out of the soup ([source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8)). 
+They try to make sense out of the soup ([source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8)). From big data interpretations (what does that mean?), to language recognition, cancer research, image classification, credit analysis to emerging trend analysis. Anything that can be solved with statistics, machine learning and AI applications.
 
 ### How much does a data scientists earn?
 
@@ -22,7 +22,10 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * Microsoft [ML jobs](https://careers.microsoft.com/search.aspx#&&p2=all&p1=all&p3=all&p4=all&p0=machine+learning&p5=all) - ML careers at Microsoft (no worries its not 500 open ML jobs just a bad search engine)
 
-* Apple [Ml jobs] (https://jobs.apple.com/us/search?#&ss=machine%20learning&t=0&so=&lo=0*USA&pN=0) - machine learning jobs at Apple
+* Apple [Ml jobs](https://jobs.apple.com/us/search?#&ss=machine%20learning&t=0&so=&lo=0*USA&pN=0) - machine learning jobs at Apple
+
+* Lockheed Martin [Data Scientist Jobs](https://search.lockheedmartinjobs.com/ListJobs/ByKeyword/Data-Scientist/)
+
 
 
 
