@@ -3,7 +3,7 @@ Well I got news for you, [pigeons](http://www.theguardian.com/society/2015/nov/1
 ### So what does a data scientists do? 
 They try to make sense out of the soup [source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8). 
 
-### How much do data scientists earn?
+### How much does a data scientists earn?
 
 | Job Title                | Salary   |
 |--------------------------|----------|
