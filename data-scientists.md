@@ -16,17 +16,17 @@ They try to make sense out of the soup ([source](https://www.google.com/search?q
 
 ### Where do data scientists and ML/AI artists work?
 
-They actually work everywhere, insurers, banks, software companies (Yahoo, IBM), government, universities, start-ups. Plus in case you did not receive the memo also for [TensorFlow]()
+They actually work everywhere, insurers, banks, software companies (Yahoo, IBM), government, universities, start-ups. Plus in case you did not receive the memo also for [TensorFlow](https://g.co/brainresidency). Below are a few random examples, I have no idea who is the largest employer of AI and ML artists.
 
-* Google [AI jobs](https://www.google.com/about/careers/search#t=sq&q=j&d=artificial%2520intelligence&li=10&j=artificial%2520intelligence) - Artificial Intelligence and ML careers at Alphabet
+* [Google AI jobs](https://www.google.com/about/careers/search#t=sq&q=j&d=artificial%2520intelligence&li=10&j=artificial%2520intelligence) - Artificial Intelligence and ML careers at Alphabet
 
-* Microsoft [ML jobs](https://careers.microsoft.com/search.aspx#&&p2=all&p1=all&p3=all&p4=all&p0=machine+learning&p5=all) - ML careers at Microsoft (no worries its not 500 open ML jobs just a bad search engine)
+* [Microsoft ML jobs](https://careers.microsoft.com/search.aspx#&&p2=all&p1=all&p3=all&p4=all&p0=machine+learning&p5=all) - ML careers at Microsoft (no worries its not 500 open ML jobs just a bad search engine)
 
-* Apple [Ml jobs](https://jobs.apple.com/us/search?#&ss=machine%20learning&t=0&so=&lo=0*USA&pN=0) - machine learning jobs at Apple
+* [Apple ML jobs](https://jobs.apple.com/us/search?#&ss=machine%20learning&t=0&so=&lo=0*USA&pN=0) - machine learning jobs at Apple
 
-* Lockheed Martin [Data Scientist Jobs](https://search.lockheedmartinjobs.com/ListJobs/ByKeyword/Data-Scientist/) - data scientist jobs at  Lockheed Martin
+* [Lockheed Martin Data Scientist Jobs](https://search.lockheedmartinjobs.com/ListJobs/ByKeyword/Data-Scientist/) - data scientist jobs at  Lockheed Martin
 
-* Yahoo [ML jobs](https://tas-yahoo.taleo.net/careersection/yahoo_global_cs/jobsearch.ftl?lang=en&ylng=en&yloc=gl&radiusType=K&searchExpanded=false&radius=1&portal=8140453570&keywordtmp=machine+learning&jobfield=-1&location=-1&keyword=machine+learning) - machine learning jobs at Yahoo
+* [Yahoo ML jobs](https://tas-yahoo.taleo.net/careersection/yahoo_global_cs/jobsearch.ftl?lang=en&ylng=en&yloc=gl&radiusType=K&searchExpanded=false&radius=1&portal=8140453570&keywordtmp=machine+learning&jobfield=-1&location=-1&keyword=machine+learning) - machine learning jobs at Yahoo
 
 
 
