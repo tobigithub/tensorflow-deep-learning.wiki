@@ -102,8 +102,18 @@ With that we can open the address http://localhost:6006 in a local web browser s
 
 ![cifar10-tensorboard-200k](https://cloud.githubusercontent.com/assets/2569565/11326513/5e8c42da-9120-11e5-8b56-53b42bf122bf.PNG)
 
+From time to time, we can call **cifar10_eval.py** to get the precision of the calculation or or how often the top prediction matches the true label of the image. Don't be afraid if there is some warning salad, grep/grab the precision value from the output.
+
+````
+python cifar10_eval.py
+
+2015-11-23 22:33:43.662213: precision @ 1 = 0.855
+
+```
+
+
 Training result:
-According to the [source code] (https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py.
+According to the official [source code] (https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py.
 
 ````
 # Source: cifar10_train.py
