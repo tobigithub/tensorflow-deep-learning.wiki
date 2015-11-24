@@ -126,3 +126,6 @@ System        | Step Time (sec/batch)  |     Accuracy
 * [cifar10@qiita](http://qiita.com/naomi7325/items/789b256a2c61dbe8ed00) - cifar10 and TensorFlow (GPU版) を Ubuntu にインストールしてみた
 
 * [cifar@tensorboard](http://tensorflow.org/tensorboard/cifar.html) - Investigating variable input/output on Tesla GPUs
+
+* [cifar10@TF](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/g3doc/tutorials/deep_cnn/index.md) - The tutorial which explains all additional ideas and commands 
+
