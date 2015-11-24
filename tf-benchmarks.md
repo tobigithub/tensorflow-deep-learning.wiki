@@ -60,8 +60,8 @@ _Source 8:_
 Core i7-2600K 4.2 GHz (2011) CPU only running Oracle Virtual Box with Ubuntu 13 (EOL)
 
 _Source 9:_  
-Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) each with 2496 CUDA Cores
-[Source](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_multi_gpu_train.py)
+Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) each with 2496 CUDA Cores  
+[source](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_multi_gpu_train.py)
 
 ----
 
