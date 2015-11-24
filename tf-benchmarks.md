@@ -50,11 +50,6 @@ On a single Tesla K40, cifar10_train.py processes a single batch of 128 images
 in 0.25-0.35 sec (i.e. 350 - 600 images /sec). The model reaches ~86%
 accuracy after 100K steps in 8 hours of training time. ([source](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/cifar10/cifar10_eval.py))
 
-_Source 6 & 7:_  
-Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) each with 2496 CUDA Cores
-
-[Source](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_multi_gpu_train.py)
-
 With batch_size 128.  
 System        | Step Time (sec/batch)  |     Accuracy  
 1 Tesla K20m  | 0.35-0.60              | ~86% at 60K steps  (5 hours)  
@@ -63,6 +58,10 @@ System        | Step Time (sec/batch)  |     Accuracy
 
 _Source 8:_  
 Core i7-2600K 4.2 GHz (2011) CPU only running Oracle Virtual Box with Ubuntu 13 (EOL)
+
+_Source 9:_  
+Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) each with 2496 CUDA Cores
+[Source](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_multi_gpu_train.py)
 
 ----
 
