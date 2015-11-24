@@ -19,6 +19,7 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 | 6   | Tesla K40             | 350.0        |  0.250    | price: $3000        | 0.16    |
 | 7   | Tesla K20             | NA           |  0.350    | price: $2000        | NA      |
 | 8   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330         | 0.69    |
+| 9   | 4x NVIDIA Tesla K20M  | NA           |  0.100    | price: $10996       | NA      | 
 
 One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with **i7-3770K & GTX 970** will give you the best bang for the buck. The fastest is the computer with 2x Nvidia Titan X.  
 
@@ -48,6 +49,11 @@ _Source 6 & 7:_
 On a single Tesla K40, cifar10_train.py processes a single batch of 128 images
 in 0.25-0.35 sec (i.e. 350 - 600 images /sec). The model reaches ~86%
 accuracy after 100K steps in 8 hours of training time. ([source](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/cifar10/cifar10_eval.py))
+
+_Source 6 & 7:_  
+Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) each with 2496 CUDA Cores
+
+[Source](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_multi_gpu_train.py)
 
 With batch_size 128.  
 System        | Step Time (sec/batch)  |     Accuracy  
