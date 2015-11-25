@@ -1,4 +1,4 @@
-Well I got news for you, [pigeons](http://www.theguardian.com/society/2015/nov/19/pigeons-can-identify-cancerous-tissue-on-x-rays-study-finds) are smarter than artificial intelligence (AI) algorithms. So why bother becoming a data scientist and applying AI algorithms? Because demand is high, unless [pigeons](http://www.nbcnews.com/health/health-news/bird-brain-pigeons-make-good-pathologists-study-finds-n465787) take over. 
+Well I got news for you, [pigeons](http://www.theguardian.com/society/2015/nov/19/pigeons-can-identify-cancerous-tissue-on-x-rays-study-finds) are smarter than artificial intelligence (AI) algorithms. So why bother becoming a data scientist and applying AI and machine learning algorithms? Because demand is high, unless [pigeons](http://www.nbcnews.com/health/health-news/bird-brain-pigeons-make-good-pathologists-study-finds-n465787) take over. 
 
 ### So what does a data scientists do? 
 They try to make sense out of the soup ([source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8)). From big data interpretations (what does that mean?), to language recognition, cancer research, image classification, credit analysis, emerging trend analysis to paranoids monitoring. Anything that can be solved with statistics, visualizations, machine learning and AI applications.
@@ -27,6 +27,9 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 * [Lockheed Martin Data Scientist Jobs](https://search.lockheedmartinjobs.com/ListJobs/ByKeyword/Data-Scientist/) - data scientist jobs at  Lockheed Martin
 
 * [Yahoo ML jobs](https://tas-yahoo.taleo.net/careersection/yahoo_global_cs/jobsearch.ftl?lang=en&ylng=en&yloc=gl&radiusType=K&searchExpanded=false&radius=1&portal=8140453570&keywordtmp=machine+learning&jobfield=-1&location=-1&keyword=machine+learning) - machine learning jobs at Yahoo
+
+[IBM Machine Learning jobs](https://krb-jobs.brassring.com/1033/ASP/TG/cim_home.asp?partnerid=26059&siteid=5016) - external job website from IBM
+
 
 
 
