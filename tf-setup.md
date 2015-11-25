@@ -71,9 +71,15 @@ The native 2.7 Python version misses many packages, a number of packages are als
 # be aware that future tensorflow updates are not captured with that (yet)
 4) call python and test hello-tensorflow.py
 ```
-Also be aware that the tensorflow package is now part of anaconda packages and libraries and potentially other directories. Some of the tensorflow binaries were directly copied to /anaconda2/bin
+Also be aware that the tensorflow package is now part of anaconda packages and libraries and potentially other directories such as /anaconda2/pkgs/tensorflow-0.5.0-py27_2/lib/python2.7/site-packages/tensorflow/. Some of the tensorflow binaries were directly copied to /anaconda2/bin
+
 ```
-/anaconda2/pkgs/tensorflow-0.5.0-py27_2/lib/python2.7/site-packages/tensorflow/
+ubuntu14@ubuntu14-VirtualBox:~/anaconda2/bin$ ls -l ten*
+-rwxr-xr-x 1 tensorboard
+-rwxr-xr-x 1 tensorflow_model_cifar10_eval
+-rwxr-xr-x 1 tensorflow_model_cifar10_multi_gpu_train
+-rwxr-xr-x 1 tensorflow_model_cifar10_train
+-rwxr-xr-x 1 tensorflow_model_mnist_convolutional
 ````
 
 
