@@ -80,6 +80,11 @@ The program will then run endlessly on a CPU only. I suspected 4 hours on GPU (s
 2015-11-23 20:25:57.075866: step 390320, loss = 0.12 (222.5 examples/sec; 0.575 sec/batch)
 2015-11-23 20:26:02.874600: step 390330, loss = 0.10 (226.9 examples/sec; 0.564 sec/batch)
 2015-11-23 20:26:08.801202: step 390340, loss = 0.10 (211.3 examples/sec; 0.606 sec/batch)
+...
+2015-11-24 18:22:30.846715: step 518730, loss = 0.10 (211.4 examples/sec; 0.606 sec/batch)
+2015-11-24 18:22:36.841336: step 518740, loss = 0.10 (209.6 examples/sec; 0.611 sec/batch)
+2015-11-24 18:22:42.813667: step 518750, loss = 0.11 (220.2 examples/sec; 0.581 sec/batch)
+2015-11-24 18:22:48.861087: step 518760, loss = 0.09 (217.1 examples/sec; 0.590 sec/batch)
 ```
 
 Using [TensorBoard](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard) we will get real graphs and real information instead of 684618ms and step 108940 or loss = 0.57, my loss, your loss??? The TensorBoard application can be started for the cifar10 example via the command:
