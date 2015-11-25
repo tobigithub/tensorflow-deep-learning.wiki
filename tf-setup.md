@@ -60,7 +60,7 @@ print sess.run(hello)
 ````
 
 ---
-### **TensorFlow and Anaconda Python in Ubuntu
+### **TensorFlow and Anaconda Python in Ubuntu**
 The native 2.7 Python version misses many packages, a number of packages are also required by tensorflow, otherwise errors occour. Using the Anaconda Python distribution over 300 additional packages are installed. [Source](http://stackoverflow.com/questions/33646541/tensorflow-and-anaconda-on-ubuntu)
 
 ```
