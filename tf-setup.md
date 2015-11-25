@@ -60,7 +60,19 @@ print sess.run(hello)
 ````
 
 ---
+### **TensorFlow and Anaconda Python in Ubuntu
+The native 2.7 Python version misses many packages, a number of packages are also required by tensorflow, otherwise errors occour. Using the Anaconda Python distribution over 300 additional packages are installed. [Source](http://stackoverflow.com/questions/33646541/tensorflow-and-anaconda-on-ubuntu)
 
+```
+1) Download anaconda Python 2.7 from https://www.continuum.io/downloads
+2) bash Anaconda2-2.4.0-Linux-x86_64.sh
+# answer yes to license and yes to adding anaconda to the .bashrc configuration file
+3) conda install -c https://conda.anaconda.org/jjhelmus tensorflow
+# be aware that future tensorflow updates are not captured with that (yet)
+4) call python and test hello-tensorflow.py
+```
+
+---
 ### **MacOSX installation**
 
 That works, I have seen it. 
