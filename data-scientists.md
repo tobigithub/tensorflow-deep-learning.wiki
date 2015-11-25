@@ -28,7 +28,7 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * [Yahoo ML jobs](https://tas-yahoo.taleo.net/careersection/yahoo_global_cs/jobsearch.ftl?lang=en&ylng=en&yloc=gl&radiusType=K&searchExpanded=false&radius=1&portal=8140453570&keywordtmp=machine+learning&jobfield=-1&location=-1&keyword=machine+learning) - machine learning jobs at Yahoo
 
-[IBM Machine Learning jobs](https://krb-jobs.brassring.com/1033/ASP/TG/cim_home.asp?partnerid=26059&siteid=5016) - external job website from IBM
+* [IBM Machine Learning jobs](https://krb-jobs.brassring.com/1033/ASP/TG/cim_home.asp?partnerid=26059&siteid=5016) - external job website from IBM
 
 
 
