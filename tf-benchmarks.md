@@ -2,7 +2,7 @@
 
 Based on the ML principle "don't believe benchmarks that you did not falsify yourself" I will try to benchmark my own systems. Unfortunately the (stubborn) WINDOWS snubbing by tensorflow limits my benchmarks to VMs. And no GPUs in virtual machines. Didn't Bill Gates recently save Google, they could be a bit more graceful, or was it [Apple](http://www.wired.com/2009/08/dayintech_0806/)? Anyway, here are some collections of benchmarks from different sources.
 
-Benchmarks can be geared towards accuracy, standard deviations/errors, memory consumption, performance and parallel scaling. It becomes clear very soon that using tensorflow with CPUs only maybe cheap, but not very fast. See for example below the cifar10 example with dual GPU setups. TensorFlow maybe not the fastest and most accurate algorithm, but may scale well with the use addition GPUs. 
+Benchmarks can be geared towards accuracy, standard deviations/errors, memory consumption, performance and parallel scaling. It becomes clear very soon that using tensorflow with CPUs only maybe cheap, but not very fast. See for example below the cifar10 example with dual GPU setups. TensorFlow may [not be the fastest](https://github.com/soumith/convnet-benchmarks/blob/master/README.md) and most accurate algorithm, but may scale well with the use addition GPUs. 
 
 ----
 
