@@ -18,7 +18,7 @@ git clone https://github.com/tensorflow/tensorflow.git
 Then we can change into the tensorflow directory and start 
 
 ````
-python tensorflow/models/image/cifar10/cifar10.py
+python tensorflow/models/image/cifar10/cifar10_train.py
 ````
 
 After starting the program will create /tmp/cifar10_data with the downloaded files from the cifar-10 repository. On a side note cifar10_multi_gpu_train.py  will run on a CPU even without any CUDA installed.
