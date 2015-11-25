@@ -23,7 +23,7 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 
 One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with **i7-3770K & GTX 970** will give you the best bang for the buck. The fastest is the computer with 2x Nvidia Titan X for private use and  4 Tesla cards for business use.  
 
-Now the table above is just for academic exercises, system costs are at least double the price, at of course energy costs will eat away personal budgets very quickly. A Titan X under full power consumes around [250 Watts](http://www.tomshardware.com/reviews/nvidia-geforce-gtx-titan-x-gm200-maxwell,4091-5.html) meaning 4 cards under full power will eat 1 kW. Meaning if the computer runs full load for 20h a day it will consume 20kWh (kilo Watt hours). Energy costs will be 20 kWh × $0.05f/kWh = $1.00 in the US per day. For 360 days = 360 bucks. Thats just the GPUs and not the whole system. 
+Now the table above is just for academic exercises, system costs are at least double the price, and of course energy costs will eat away personal budgets very quickly. A Titan X under full power consumes around [250 Watts](http://www.tomshardware.com/reviews/nvidia-geforce-gtx-titan-x-gm200-maxwell,4091-5.html) meaning 4 cards under full power will eat 1 kW. Meaning if the computer runs full load for 20h a day it will consume 20kWh (kilo Watt hours). Energy costs will be 20 kWh × $0.05f/kWh = $1.00 in the US per day. For 360 days = 360 bucks. Thats just the GPUs and not the whole system. 
 
 _Source 1 and 2:_   
 Geforce TitanX, Core Clock 1127 MHz ; 3072 CUDA Cores; no CPU info.
