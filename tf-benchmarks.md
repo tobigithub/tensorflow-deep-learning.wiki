@@ -71,6 +71,8 @@ LINKS:
 
 [ConvNet Benchmarks] (https://github.com/soumith/convnet-benchmarks/blob/master/README.md) - benchmarking convolutional neural network implementations such as Narvana or caffe
 
+[TF performance@Quroa](https://www.quora.com/Why-is-the-first-release-of-TensorFlow-performing-poor-average-on-benchmarks-despite-Googles-resources) - Why is the (first release) tensorflow performance poor? 
+
 [Pick a DL algorithm](http://venturebeat.com/2015/11/14/deep-learning-frameworks/) - deep learning frameworks surveyed by VentureBeat
 
 [Samsung Veles](https://velesnet.ml/benchmarks/) - Benchmarks for Samsung Veles deep learning
