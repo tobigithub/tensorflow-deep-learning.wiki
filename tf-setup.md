@@ -71,6 +71,13 @@ The native 2.7 Python version misses many packages, a number of packages are als
 # be aware that future tensorflow updates are not captured with that (yet)
 4) call python and test hello-tensorflow.py
 ```
+Also be aware that the tensorflow package is now part of anaconda packages and libraries and potentially other directories. Some of the tensorflow binaries were directly copied to amaconda2/bin
+```
+/anaconda2/pkgs/tensorflow-0.5.0-py27_2/lib/python2.7/site-packages/tensorflow/
+````
+
+
+
 
 ---
 ### **MacOSX installation**
