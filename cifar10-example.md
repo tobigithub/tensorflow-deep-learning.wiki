@@ -21,9 +21,7 @@ Then we can change into the tensorflow directory and start
 python tensorflow/models/image/cifar10/cifar10.py
 ````
 
-
-
-After starting the program will create /tmp/cifar10_data with the downloaded files from the cifar-10 repository.
+After starting the program will create /tmp/cifar10_data with the downloaded files from the cifar-10 repository. It will later on magically invoke cifar10_multi_gpu_train.py and run even on a CPU only without any CUDA installed.
 
 ````
 vm@ubuntu:/tmp/cifar10_data/cifar-10-batches-bin$ ls -l
