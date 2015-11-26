@@ -1,5 +1,12 @@
 The [Alexnet demo](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/alexnet/alexnet_benchmark.py) is a timing benchmark for AlexNet inference.
 
+We can run a very short demo to see how it performs and then do the larger 100x120 test below. The commands below come from a docker run. Inside the docker installation we can then run 
+
+```
+cd tensorflow
+python tensorflow/models/image/alexnet/alexnet_benchmark.py --batch_size 10  --num_batches 10
+``` 
+
 ```
 root@fb729273837c:/tensorflow# python tensorflow/models/image/alexnet/alexnet_benchmark.py --batch_size 10  --num_batches 10
 conv1   [10, 55, 55, 64]
@@ -15,6 +22,49 @@ I tensorflow/core/common_runtime/local_session.cc:45] Local session inter op par
 2015-11-26 20:50:38.064129: Forward across 10 steps, 0.170 +/- 0.058 sec / batch
 2015-11-26 20:50:54.550445: Forward-backward across 10 steps, 0.746 +/- 0.250 sec / batch
 ```
+
+The longer demo which also has reference data for GPUs can be invoked in the docker image by changing the batchsize and batch replications.
+
+```
+python tensorflow/models/image/alexnet/alexnet_benchmark.py --batch_size 128  --num_batches 100
+```
+which will create the output
+```
+root@fb729273837c:/tensorflow# python tensorflow/models/image/alexnet/alexnet_benchmark.py --batch_size 128  --num_batches 100
+conv1   [128, 55, 55, 64]
+pool1   [128, 27, 27, 64]
+conv2   [128, 27, 27, 192]
+pool2   [128, 13, 13, 192]
+conv3   [128, 13, 13, 384]
+conv4   [128, 13, 13, 256]
+conv5   [128, 13, 13, 256]
+pool5   [128, 6, 6, 256]
+I tensorflow/core/common_runtime/local_device.cc:25] Local device intra op parallelism threads: 8
+I tensorflow/core/common_runtime/local_session.cc:45] Local session inter op parallelism threads: 8
+2015-11-26 21:24:30.956213: step 10, duration = 2.271
+2015-11-26 21:24:53.889235: step 20, duration = 2.324
+2015-11-26 21:25:17.470194: step 30, duration = 2.380
+2015-11-26 21:25:40.652514: step 40, duration = 2.396
+2015-11-26 21:26:03.827588: step 50, duration = 2.367
+2015-11-26 21:26:26.532876: step 60, duration = 2.177
+2015-11-26 21:26:49.768012: step 70, duration = 2.293
+2015-11-26 21:27:12.705549: step 80, duration = 2.270
+2015-11-26 21:27:35.671724: step 90, duration = 2.283
+2015-11-26 21:27:56.601975: Forward across 100 steps, 2.285 +/- 0.239 sec / batch
+2015-11-26 21:31:22.048707: step 10, duration = 9.731
+2015-11-26 21:32:59.365643: step 20, duration = 9.663
+2015-11-26 21:34:36.980601: step 30, duration = 9.600
+2015-11-26 21:36:15.138785: step 40, duration = 10.290
+2015-11-26 21:37:53.282469: step 50, duration = 10.078
+2015-11-26 21:39:32.931147: step 60, duration = 9.891
+2015-11-26 21:41:12.224409: step 70, duration = 9.843
+2015-11-26 21:42:50.520298: step 80, duration = 9.710
+2015-11-26 21:44:27.532264: step 90, duration = 9.859
+2015-11-26 21:45:56.325980: Forward-backward across 100 steps, 9.721 +/- 0.993 sec / batch
+root@fb729273837c:/tensorflow# 
+
+```
+
 
 ---
 ### LINKS
