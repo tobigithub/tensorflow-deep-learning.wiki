@@ -82,7 +82,37 @@ ubuntu14@ubuntu14-VirtualBox:~/anaconda2/bin$ ls -l ten*
 -rwxr-xr-x 1 tensorflow_model_mnist_convolutional
 ````
 
+---
 
+### **TensorFlow and Python virtualenv Ubuntu**
+
+The virtualenv is a package to create virtual python environments. This package will solve some issues with TensorFlow, such as missing image display in tensorboard, but not all issues. 
+
+````
+
+# Install pyton virtual environment
+sudo apt-get install python-pip python-dev python-virtualenv
+virtualenv --system-site-packages ~/tensorflow
+cd ~/tensorflow
+
+# Now create pyhton virtual environment 
+source bin/activate
+
+# Now install tensorflow itself CPU only 
+# This will install tensorflow to ~/tensorflow/lib/python2.7/site-packages/tensorflow/
+pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.5.0-cp27-none-linux_x86_64.whl
+
+# install additional libraries (outside libs maybe used)
+pip install scipy[all]
+pip install ipython[all]
+
+# call an example program
+wget https://raw.githubusercontent.com/tobigithub/tensorflow-deep-learning/master/examples/hello-tensorflow.py
+python hello-tensorflow.py
+
+# Deactivate the virtualenv
+deactivate  
+````
 
 
 ---
