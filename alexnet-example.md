@@ -1,6 +1,6 @@
 The [Alexnet demo](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/alexnet/alexnet_benchmark.py) is a timing benchmark for AlexNet inference.
 
-We can run a very short demo to see how it performs and then do the larger 100x120 test below. The commands below come from a docker run. Inside the docker installation we can then run 
+We can run a very short demo with 10x10 to see how it performs. The commands below come from a docker run. Inside the docker installation we can then run.
 
 ```
 cd tensorflow
@@ -23,7 +23,7 @@ I tensorflow/core/common_runtime/local_session.cc:45] Local session inter op par
 2015-11-26 20:50:54.550445: Forward-backward across 10 steps, 0.746 +/- 0.250 sec / batch
 ```
 
-The longer demo which also has reference data for GPUs can be invoked in the docker image by changing the batchsize and batch replications.
+The longer demo which also has reference data for GPUs can be invoked in the docker image by changing the batchsize and batch replications. We call it with commandline options --batch_size 128  --num_batches 100
 
 ```
 python tensorflow/models/image/alexnet/alexnet_benchmark.py --batch_size 128  --num_batches 100
