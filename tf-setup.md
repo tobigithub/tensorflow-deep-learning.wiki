@@ -15,6 +15,7 @@ Recommended installation of tensorflow under WINDOWS:
 3. Proceed to use the Linux installation options.
 
 ---
+
 ### **TensorFlow with Docker installation Ubuntu LTE (recommended)**
 
 Many packages can fail, will fail. TF is no exception, with a large number of dependencies and libraries it surely will fail. Using docker visualization is probably the safest way to play around with TF. Docker should work under all OS. I use Ubuntu for brevety, but CentOS or El Capitan should work too.
@@ -30,10 +31,8 @@ After the TensorFlow docker image of  is installed you can check the size in /va
 sudo nano /var/lib/docker
 # Force OverlayFS for storage driver
 DOCKER_OPTS="$DOCKER_OPTS -s overlay"
-
-
-
-install
+```
+ 
 ---
 
 ### **TensorFlow LINUX and UBUNTU installation // CPU only**
