@@ -16,7 +16,7 @@ Recommended installation of tensorflow under WINDOWS:
 
 ---
 
-### **TensorFlow with Docker installation Ubuntu LTE (recommended)**
+### **TensorFlow with Docker installation Ubuntu LTE**
 
 Many packages can fail, will fail. TF is no exception, with a large number of dependencies and libraries it surely will fail. Using docker visualization is probably the safest way to play around with TF. Docker should work under all OS. I use Ubuntu for brevety, but CentOS or El Capitan should work too.
 
@@ -49,13 +49,17 @@ Status: Downloaded newer image for b.gcr.io/tensorflow/tensorflow-full:latest
 root@b09faa80dc37:~# 
 
 ```
-Alltough the image can be started and ready, the mandelbrot example can not be run, hence the docker image failed. Next steps would be the commands below to built everything ([source](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/tools/docker)). 
+Alltough the image can be started and ready, the mandelbrot example can not be run, hence the docker image failed. Next steps would be the commands below to built everything ([source](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/tools/docker)). The tensorflow-full requires a complete built first command is from the tf documentation the second one from an error fix. 
 
 ```
 git clone https://github.com/tensorflow/tensorflow
 sudo docker build -t $USER/tensorflow-full -f tensorflow/tensorflow/tools/docker/Dockerfile.cpu .
 ```
-
+or if code building fails use --recurse-submodules 
+```
+$ git clone --recurse-submodules https://github.com/tensorflow/tensorflow
+$ sudo docker build -t $USER/tensorflow-full -f tensorflow/tensorflow/tools/docker/Dockerfile.cpu .
+```
 
 
 After the TensorFlow docker image of  is installed you can check the size in /var/lib/docker. It will be probably around 2 Gbyte and ten instances/folders of TF are covered (no idea why). Also depending on random changes in UBUNTU you may have to modify the storage driver ([source](http://stackoverflow.com/questions/33073931/error-cannot-connect-to-the-docker-daemon-is-docker-d-running-on-this-host)). 
