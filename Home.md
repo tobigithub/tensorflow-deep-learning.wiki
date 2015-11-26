@@ -5,6 +5,7 @@ The tensorflow-deep-learning WIKI discusses examples and issues around Google's 
 *  tensorflow [Setup] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-setup)
 *  tensorflow [MNIST example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/mnist-convolutional-example)
 *  tensorflow [cifar10 example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/cifar10-example)
+*  tensorflow [General examples] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-general-examples)
 *  tensorflow [Benchmarks] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks)
 *  tensorflow [TensorBoard] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard)
 *  tensorflow [Data-scientists] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/data-scientists)
