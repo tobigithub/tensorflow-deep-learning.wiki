@@ -20,12 +20,15 @@ Recommended installation of tensorflow under WINDOWS:
 
 Many packages can fail, will fail. TF is no exception, with a large number of dependencies and libraries it surely will fail. Using docker visualization is probably the safest way to play around with TF. Docker should work under all OS. I use Ubuntu for brevety, but CentOS or El Capitan should work too.
 
-1) Install docker (OS and version dependent and quite complicated)
+1) Install docker (OS and version dependent and quite complicated)  
 http://docs.docker.com/engine/installation/ubuntulinux/
 
-2) Use the full tensorflow docker image
+2) Install the full tensorflow docker image
+```
+sudo docker run -it b.gcr.io/tensorflow/tensorflow-full
+```
 
-After the TensorFlow docker image of  is installed you can check the size in /var/lib/docker. It will be probably around 2 Gbyte and ten instances/folders of TF are covered (no idea why). Also depending on random changes in UBUNTU you may have to modify the storage driver ([source](http://stackoverflow.com/questions/33073931/error-cannot-connect-to-the-docker-daemon-is-docker-d-running-on-this-host)).
+After the TensorFlow docker image of  is installed you can check the size in /var/lib/docker. It will be probably around 2 Gbyte and ten instances/folders of TF are covered (no idea why). Also depending on random changes in UBUNTU you may have to modify the storage driver ([source](http://stackoverflow.com/questions/33073931/error-cannot-connect-to-the-docker-daemon-is-docker-d-running-on-this-host)). 
 
 ```
 sudo nano /var/lib/docker
