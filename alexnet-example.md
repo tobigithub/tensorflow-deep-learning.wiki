@@ -21,4 +21,4 @@ I tensorflow/core/common_runtime/local_session.cc:45] Local session inter op par
 
 * [Jetson TK1](http://www.drdobbs.com/embedded-systems/nvidia-jetson-tk1-reviewed/240168804) - Nvidia Jetson TK1 Reviewed
 * [JTK1 power](http://elinux.org/Jetson/Computer_Vision_Performance#Power_draw_during_computer_vision_tasks) - power draw of Jetson TK1 boards
-* []() - ACCELERATED COMPUTING: THE PATH FORWARD
+* []()  ACCELERATED COMPUTING: THE PATH FORWARD
