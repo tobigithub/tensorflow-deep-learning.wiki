@@ -1,4 +1,4 @@
-**Installing tensorflow** is relatively straightforward (easy). The TensorFlow tutorial website provides detailed [setup instructions](http://www.tensorflow.org/get_started/os_setup.md). TensorFlow can use CPU and GPU (graphic card streaming processors). **But wait a minute!** Where is Windows, where is OpenCL support? Well so far it is only supported under LINUX/UBUNTU and Mac OSX and NVIDIA CUDA.
+**Installing tensorflow** looks relatively straightforward (easy), similar to "how to build your own space shuttle". The TensorFlow tutorial website provides detailed [setup instructions](http://www.tensorflow.org/get_started/os_setup.md). TensorFlow can use CPU and GPU (graphic card streaming processors). **But wait a minute!** Where is Windows, where is OpenCL support? Well so far it is only supported under LINUX/UBUNTU and Mac OSX and NVIDIA CUDA.
 
 ----
 
