@@ -27,6 +27,29 @@ http://docs.docker.com/engine/installation/ubuntulinux/
 ```
 sudo docker run -it b.gcr.io/tensorflow/tensorflow-full
 ```
+```
+ubuntu@ubuntu-virtual-machine:~$ sudo docker run -it b.gcr.io/tensorflow/tensorflow-full
+Unable to find image 'b.gcr.io/tensorflow/tensorflow-full:latest' locally
+latest: Pulling from tensorflow/tensorflow-full
+c2360ebde114: Pull complete 
+7ec3c49697a3: Pull complete 
+786647746054: Pull complete 
+99290d26b5eb: Pull complete 
+2d5f8fd5f439: Pull complete 
+024084c8fcec: Pull complete 
+d1cea0cd4f37: Pull complete 
+1041a88b5eae: Pull complete 
+8143b28e5a79: Pull complete 
+760322cf243f: Pull complete 
+3c42ba122558: Pull complete 
+88fc44323a9a: Pull complete 
+edc3d721078b: Pull complete 
+Digest: sha256:82c4f725adad2196877dfe70d849024ec6e3940081a05a0555cee99c9b213b2d
+Status: Downloaded newer image for b.gcr.io/tensorflow/tensorflow-full:latest
+root@b09faa80dc37:~# 
+
+```
+
 
 After the TensorFlow docker image of  is installed you can check the size in /var/lib/docker. It will be probably around 2 Gbyte and ten instances/folders of TF are covered (no idea why). Also depending on random changes in UBUNTU you may have to modify the storage driver ([source](http://stackoverflow.com/questions/33073931/error-cannot-connect-to-the-docker-daemon-is-docker-d-running-on-this-host)). 
 
@@ -35,6 +58,8 @@ sudo nano /var/lib/docker
 # Force OverlayFS for storage driver
 DOCKER_OPTS="$DOCKER_OPTS -s overlay"
 ```
+
+
  
 ---
 
