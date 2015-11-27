@@ -93,6 +93,13 @@ The **final accuracy** for tensorflow word2vec_optimized.py using the text8 corp
 ---
 We can also see that batched version (word2vec_optimized.py) is highly efficient and uses around 90-100% of all CPU cores, whereas the non-batched version (word2vec.py) is slow and  inefficient and barely reaches 40% CPU utilization. 
 
+word2vec-optimized-tensorflow
+![word2vec-optimized-tensorflow](https://cloud.githubusercontent.com/assets/2569565/11447271/65903c18-94f8-11e5-965d-fe124e723cd5.PNG)
+----
+word2vec-tensorflow-not-optimized
+![word2vec-tensorflow-not-optimized](https://cloud.githubusercontent.com/assets/2569565/11447276/6f971aa6-94f8-11e5-9ceb-9c498d4c77f7.PNG)
+
+
 ---
 
 ### Links
