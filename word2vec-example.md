@@ -25,7 +25,8 @@ INFO: Found 10 targets...
 INFO: Elapsed time: 10.615s, Critical Path: 2.25s
 ```
 
-After that we can start the example python file by using the manual command from the readme. The tutorial code has two versions 
+After that we can start the example python file by using the manual command from the readme. The tutorial code has two versions of the multi-threaded word2vec, a batched and unbatched skip-gram model:
+
 * word2vec.py - a version of word2vec implemented using Tensorflow ops and minibatching.
 * word2vec_optimized.py - s version of word2vec implemented using C ops that does no minibatching.
 
