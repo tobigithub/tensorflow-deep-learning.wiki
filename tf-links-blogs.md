@@ -24,6 +24,7 @@ This page collects some of the recent interesting articles regarding the release
 * [Ben Graham](http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/graham/) - deep net convolution networks
 * [DL tutorials](http://deeplearning.net/tutorial/) - deep learning tutorials
 * [MRI classification](http://brage.bibsys.no/xmlui/bitstream/handle/11250/293860/15-00486-11%20Masteravhandling%20235135_1_1.pdf) - Automatic Classification of Alzheimer’s Disease from Structural MRI
+* [Large Neural Nets](http://stanford.edu/~rezab/nips2014workshop/slides/jeff.pdf) - Techniques and Systems for Training Large Neural Networks Quickly by Jeff Dean (Google Research)
 
 ### Deep learning systems
 * [Torch](http://torch.ch/) - scientific computing framework with machine learning support with additional modules from  [Facebook AI Research](https://research.facebook.com/blog/879898285375829/fair-open-sources-deep-learning-modules-for-torch/)
