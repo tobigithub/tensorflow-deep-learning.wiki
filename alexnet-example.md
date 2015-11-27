@@ -81,10 +81,7 @@ The TensorFlow AlexNet forward run is the most efficient from all three TF bench
 ----
 
 The TensorFlow AlexNet forward-backward run is much slower and CPU efficiency drops to 30% which also results in a 30-fold performance drop. 
-![tensorflow-alexnet-forward-backward-cpu-only](https://cloud.githubusercontent.com/assets/2569565/11434707/ba925b9c-9485-11e5-9fbf-1a7375dd8ac8.PNG)
-
-----
-
+![tensorflow-alexnet-forward-backward-cpu-only](https://cloud.githubusercontent.com/assets/2569565/11434707/ba925b9c-9485-11e5-9fbf-1a7375dd8ac8.PNG) 
 
 ---
 ### LINKS
