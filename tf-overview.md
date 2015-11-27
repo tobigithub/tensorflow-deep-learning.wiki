@@ -5,7 +5,7 @@ So what is TensorFlow in laymans terms? A software that can distinguish cats and
 ● 1st generation: DistBelief [Dean et al., NIPS 2012]  
 ● 2nd generation: TensorFlow (published Nov 2015)
 
-
+TensorFlow itself is written in C++ and currently has programming APIs for C++ and Python. The TF creators hope that the global community provides more APIs for a number of programming and scripting languages (JAVA, C#, R and others). TF is currently neither the fastest nor the most accurate algorithm or framework, but potentially can be very fast and scale very well with multiple GPUs (graphic cards).
 
 ----
 Links
