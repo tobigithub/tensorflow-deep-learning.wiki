@@ -90,5 +90,5 @@ root@fb729273837c:/tensorflow#
 * [word2vec](https://code.google.com/p/word2vec/) - computing continuous distributed representations of words
 * [word2vec@chalow](http://chalow.net/2014-05-21-1.html) - 手持ちの MacBook Air (OS X 10.9.2) で word2vec を動かしてみる
 * [word2vec@cnblogs](http://www.cnblogs.com/wowarsenal/p/3293586.html) - 用中文把玩Google开源的Deep-Learning项目word2vec
-* [](http://textminingonline.com/tag/word2vec-in-python) - 
+* [Word2Vec&GloVe](http://textminingonline.com/tag/word2vec-in-python) - Getting Started with Word2Vec and GloVe in Python
 
