@@ -1,5 +1,7 @@
 The [word2vec example](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/embedding) is an algorithm for computing continuous distributed representations of words. According to the [word2vec repository](https://code.google.com/p/word2vec/) it provides a provides an efficient implementation of the continuous bag-of-words and skip-gram architectures for computing vector representations of words. These representations can be subsequently used in many natural language processing applications and for further research. 
 
+The code is based on a the paper _Distributed Representations of Words and Phrases and their Compositionality_ by [Tomas Mikolov](https://scholar.google.com/citations?user=oBu8kMMAAAAJ&hl=en&oi=sra) et al. and a detailed explanation is covered in the [Word2Vec TF tutorial](http://www.tensorflow.org/tutorials/word2vec/index.html#vector-representations-of-words).
+
 ----
 
 The installation is best done in a docker image or with a full bazel installation. In the docker image or main execute the following code Below. The wget command will load the [text8 corpus](http://mattmahoney.net/dc/textdata) (30 MByte/100 MByte extracted) which starts with _anarchism originated as a term of abuse_. The file contains 17,005,207 words in 100,000,000 characters. 
