@@ -1,7 +1,7 @@
 The [word2vec example](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/embedding) is an algorithm for computing continuous distributed representations of words. 
 
 ----
-The installation is best done in a docker image or with a full bazel installation. In the docker image or main execute the following code Below. The wget command will load the [text8 corpus](http://mattmahoney.net/dc/textdata) (30 MByte/100 MByte extracted) which starts with _anarchism originated as a term of abuse_.
+The installation is best done in a docker image or with a full bazel installation. In the docker image or main execute the following code Below. The wget command will load the [text8 corpus](http://mattmahoney.net/dc/textdata) (30 MByte/100 MByte extracted) which starts with _anarchism originated as a term of abuse_. The file contains 17,005,207 words in 100,000,000 characters. 
 
 ```
 cd tensorflow
@@ -68,4 +68,5 @@ Epoch    7 Step  1059339: lr = 0.013 words/sec =    41209
 * [word2vec](https://code.google.com/p/word2vec/) - computing continuous distributed representations of words
 * [word2vec@chalow](http://chalow.net/2014-05-21-1.html) - 手持ちの MacBook Air (OS X 10.9.2) で word2vec を動かしてみる
 * [word2vec@cnblogs](http://www.cnblogs.com/wowarsenal/p/3293586.html) - 用中文把玩Google开源的Deep-Learning项目word2vec
+* [](http://textminingonline.com/tag/word2vec-in-python) - 
 
