@@ -6,7 +6,7 @@ The code is based on a the paper _Distributed Representations of Words and Phras
 
 The installation is best done in a docker image or with a full bazel installation. In the docker image or main execute the following code listed below. The wget command will load the [**text8 corpus**](http://mattmahoney.net/dc/textdata) (30 MByte/100 MByte extracted) which starts with _anarchism originated as a term of abuse_. The file contains 17,005,207 words in 100,000,000 characters. 
 
-The file **questions-words.txt** contains roughly 20,000 manually curated word relationships ([ngrams](https://en.wikipedia.org/wiki/N-gram) and shingles) including  capital-common-countries (Athens Greece Baghdad Iraq), capital-world (Abuja Nigeria Accra Ghana), currency (Algeria dinar Argentina peso), city-in-state, family, gram1-adjective-to-adverb, gram2-opposite, gram3-comparative, gram4-superlative (bad worst big biggest), gram5-present-participle, gram6-nationality-adjective, gram7-past-tense, gram8-plural, gram9-plural-verbs.
+The file **questions-words.txt** contains roughly 20,000 manually curated word relationships ([ngrams](https://en.wikipedia.org/wiki/N-gram) and shingles) including  capital-common-countries (Athens Greece Baghdad Iraq), capital-world (Abuja Nigeria Accra Ghana), currency (Algeria dinar Argentina peso), city-in-state, family, gram1-adjective-to-adverb, gram2-opposite, gram3-comparative, gram4-superlative (bad worst big biggest), gram5-present-participle, gram6-nationality-adjective, gram7-past-tense, gram8-plural, gram9-plural-verbs (decrease decreases describe describes).
 
 ```
 cd tensorflow
