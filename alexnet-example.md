@@ -77,7 +77,7 @@ root@fb729273837c:/tensorflow#
 ---
 ### LINKS
 * [AlexNet paper](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) - Imagenet classification with deep convolutional neural networks 
-* []() - One weird trick for parallelizing convolutional neural networks by Alex Krizhevsky
+* [Parallel GPUs](http://arxiv.org/abs/1404.5997) - One weird trick for parallelizing convolutional neural networks by Alex Krizhevsky
 * [Convnet bench](https://github.com/soumith/convnet-benchmarks/blob/master/README.md) - Convnet benchmarks by Soumith Chintala
 
 
