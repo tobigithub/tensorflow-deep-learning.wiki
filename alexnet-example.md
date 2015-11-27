@@ -80,8 +80,6 @@ root@fb729273837c:/tensorflow#
 * [AlexNet paper](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) - Imagenet classification with deep convolutional neural networks 
 * [Parallel GPUs](http://arxiv.org/abs/1404.5997) - One weird trick for parallelizing convolutional neural networks by Alex Krizhevsky
 * [Convnet bench](https://github.com/soumith/convnet-benchmarks/blob/master/README.md) - Convnet benchmarks by Soumith Chintala
-
-
 * [Jetson TK1](http://www.drdobbs.com/embedded-systems/nvidia-jetson-tk1-reviewed/240168804) - Nvidia Jetson TK1 Reviewed
 * [JTK1 power](http://elinux.org/Jetson/Computer_Vision_Performance#Power_draw_during_computer_vision_tasks) - power draw of Jetson TK1 boards
 * [Nvidia](http://images.nvidia.com/events/sc15/pdfs/SC5101-accelerated-computing-path-forward.pdf) - ACCELERATED COMPUTING: THE PATH FORWARD - by Jen-Hsun Huang
