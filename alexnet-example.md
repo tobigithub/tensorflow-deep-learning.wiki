@@ -1,4 +1,6 @@
-The [Alexnet demo](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/alexnet/alexnet_benchmark.py) is a timing benchmark for AlexNet inference. The algorithm was developed by [Alex Krizhevsky](https://scholar.google.com/citations?user=xegzhJcAAAAJ&hl=en&oi=sra), [Ilya Sutskever](https://scholar.google.com/citations?user=x04W_mMAAAAJ&hl=en&oi=sra) and [Geoffrey Hinton](https://scholar.google.com/citations?user=JicYPdAAAAAJ&hl=en&oi=sra) and won a NIPS contest a number of years back. All three worked at University of Toronto and later joined the Google Research team. The paper [**Imagenet classification with deep convolutional neural networks**](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) is highly cited with more than 3000 citations for a single paper, remembering that average papers usually reach around 
+The [Alexnet demo](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/alexnet/alexnet_benchmark.py) is a timing benchmark for AlexNet inference. The algorithm was developed by [Alex Krizhevsky](https://scholar.google.com/citations?user=xegzhJcAAAAJ&hl=en&oi=sra), [Ilya Sutskever](https://scholar.google.com/citations?user=x04W_mMAAAAJ&hl=en&oi=sra) and [Geoffrey Hinton](https://scholar.google.com/citations?user=JicYPdAAAAAJ&hl=en&oi=sra) and won a NIPS contest a number of years back. All three worked at University of Toronto and later joined the Google Research team. The paper [**Imagenet classification with deep convolutional neural networks**](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) is highly cited with more than 3000 citations for a single paper. For comparison [average papers](https://www.timeshighereducation.com/news/citation-averages-2000-2010-by-fields-and-years/415643.article) in computer science are usually cited around 10 times.
+
+The code 
 
 
 We can run a very short demo with 10x10 to see how it performs. The commands below come from a docker run. Inside the docker installation we can then run.
@@ -29,6 +31,11 @@ The longer demo which also has reference data for GPUs can be invoked in the doc
 ```
 python tensorflow/models/image/alexnet/alexnet_benchmark.py --batch_size 128  --num_batches 100
 ```
+or simply
+```
+python tensorflow/models/image/alexnet/alexnet_benchmark.py
+```
+
 which will create the output
 ```
 root@fb729273837c:/tensorflow# python tensorflow/models/image/alexnet/alexnet_benchmark.py --batch_size 128  --num_batches 100
@@ -72,4 +79,4 @@ root@fb729273837c:/tensorflow#
 * [AlexNet paper](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) - Imagenet classification with deep convolutional neural networks 
 * [Jetson TK1](http://www.drdobbs.com/embedded-systems/nvidia-jetson-tk1-reviewed/240168804) - Nvidia Jetson TK1 Reviewed
 * [JTK1 power](http://elinux.org/Jetson/Computer_Vision_Performance#Power_draw_during_computer_vision_tasks) - power draw of Jetson TK1 boards
-* []()  ACCELERATED COMPUTING: THE PATH FORWARD
+* [Nvidia](http://images.nvidia.com/events/sc15/pdfs/SC5101-accelerated-computing-path-forward.pdf) - ACCELERATED COMPUTING: THE PATH FORWARD - by Jen-Hsun Huang
