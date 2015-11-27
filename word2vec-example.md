@@ -94,5 +94,6 @@ root@fb729273837c:/tensorflow#
 * [word2vec@cnblogs](http://www.cnblogs.com/wowarsenal/p/3293586.html) - 用中文把玩Google开源的Deep-Learning项目word2vec
 * [Word2Vec&GloVe](http://textminingonline.com/tag/word2vec-in-python) - Getting Started with Word2Vec and GloVe in Python
 * [Books&ngrams](https://books.google.com/ngrams) - Google Books ngram viewer
+* [word2vec&parallel](http://rare-technologies.com/parallelizing-word2vec-in-python/) - Interesting benchmark about parallelizing word2vec in Python
 
 
