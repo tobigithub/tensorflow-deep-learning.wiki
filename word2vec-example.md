@@ -1,6 +1,7 @@
-The [word2vec example](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/embedding) is an algorithm for computing continuous distributed representations of words. 
+The [word2vec example](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/embedding) is an algorithm for computing continuous distributed representations of words. According to the [word2vec repository](https://code.google.com/p/word2vec/) it provides a provides an efficient implementation of the continuous bag-of-words and skip-gram architectures for computing vector representations of words. These representations can be subsequently used in many natural language processing applications and for further research. 
 
 ----
+
 The installation is best done in a docker image or with a full bazel installation. In the docker image or main execute the following code Below. The wget command will load the [text8 corpus](http://mattmahoney.net/dc/textdata) (30 MByte/100 MByte extracted) which starts with _anarchism originated as a term of abuse_. The file contains 17,005,207 words in 100,000,000 characters. 
 
 ```
@@ -58,6 +59,25 @@ Eval 4003/17827 accuracy = 22.5%
 Epoch    6 Step   907984: lr = 0.015 words/sec =    13700
 Eval 4489/17827 accuracy = 25.2%
 Epoch    7 Step  1059339: lr = 0.013 words/sec =    41209
+Eval 4650/17827 accuracy = 26.1%
+Epoch    8 Step  1210660: lr = 0.012 words/sec =    55382
+Eval 4921/17827 accuracy = 27.6%
+Epoch    9 Step  1361993: lr = 0.010 words/sec =    30143
+Eval 5267/17827 accuracy = 29.5%
+Epoch   10 Step  1513356: lr = 0.008 words/sec =    96452
+Eval 5467/17827 accuracy = 30.7%
+Epoch   11 Step  1664704: lr = 0.007 words/sec =    50088
+Eval 5669/17827 accuracy = 31.8%
+Epoch   12 Step  1816013: lr = 0.005 words/sec =    27675
+Eval 5862/17827 accuracy = 32.9%
+Epoch   13 Step  1967318: lr = 0.003 words/sec =   114565
+Eval 6022/17827 accuracy = 33.8%
+Epoch   14 Step  2118684: lr = 0.002 words/sec =    46359
+Eval 6160/17827 accuracy = 34.6%
+Epoch   15 Step  2270008: lr = 0.000 words/sec =   100920
+Eval 6234/17827 accuracy = 35.0%
+root@fb729273837c:/tensorflow# 
+
 ```
 
 
