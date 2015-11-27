@@ -11,6 +11,24 @@ wget https://word2vec.googlecode.com/svn/trunk/questions-words.txt
 bazel build -c opt tensorflow/models/embedding:all
 ```
 
+which results in
+
+````
+root@fb729273837c:/tensorflow# bazel build -c opt tensorflow/models/embedding:all
+INFO: Reading 'startup' options from /root/.bazelrc: --batch
+INFO: Found 10 targets...
+INFO: Elapsed time: 10.615s, Critical Path: 2.25s
+```
+
+After that we can start the example python file by using the manual command from the readme.
+
+````
+bazel-bin/tensorflow/models/embedding/word2vec_optimized \
+  --train_data=text8 \
+  --eval_data=questions-words.txt \
+  --save_path=/tmp/
+````
+
 
 ### Links
 
