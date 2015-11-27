@@ -84,6 +84,7 @@ root@fb729273837c:/tensorflow#
 
 ```
 
+The **final accuracy** is 35.0%.
 
 
 ### Links
