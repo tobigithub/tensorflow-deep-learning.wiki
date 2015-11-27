@@ -3,8 +3,9 @@ The [Alexnet demo](https://github.com/tensorflow/tensorflow/blob/master/tensorfl
 The code was released and developed as high-performance C++/CUDA implementation of convolutional neural networks [cuda-convent](https://code.google.com/p/cuda-convnet/) and cuda-convnet2 which also supports multi-GPU setups.
 
 ---
+The code below shows examples and outputs from a CPU only experiment (no vGPU support in VMs). A detailed discussion with Tesla K40 and Geforce Titan X results can be found at the dedicated [TF benchmark](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks#alexnet) page.
 
-We can run a very short demo with 10x10 to see how it performs. The commands below come from a docker run. Inside the docker installation we can then run.
+We can run a very short CPU only demo with 10x10 to see how it performs. The commands below come from a docker run. Inside the docker installation we can then run.
 
 ```
 cd tensorflow
@@ -74,12 +75,23 @@ root@fb729273837c:/tensorflow#
 
 ```
 
+The TensorFlow AlexNet forward run is the most efficient from all three TF benchmarks (MNIST, CIFAR10 and AlexNet). Up to 90% CPU utilization as can be seen below. The current benchmark has a very small memory footprint and is synthetic, hence no real external image data is read and processed.
+
+![tensorflow-alexnet-forward-cpu-only](https://cloud.githubusercontent.com/assets/2569565/11434703/a6f053f0-9485-11e5-885e-068c48b0d2d7.PNG)
+----
+
+The TensorFlow AlexNet forward-backward run is much slower and CPU efficiency drops to 30% which also results in a 30-fold performance drop. 
+![tensorflow-alexnet-forward-backward-cpu-only](https://cloud.githubusercontent.com/assets/2569565/11434707/ba925b9c-9485-11e5-9fbf-1a7375dd8ac8.PNG)
+
+----
+
 
 ---
 ### LINKS
 * [AlexNet paper](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf) - Imagenet classification with deep convolutional neural networks 
 * [Parallel GPUs](http://arxiv.org/abs/1404.5997) - One weird trick for parallelizing convolutional neural networks by Alex Krizhevsky
 * [Convnet bench](https://github.com/soumith/convnet-benchmarks/blob/master/README.md) - Convnet benchmarks by Soumith Chintala
+* [CCV](http://libccv.org/doc/doc-convnet/) - another convolutional network library
 * [Jetson TK1](http://www.drdobbs.com/embedded-systems/nvidia-jetson-tk1-reviewed/240168804) - Nvidia Jetson TK1 Reviewed
 * [JTK1 power](http://elinux.org/Jetson/Computer_Vision_Performance#Power_draw_during_computer_vision_tasks) - power draw of Jetson TK1 boards
 * [Nvidia](http://images.nvidia.com/events/sc15/pdfs/SC5101-accelerated-computing-path-forward.pdf) - ACCELERATED COMPUTING: THE PATH FORWARD - by Jen-Hsun Huang
