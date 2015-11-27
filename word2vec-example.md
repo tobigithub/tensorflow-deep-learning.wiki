@@ -29,6 +29,38 @@ bazel-bin/tensorflow/models/embedding/word2vec_optimized \
   --save_path=/tmp/
 ````
 
+which will then drizzle into
+
+```
+root@fb729273837c:/tensorflow# bazel-bin/tensorflow/models/embedding/word2vec_optimized \
+>   --train_data=text8 \
+>   --eval_data=questions-words.txt \
+>   --save_path=/tmp/
+I tensorflow/core/common_runtime/local_device.cc:25] Local device intra op parallelism threads: 8
+I tensorflow/core/common_runtime/local_session.cc:45] Local session inter op parallelism threads: 8
+I tensorflow/models/embedding/word2vec_kernels.cc:134] Data file: text8 contains 100000000 bytes, 17005207 words, 253854 unique words, 71290 unique frequent words.
+Data file:  text8
+Vocab size:  71290  + UNK
+Words per epoch:  17005207
+Eval analogy file:  questions-words.txt
+Questions:  17827
+Skipped:  1717
+Epoch    1 Step   151319: lr = 0.023 words/sec =    30761
+Eval 1535/17827 accuracy =  8.6%
+Epoch    2 Step   302672: lr = 0.022 words/sec =   130612
+Eval 2333/17827 accuracy = 13.1%
+Epoch    3 Step   454007: lr = 0.020 words/sec =     4570
+Eval 3057/17827 accuracy = 17.1%
+Epoch    4 Step   605354: lr = 0.018 words/sec =   107753
+Eval 3628/17827 accuracy = 20.4%
+Epoch    5 Step   756681: lr = 0.017 words/sec =    82295
+Eval 4003/17827 accuracy = 22.5%
+Epoch    6 Step   907984: lr = 0.015 words/sec =    13700
+Eval 4489/17827 accuracy = 25.2%
+Epoch    7 Step  1059339: lr = 0.013 words/sec =    41209
+```
+
+
 
 ### Links
 
