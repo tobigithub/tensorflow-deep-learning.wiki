@@ -25,7 +25,9 @@ INFO: Found 10 targets...
 INFO: Elapsed time: 10.615s, Critical Path: 2.25s
 ```
 
-After that we can start the example python file by using the manual command from the readme.
+After that we can start the example python file by using the manual command from the readme. The tutorial code has two versions 
+* word2vec.py - a version of word2vec implemented using Tensorflow ops and minibatching.
+* word2vec_optimized.py - s version of word2vec implemented using C ops that does no minibatching.
 
 ````
 bazel-bin/tensorflow/models/embedding/word2vec_optimized \
@@ -85,7 +87,7 @@ root@fb729273837c:/tensorflow#
 
 ```
 
-The **final accuracy** for tensorflow word2vec using the text8 corpus and questions-words.txt is 35.7%. The result is not deterministic but changes from time to time in this example. 
+The **final accuracy** for tensorflow word2vec_optimized.py using the text8 corpus and questions-words.txt is 35.7%. The result is not deterministic but changes from time to time in this example. 
 
 
 ### Links
