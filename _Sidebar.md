@@ -4,6 +4,7 @@
 *  tensorflow [MNIST example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/mnist-convolutional-example)
 *  tensorflow [Cifar10 example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/cifar10-example)
 *  tensorflow [AlexNet example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/alexnet-example)
+*  tensorflow [Word2vec example] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/word2vec-example)
 *  tensorflow [General examples] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-general-examples)
 *  tensorflow [Benchmarks] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks)
 *  tensorflow [TensorBoard] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard)
