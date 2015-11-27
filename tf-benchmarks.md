@@ -66,7 +66,7 @@ Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) ea
 ----
 
 ### alexnet
-This is the alexnet interference network benchmark. The standard TF benchmark conditions are batch size = 128 measured across 100 steps. The benchmark works on CPUs as well as GPUs. It contains a forward and forward-backward pass. The forward pass is highly efficient (80-90% core utilization) on CPUs, the forward-backward pass less efficient (30-50%). The benchmark measures outcomes in ms/batch (milliseconds per batch). The Sandy-Bridge CPU has only 4 cores and 8 threads running at 4.2 Ghz with a maximum DDR3 memory bandwidth of 21 GB/sec. In comparison the Geforce Titan X has around 3072 CUDA cores running at 1.1 Ghz and a maximum memory bandwidth of 336.5 GB/sec. So while the CPU Ghz advantage for the CPU is 4:1 and the price advantage is 3:1, the core count disadvantage is 1:768(!) and the memory bandwidth disadvantage for the CPU is 1:16. The global performance disadvantage for the CPU is 1:40, basically the single Geforce Titan X GPU is 40-times faster than the CPU. 
+This is the alexnet interference network benchmark. The standard TF benchmark conditions are batch size = 128 measured across 100 steps. The benchmark works on CPUs as well as GPUs. It contains a forward and forward-backward pass. The forward pass is highly efficient (80-90% core utilization) on CPUs, the forward-backward pass less efficient (30-50%). The benchmark measures outcomes in ms/batch (milliseconds per batch) while lower is better. 
 
 The benchmark is invoked by calling:
 
@@ -74,13 +74,22 @@ The benchmark is invoked by calling:
 $python tensorflow/models/image/alexnet/alexnet_benchmark.py
 ```
 
-| Num | Platform            | fwd ms/bat | fwd-bw ms/bat| Price $ | Price/Perf |
-|-----|---------------------|--------------|-----------|-------|------|
-| 1   | Titan X             | 70           | 244       | 1000      |      |
-| 2   | Tesla K40c          | 145          | 480       |       |      |
-| 3   | GeForce TITAN X     | 91           | 301       |       |      |
-| 4   | Geforce GTX TITAN X | 100          | 328       |       |      |
-| 5   | i7-2600K 4.2 Ghz    | 2456         | 9981      |       |      |
+| Num | Platform            | fwd ms/bat | fwd-bw ms/bat| Price $ | Perf (f+b)/$     |
+|-----|---------------------|--------------|-----------|----------|------------|
+| 1   | Titan X             | 70           | 244       | 1000     | 0.31     |
+| 2   | Tesla K40c          | 145          | 480       | 3000     | 0.21     |
+| 3   | GeForce TITAN X     | 91           | 301       | 1000     | 0.39     |
+| 4   | Geforce GTX TITAN X | 100          | 328       | 1000     | 0.43     |
+| 5   | i7-2600K 4.2 Ghz    | 2456         | 9981      | 330      | 37.69    |
+
+The Sandy-Bridge Core i7-2600K CPU has only 4 cores and 8 threads running at 4.2 Ghz with a maximum DDR3 memory bandwidth of 21 GB/sec. In comparison the Geforce Titan X has around 3072 CUDA cores running at 1.1 Ghz and a maximum memory bandwidth of 336.5 GB/sec. So while the CPU GHz advantage for the CPU is 4:1 and the price advantage is 3:1, the core count disadvantage is 1:768(!) and the memory bandwidth disadvantage for the CPU is 1:16. The global performance disadvantage for the CPU is 1:40, basically the single Geforce Titan X GPU is 40-times faster than the CPU. 
+
+The performance per dollar column above is probably not really useful, because with a 38-fold performance per Dollar advantage you will be also 40-fold slower. Plus this benchmark in this millisecond range and has to be considered a synthetic micro-benchmark. The most expensive CUDA  bottleneck is the CPU-GPU bottleneck, basically efficiently moving GBytes of data from the CPU to the GPU for processing. We can see that from the cifar10 benchmark where the CUDA speed advantage shrinks to zero compared to a similar priced Xeon CPU. 
+
+For those compute centers that are not next to a nuclear power plant the performance/Watt may play a role, so here more more efficient designs such as the Jetson TK1 maybe interesting. But then again, you will be 10-fold slower and pay a 10-fold premium for saving a bunch of electrons (and the earth).
+
+
+
 
 * Source 1 & 2:
 Titan X  and Tesla K40c from tensorflow's alexnet_benchmark.py
