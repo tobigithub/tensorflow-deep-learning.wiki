@@ -2,6 +2,7 @@ The [Alexnet demo](https://github.com/tensorflow/tensorflow/blob/master/tensorfl
 
 The code was released and developed as high-performance C++/CUDA implementation of convolutional neural networks [cuda-convent](https://code.google.com/p/cuda-convnet/) and cuda-convnet2 which also supports multi-GPU setups.
 
+---
 
 We can run a very short demo with 10x10 to see how it performs. The commands below come from a docker run. Inside the docker installation we can then run.
 
