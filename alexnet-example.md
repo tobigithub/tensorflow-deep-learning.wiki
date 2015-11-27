@@ -78,10 +78,21 @@ root@fb729273837c:/tensorflow#
 The TensorFlow AlexNet forward run is the most efficient from all three TF benchmarks (MNIST, CIFAR10 and AlexNet). Up to 90% CPU utilization as can be seen below. The current benchmark has a very small memory footprint and is synthetic, hence no real external image data is read and processed.
 
 ![tensorflow-alexnet-forward-cpu-only](https://cloud.githubusercontent.com/assets/2569565/11434703/a6f053f0-9485-11e5-885e-068c48b0d2d7.PNG)
+
 ----
 
 The TensorFlow AlexNet forward-backward run is much slower and CPU efficiency drops to 30% which also results in a 30-fold performance drop. 
+
 ![tensorflow-alexnet-forward-backward-cpu-only](https://cloud.githubusercontent.com/assets/2569565/11434707/ba925b9c-9485-11e5-9fbf-1a7375dd8ac8.PNG) 
+
+---
+
+For some memory intensive benchmark we can use a larger batch size which surely will occupy more RAM on the CPU and GPU. If swap-memory is used the efficiency will drop to almost zero, so here PCI based SSDs, SSD RAIDS or large TByte RAMDisks can help.
+
+```
+python tensorflow/models/image/alexnet/alexnet_benchmark.py --batch_size 512  --num_batches 3  
+```
+
 
 ---
 ### LINKS
