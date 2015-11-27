@@ -88,7 +88,7 @@ The performance per dollar column above is probably not really useful, because w
 
 For those compute centers that are not next to a nuclear power plant the performance/Watt may play a role, so here more more efficient designs such as the Jetson TK1 or good old [FPGAs](http://www.nextplatform.com/2015/08/27/microsoft-extends-fpga-reach-from-bing-to-deep-learning/) maybe interesting. But then again, you will be 10-fold slower and pay a 10-fold premium for saving a bunch of electrons (and the earth).
 
-It might be interesting to not that the tensorflow alexnet benchmark is still [10-fold slower](https://github.com/soumith/convnet-benchmarks/issues/66) than the torch and neon deep learning kits.
+It might be interesting to note that the tensorflow based alexnet benchmark is still [10-fold slower](https://github.com/soumith/convnet-benchmarks/issues/66) than the torch and neon deep learning kits.
 
 
 * Source 1 & 2:
