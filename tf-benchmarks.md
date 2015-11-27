@@ -86,7 +86,7 @@ The Sandy-Bridge Core i7-2600K CPU has only 4 cores and 8 threads running at 4.2
 
 The performance per dollar column above is probably not really useful, because with a 38-fold performance per Dollar advantage you will be also 40-fold slower. Plus this benchmark in this millisecond range and has to be considered a synthetic micro-benchmark. The most expensive CUDA  bottleneck is the CPU-GPU bottleneck, basically efficiently moving GBytes of data from the CPU to the GPU for processing. We can see that from the cifar10 benchmark where the CUDA speed advantage shrinks to zero compared to a similar priced Xeon CPU. 
 
-For those compute centers that are not next to a nuclear power plant the performance/Watt may play a role, so here more more efficient designs such as the Jetson TK1 maybe interesting. But then again, you will be 10-fold slower and pay a 10-fold premium for saving a bunch of electrons (and the earth).
+For those compute centers that are not next to a nuclear power plant the performance/Watt may play a role, so here more more efficient designs such as the Jetson TK1 or good old [FPGAs](http://www.nextplatform.com/2015/08/27/microsoft-extends-fpga-reach-from-bing-to-deep-learning/) maybe interesting. But then again, you will be 10-fold slower and pay a 10-fold premium for saving a bunch of electrons (and the earth).
 
 It might be interesting to not that the tensorflow alexnet benchmark is still [10-fold slower](https://github.com/soumith/convnet-benchmarks/issues/66) than the torch and neon deep learning kits.
 
@@ -124,5 +124,7 @@ LINKS:
 [Samsung Veles](https://velesnet.ml/benchmarks/) - Benchmarks for Samsung Veles deep learning
 
 [Comparing DeepLearning Kits](http://arxiv.org/abs/1511.06435) - Comparative Study of Caffe, Neon, Theano, and Torch for Deep Learning
+
+[AI gains](https://github.com/soumith/convnet-benchmarks/issues/56) - Looking back at performance gains in deep learning systems by Soumith Chintala from FaceBook AI
 
 
