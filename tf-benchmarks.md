@@ -66,20 +66,24 @@ Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) ea
 ----
 
 ### alexnet
-This is the alexnet interference network benchmark. The standard TF benchmark conditions are batch size = 128 measured across 100 steps. The benchmark works on CPUs as well as GPUs. It contains a forward and forward-backward pass. The forward pass is highly efficient (80-90% core utilization) on CPUs, the forward-backward pass less efficient (30-50%). The benchmark measures outcomes in ms/batch (milliseconds per batch)
+This is the alexnet interference network benchmark. The standard TF benchmark conditions are batch size = 128 measured across 100 steps. The benchmark works on CPUs as well as GPUs. It contains a forward and forward-backward pass. The forward pass is highly efficient (80-90% core utilization) on CPUs, the forward-backward pass less efficient (30-50%). The benchmark measures outcomes in ms/batch (milliseconds per batch). The benchmark is invoked by
+
+```
+$python tensorflow/models/image/alexnet/alexnet_benchmark.py
+```
 
 | Num | Platform          | fwd ms/bat | fwd-bw ms/bat| Price | Perf |
 |-----|-------------------|--------------|-----------|-------|------|
 | 1   |                   |              |           |       |      |
 | 2   |                   |              |           |       |      |
 | 3   |                   |              |           |       |      |
-| 4   | NV GTX TITAN X    | 545          | 1840      |       |      |
+| 4   | Nvidia GTX TITAN X    | 100          | 328      |       |      |
 | 5   | i7-2600K 4.2 Ghz  | 2456         | 9981      |       |      |
 
 
 * Source 4:
-GeForce GTX TITAN X ; major: 5 minor: 2 memoryClockRate (GHz) 1.076; Total memory: 12.00GiB
-[Source](https://github.com/soumith/convnet-benchmarks/blob/master/tensorflow/output_vgga.log)
+GeForce GTX TITAN X ; major: 5 minor: 2 memoryClockRate (GHz) 1.076; Total memory: 12.00GiB; 
+[Source](https://github.com/soumith/convnet-benchmarks/blob/master/tensorflow/output_alexnet.log)
 
 * Source 5:
 i7-2600K 4.2 Ghz (4 cores, 8 threads)
