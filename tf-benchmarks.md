@@ -66,23 +66,31 @@ Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) ea
 ----
 
 ### alexnet
-This is the alexnet interference network benchmark. The standard TF benchmark conditions are batch size = 128 measured across 100 steps. The benchmark works on CPUs as well as GPUs. It contains a forward and forward-backward pass. The forward pass is highly efficient (80-90% core utilization) on CPUs, the forward-backward pass less efficient (30-50%). The benchmark measures outcomes in ms/batch (milliseconds per batch). The benchmark is invoked by
+This is the alexnet interference network benchmark. The standard TF benchmark conditions are batch size = 128 measured across 100 steps. The benchmark works on CPUs as well as GPUs. It contains a forward and forward-backward pass. The forward pass is highly efficient (80-90% core utilization) on CPUs, the forward-backward pass less efficient (30-50%). The benchmark measures outcomes in ms/batch (milliseconds per batch). The Sandy-Bridge CPU has only 4 cores and 8 threads running at 4.2 Ghz with a maximum DDR3 memory bandwidth of 21 GB/sec. In comparison the Geforce Titan X has around 3072 CUDA cores running at 1.1 Ghz and a maximum memory bandwidth of 336.5 GB/sec. So while the CPU Ghz advantage for the CPU is 4:1 and the price advantage is 3:1, the core count disadvantage is 1:768(!) and the memory bandwidth disadvantage for the CPU is 1:16. The global performance disadvantage for the CPU is 1:40, basically the single Geforce Titan X GPU is 40-times faster than the CPU. 
+
+The benchmark is invoked by calling:
 
 ```
 $python tensorflow/models/image/alexnet/alexnet_benchmark.py
 ```
 
-| Num | Platform          | fwd ms/bat | fwd-bw ms/bat| Price | Perf |
-|-----|-------------------|--------------|-----------|-------|------|
-| 1   |                   |              |           |       |      |
-| 2   |                   |              |           |       |      |
-| 3   |                   |              |           |       |      |
-| 4   | Nvidia GTX TITAN X    | 100          | 328      |       |      |
-| 5   | i7-2600K 4.2 Ghz  | 2456         | 9981      |       |      |
+| Num | Platform            | fwd ms/bat | fwd-bw ms/bat| Price $ | Price/Perf |
+|-----|---------------------|--------------|-----------|-------|------|
+| 1   | Titan X             | 70           | 244       | 1000      |      |
+| 2   | Tesla K40c          | 145          | 480       |       |      |
+| 3   | GeForce TITAN X     | 91           | 301       |       |      |
+| 4   | Geforce GTX TITAN X | 100          | 328       |       |      |
+| 5   | i7-2600K 4.2 Ghz    | 2456         | 9981      |       |      |
 
+* Source 1 & 2:
+Titan X  and Tesla K40c from tensorflow's alexnet_benchmark.py
+
+* Source 3: 
+2 x GeForce GTX TITAN X; major: 5 minor: 2 memoryClockRate (GHz) 1.2155; Total memory: 12.00GiB; 3072 CUDA cores
+[Source](http://pastebin.com/j2CECHKT)
 
 * Source 4:
-GeForce GTX TITAN X ; major: 5 minor: 2 memoryClockRate (GHz) 1.076; Total memory: 12.00GiB; 
+GeForce GTX TITAN X; major: 5 minor: 2; memoryClockRate (GHz) 1.076; Total memory: 12.00GiB; 3072 CUDA cores
 [Source](https://github.com/soumith/convnet-benchmarks/blob/master/tensorflow/output_alexnet.log)
 
 * Source 5:
