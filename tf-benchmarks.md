@@ -65,6 +65,11 @@ Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) ea
 
 ----
 
+### alexnet
+This is the alexnet interference network benchmark. The standard TF benchmark conditions are batch size = 128 measured across 100 steps. The benchmark works on CPUs as well as GPUs. It contains a forward and forward-backward pass. The forward pass is highly efficient (80-90% core utilization) on CPUs, the forward-backward pass less efficient (30-50%). 
+
+
+----
 LINKS:
 
 [AI will end humanity](http://www.bbc.com/news/technology-30290540) - Stephen Hawking warns artificial intelligence could end mankind
