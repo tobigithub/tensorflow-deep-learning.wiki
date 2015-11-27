@@ -11,3 +11,5 @@ The tensorflow-deep-learning WIKI discusses examples and issues around Google's 
 *  tensorflow [TensorBoard] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard)
 *  tensorflow [Data-scientists] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/data-scientists)
 *  tensorflow [Links & Blogs] (https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-links-blogs)
+
+Please enjoy your stay and read on...
