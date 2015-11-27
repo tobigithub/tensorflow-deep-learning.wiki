@@ -88,7 +88,7 @@ The performance per dollar column above is probably not really useful, because w
 
 For those compute centers that are not next to a nuclear power plant the performance/Watt may play a role, so here more more efficient designs such as the Jetson TK1 maybe interesting. But then again, you will be 10-fold slower and pay a 10-fold premium for saving a bunch of electrons (and the earth).
 
-
+It might be interesting to not that the tensorflow alexnet benchmark is still [10-fold slower](https://github.com/soumith/convnet-benchmarks/issues/66) than the torch and neon deep learning kits.
 
 
 * Source 1 & 2:
@@ -122,5 +122,7 @@ LINKS:
 [Pick a DL algorithm](http://venturebeat.com/2015/11/14/deep-learning-frameworks/) - deep learning frameworks surveyed by VentureBeat
 
 [Samsung Veles](https://velesnet.ml/benchmarks/) - Benchmarks for Samsung Veles deep learning
+
+[Comparing DeepLearning Kits](http://arxiv.org/abs/1511.06435) - Comparative Study of Caffe, Neon, Theano, and Torch for Deep Learning
 
 
