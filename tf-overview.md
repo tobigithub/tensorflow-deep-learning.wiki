@@ -10,6 +10,6 @@ TensorFlow itself is written in C++ and currently has programming APIs for C++ a
 ----
 Links
 
-* [Deep Learning](research.google.com/people/jeff/BayLearn2015.pdf) - Large-Scale Deep Learning for Intelligent Computer Systems by [Jeff Dean](http://research.google.com/people/jeff/)
+* [Deep Learning](http://research.google.com/people/jeff/BayLearn2015.pdf) - Large-Scale Deep Learning for Intelligent Computer Systems by [Jeff Dean](http://research.google.com/people/jeff/)
 
 
