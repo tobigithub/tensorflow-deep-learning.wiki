@@ -30,8 +30,6 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * [IBM Machine Learning jobs](https://krb-jobs.brassring.com/1033/ASP/TG/cim_home.asp?partnerid=26059&siteid=5016) - external job website from IBM
 
-
-
-
+* [OpenAI jobs](https://www.openai.com) - Open AI company with a vision and with $1,000,000,000 venture capital to burn (non-profit) and demand of 1000 AI experts ($100,000 per annum x 1000 positions x 10 years = $1,000,000,000) or 10 directors with 10 million each over 10 years.
 
 
