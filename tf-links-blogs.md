@@ -2,6 +2,7 @@ This page collects some of the recent interesting articles regarding the release
 
 
 ### Links
+* [TensorFlow PlayGround](http://playground.tensorflow.org) - Tinker with a TensorFlow Neural Network
 * [Wired](http://www.wired.com/2015/11/googles-open-source-ai-tensorflow-signals-fast-changing-hardware-world/) - Tensorflow will change the world
 * [Wired](http://www.wired.com/2015/11/tensorflow-alone-will-not-revolutionize-ai/) - Tensorflow will actually not change the world
 * [Stephen Hawking](http://www.bbc.com/news/technology-30290540) - AI will kill us
@@ -34,7 +35,6 @@ This page collects some of the recent interesting articles regarding the release
 * [Veles](https://velesnet.ml/) - Distributed Deep Learning Platform by Samsung
 * [DMTK](http://www.dmtk.io/) - Distributed Machine Learning Toolkit by Microsoft
 * [SystemML](https://developer.ibm.com/open/systemml/) - SystemML using the Declarative Machine Learning (DML) by IBM
-
 
 
 
