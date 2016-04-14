@@ -2,7 +2,7 @@ This page collects some of the recent interesting articles regarding the release
 
 
 ### Links
-* [TensorFlow PlayGround](http://playground.tensorflow.org) - Tinker with a TensorFlow Neural Network
+* [TensorFlow PlayGround](http://playground.tensorflow.org) - Tinker with a TensorFlow Neural Network (eats **your** CPU)
 * [Wired](http://www.wired.com/2015/11/googles-open-source-ai-tensorflow-signals-fast-changing-hardware-world/) - Tensorflow will change the world
 * [Wired](http://www.wired.com/2015/11/tensorflow-alone-will-not-revolutionize-ai/) - Tensorflow will actually not change the world
 * [Stephen Hawking](http://www.bbc.com/news/technology-30290540) - AI will kill us
