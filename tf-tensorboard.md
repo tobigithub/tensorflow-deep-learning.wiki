@@ -68,7 +68,7 @@ The Tensorboard is currently not geared towards general use.
 1. Explanations are missing in the board, what is logloss, what is entropy, when is higher better, when is lower better.  
 2. Its slow, the local and online versions are slow. Maybe the sampling rates have to be adjusted.  
 3. It may break, there are no inbuilt checks to make sure all required plugins are installed prior use.  
-4. No regulation of the algorithm possible. Its just for visualization. But maybe another error metrics should be used, or maybe resources need to be reallocated. Currently its just for viewing.  
+4. No instant parameter adjustment possible (aka insert graphite rods) nor regulation of the algorithm possible. Its just for visualization. 
 5. For regression, the MSE, RMSE, R2, absolute error are missing.   
 6. For classification, the confusion matrix (sic), FP, FN, TP, TN. accuracy, sensitivity, specificity are missing.  
 
