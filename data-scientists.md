@@ -16,7 +16,7 @@ They try to make sense out of the soup ([source](https://www.google.com/search?q
 
 ### Where do data scientists and ML/AI artists work?
 
-They actually work everywhere, insurers, banks, software companies (Yahoo, IBM), government, universities, start-ups. Plus in case you did not receive the memo also for [TensorFlow](https://g.co/brainresidency). Below are a few random examples of some of  the largest employers of AI and ML artists.
+They actually work everywhere, insurers, banks, software companies (Yahoo, IBM), 4 people at the government, universities, start-ups. Plus in case you did not receive the memo also for [TensorFlow](https://g.co/brainresidency). Below are a few random examples of some of  the largest employers of AI and ML artists.
 
 * [Google AI jobs](https://www.google.com/about/careers/search#t=sq&q=j&d=artificial%2520intelligence&li=10&j=artificial%2520intelligence) - Artificial Intelligence and ML careers at Alphabet
 
@@ -26,10 +26,11 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * [Lockheed Martin Data Scientist Jobs](https://search.lockheedmartinjobs.com/ListJobs/ByKeyword/Data-Scientist/) - data scientist jobs at  Lockheed Martin
 
+* [USA Gov](https://www.usajobs.gov) - data scientists and machine learning jobs.
+
 * [Yahoo ML jobs](https://tas-yahoo.taleo.net/careersection/yahoo_global_cs/jobsearch.ftl?lang=en&ylng=en&yloc=gl&radiusType=K&searchExpanded=false&radius=1&portal=8140453570&keywordtmp=machine+learning&jobfield=-1&location=-1&keyword=machine+learning) - machine learning jobs at Yahoo
 
 * [IBM Machine Learning jobs](https://krb-jobs.brassring.com/1033/ASP/TG/cim_home.asp?partnerid=26059&siteid=5016) - external job website from IBM
 
 * [OpenAI jobs](https://jobs.lever.co/openai) - [Open AI](https://www.openai.com) is a company with a vision and with $1,000,000,000 venture capital to burn (non-profit) and demand of 1000 AI experts ($100,000 per annum x 1000 positions x 10 years = $1,000,000,000) 
-
 
