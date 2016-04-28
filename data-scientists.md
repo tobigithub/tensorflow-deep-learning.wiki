@@ -26,7 +26,7 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * [Lockheed Martin Data Scientist Jobs](https://search.lockheedmartinjobs.com/ListJobs/ByKeyword/Data-Scientist/) - data scientist jobs at  Lockheed Martin
 
-* [USA Gov](https://www.usajobs.gov) - data scientists and machine learning jobs.
+* [USA Gov](https://www.usajobs.gov) - data science and machine learning jobs.
 
 * [Yahoo ML jobs](https://tas-yahoo.taleo.net/careersection/yahoo_global_cs/jobsearch.ftl?lang=en&ylng=en&yloc=gl&radiusType=K&searchExpanded=false&radius=1&portal=8140453570&keywordtmp=machine+learning&jobfield=-1&location=-1&keyword=machine+learning) - machine learning jobs at Yahoo
 
