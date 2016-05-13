@@ -2,6 +2,7 @@ This page collects some of the recent interesting articles regarding the release
 
 
 ### Links
+* [Parsey McParseface and SyntaxNet](https://github.com/tensorflow/models/tree/master/syntaxnet) - a syntactic parser that can identify the constructs of English sentences ([blog](http://googleresearch.blogspot.fr/2016/05/announcing-syntaxnet-worlds-most.html))
 * [TensorFlow PlayGround](http://playground.tensorflow.org) - Tinker with a TensorFlow Neural Network (it will eat **your** CPU)
 * [Wired](http://www.wired.com/2015/11/googles-open-source-ai-tensorflow-signals-fast-changing-hardware-world/) - Tensorflow will change the world
 * [Wired](http://www.wired.com/2015/11/tensorflow-alone-will-not-revolutionize-ai/) - Tensorflow will actually not change the world
@@ -35,6 +36,5 @@ This page collects some of the recent interesting articles regarding the release
 * [Veles](https://velesnet.ml/) - Distributed Deep Learning Platform by Samsung
 * [DMTK](http://www.dmtk.io/) - Distributed Machine Learning Toolkit by Microsoft
 * [SystemML](https://developer.ibm.com/open/systemml/) - SystemML using the Declarative Machine Learning (DML) by IBM
-
 
 
