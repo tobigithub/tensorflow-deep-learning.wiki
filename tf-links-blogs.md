@@ -2,7 +2,7 @@ This page collects some of the recent interesting articles regarding the release
 
 
 ### TF Links
-* [Tensorflow TPU](https://cloudplatform.googleblog.com/2016/05/Google-supercharges-machine-learning-tasks-with-custom-chip.html) - a custom ASIC or application-specific integrated circuit, that is specifically designed for running TensorFlow  very fast (not 4U very soon, CPU <> GPU <> FPGA <> ASIC) check performance per Watt [Video](https://www.youtube.com/watch?v=ae97jo4wtis)
+* [Tensorflow TPU](https://cloudplatform.googleblog.com/2016/05/Google-supercharges-machine-learning-tasks-with-custom-chip.html) - a custom ASIC or application-specific integrated circuit, that is specifically designed for running TensorFlow  very fast (not 4U very soon, CPU <> GPU <> FPGA <> ASIC) check performance per Watt ([Video])(https://www.youtube.com/watch?v=ae97jo4wtis)
 * [Parsey McParseface and SyntaxNet](https://github.com/tensorflow/models/tree/master/syntaxnet) - a syntactic parser that can identify the constructs of English sentences ([blog](http://googleresearch.blogspot.fr/2016/05/announcing-syntaxnet-worlds-most.html))
 * [TensorFlow PlayGround](http://playground.tensorflow.org) - Tinker with a TensorFlow Neural Network (it will eat **your** CPU)
 
