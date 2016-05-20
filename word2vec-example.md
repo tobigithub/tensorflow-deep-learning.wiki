@@ -114,5 +114,5 @@ We can also see that batched version (word2vec_optimized.py) is highly efficient
 * [Word2Vec&GloVe](http://textminingonline.com/tag/word2vec-in-python) - Getting Started with Word2Vec and GloVe in Python
 * [Books&ngrams](https://books.google.com/ngrams) - Google Books ngram viewer
 * [word2vec&parallel](http://rare-technologies.com/parallelizing-word2vec-in-python/) - Interesting benchmark about parallelizing word2vec in Python
-
+* [word2vec](https://declara.com/content/l1xvJr5P) - explained with examples
 
