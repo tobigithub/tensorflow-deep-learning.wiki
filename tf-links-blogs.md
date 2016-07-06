@@ -38,4 +38,5 @@ This page collects some of the recent interesting articles regarding the release
 * [Torch](http://torch.ch/) - scientific computing framework with machine learning support with additional modules from  [Facebook AI Research](https://research.facebook.com/blog/879898285375829/fair-open-sources-deep-learning-modules-for-torch/)
 * [Veles](https://velesnet.ml/) - Distributed Deep Learning Platform by Samsung
 * [DMTK](http://www.dmtk.io/) - Distributed Machine Learning Toolkit by Microsoft
+* [CNTK](https://www.cntk.ai/) - Computational Network Toolkit by Microsoft
 * [SystemML](https://developer.ibm.com/open/systemml/) - SystemML using the Declarative Machine Learning (DML) by IBM
