@@ -3,7 +3,7 @@ Consider you are sitting as the only person in a nuclear power plant and you wan
 ![kursknuclearpp](https://cloud.githubusercontent.com/assets/2569565/11321507/18494dbc-9077-11e5-8531-5678c670b9a6.PNG)  
 Kursk NPP / Sergey Pyatakov / CC-BY-SA 3.0  
 
-This is where the TensorBoard comes in. It provides a graphical interface to many parameters and one can follow parameters, learning curves and other settings in real-time. Like in a nuclear power plant. In my opinion the use of tensorflow is quite complicated and is surely missing components for easier installation, import of data, control of workflows lets say compared to [H20.ai](http://h2o.ai/) engine. But maybe tensorflow was not designed for "the masses" in mind, but rather for massively parallel in-house GPU and cluster use. 
+This is where the TensorBoard comes in. It provides a graphical interface to many parameters and one can follow parameters, learning curves and other settings in real-time. Like in a nuclear power plant. In my opinion the use of tensorflow is quite complicated and is surely missing components for easier installation, import of data, control of workflows lets say compared to the [H20.ai](http://h2o.ai/) engine. But maybe tensorflow was not designed for "the masses" in mind, but rather for massively parallel in-house GPU and cluster use. 
 
 ![tensorboard-cifar](https://cloud.githubusercontent.com/assets/2569565/11321510/2fe562da-9077-11e5-97ed-6cfb0512f733.PNG)
 
