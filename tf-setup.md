@@ -76,7 +76,7 @@ DOCKER_OPTS="$DOCKER_OPTS -s overlay"
 
 ### **TensorFlow LINUX and UBUNTU installation // CPU only**
 
-This installation setup works for UBUNTU. I tried CentOS but failed with yum, not sure why. Anyway, UBUNTU works fine. It is important to use the older Python 2.7 and **not Python 3.4** or others. Also if the PIP package manager is not installed yet it needs to be downloaded and installed. The installation requires root or sudo. 
+This installation setup works for UBUNTU. I tried CentOS but failed with yum, not sure why. Anyway, UBUNTU works fine. It is important to use the older Python 2.7 or 3.3+ but **not Python 3.4** or others. Also if the PIP package manager is not installed yet it needs to be downloaded and installed. The installation requires root or sudo. 
 
 ```
 # Google tensorflow installation for UBUNTU 13 
