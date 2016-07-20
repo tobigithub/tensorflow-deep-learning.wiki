@@ -82,3 +82,4 @@ We can see that benchmarking the **convolutional.py** using a three year old Cor
 
 [Deep MNIST for Experts ](http://tensorflow.org/tutorials/mnist/pros/index.md) - TensorFlow tutorial for the MNIST expert 
 
+[H2O Flow and TensorFlow](http://blog.h2o.ai/?_ga=1.241398530.14373549.1468981173) - H20 flow calls Tensorflow
