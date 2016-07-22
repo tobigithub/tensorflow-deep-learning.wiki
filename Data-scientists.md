@@ -34,3 +34,4 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * [OpenAI jobs](https://jobs.lever.co/openai) - [Open AI](https://www.openai.com) is a company with a vision and with $1,000,000,000 venture capital to burn (non-profit) and demand of 1000 AI experts ($100,000 per annum x 1000 positions x 10 years = $1,000,000,000) 
 
+[One year as data scientist](http://varianceexplained.org/r/year_data_scientist/) - Blog post and personal experience from David Robinson at StackOverFlow
