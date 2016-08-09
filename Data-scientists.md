@@ -23,7 +23,7 @@ They try to make sense out of the soup ([source](https://www.google.com/search?q
 
 ### Where do data scientists and ML/AI artists work?
 
-They actually work everywhere, insurers, banks, software companies (Yahoo, IBM), 4 people at the government, universities, start-ups. Plus in case you did not receive the memo also for [TensorFlow](https://g.co/brainresidency). Below are a few random examples of some of  the largest employers of AI and ML artists.
+They actually work everywhere, insurers, banks, software companies (Yahoo, IBM), 6 people at the government, universities, start-ups. Plus in case you did not receive the memo also for [TensorFlow](https://g.co/brainresidency). Below are a few random examples of some of  the largest employers of AI and ML artists.
 
 * [Google AI jobs](https://www.google.com/about/careers/search#t=sq&q=j&d=artificial%2520intelligence&li=10&j=artificial%2520intelligence) - Artificial Intelligence and ML careers at Alphabet
 
