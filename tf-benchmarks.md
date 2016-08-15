@@ -11,15 +11,16 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 
 | Num | Platform              | examples/sec | sec/batch | Price               | Perf/$  |
 |-----|-----------------------|--------------|-----------|---------------------|---------|
-| 1   | 2x Geforce TitanX     | 796.7        |  0.161    | price: $2060        | 0.38    |
-| 2   | 1x Geforce TitanX     | 550.1        |  0.233    | price: $1030        | 0.53    |
-| 3   | i7-3770K & GTX 970    | 641.4        |  0.200    | price: $630 CPU+GPU | 1.01    |
-| 4   | Xeon E5-2670 + 1 GPU  | 325.2        |  0.394    | Amazon g2.2xlarge   | 0.12    |
-| 5   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge   | 0.06    |
-| 6   | Tesla K40             | 350.0        |  0.250    | price: $3000        | 0.16    |
-| 7   | Tesla K20             | NA           |  0.350    | price: $2000        | NA      |
-| 8   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330         | 0.69    |
-| 9   | 4x NVIDIA Tesla K20M  | NA           |  0.100    | price: $10996       | NA      | 
+| 1   | GTX 1070              | 1733.1       |  0.074    | price: $449         | 3.85    |
+| 2   | 2x Geforce TitanX     | 796.7        |  0.161    | price: $2060        | 0.38    |
+| 3   | 1x Geforce TitanX     | 550.1        |  0.233    | price: $1030        | 0.53    |
+| 4   | i7-3770K & GTX 970    | 641.4        |  0.200    | price: $630 CPU+GPU | 1.01    |
+| 5   | Xeon E5-2670 + 1 GPU  | 325.2        |  0.394    | Amazon g2.2xlarge   | 0.12    |
+| 6   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge   | 0.06    |
+| 7   | Tesla K40             | 350.0        |  0.250    | price: $3000        | 0.16    |
+| 8   | Tesla K20             | NA           |  0.350    | price: $2000        | NA      |
+| 9   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330         | 0.69    |
+| 10  | 4x NVIDIA Tesla K20M  | NA           |  0.100    | price: $10996       | NA      | 
 
 One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with **i7-3770K & GTX 970** will give you the best bang for the buck. The fastest is the computer with 2x Nvidia Titan X for private use and  4 Tesla cards for business use.  
 
