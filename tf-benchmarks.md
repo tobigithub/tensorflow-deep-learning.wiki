@@ -26,9 +26,9 @@ One interesting conclusion from the table above is, that with the Tesla K40 you 
 
 Now the table above is just for academic exercises, system costs are at least double the price, and of course energy costs will eat away personal budgets very quickly. A Titan X under full power consumes around [250 Watts](http://www.tomshardware.com/reviews/nvidia-geforce-gtx-titan-x-gm200-maxwell,4091-5.html) meaning 4 cards under full power will eat 1 kW. Meaning if the computer runs full load for 20h a day it will consume 20kWh (kilo Watt hours). Energy costs will be 20 kWh × $0.05f/kWh = $1.00 in the US per day. For 360 days = 360 bucks. Thats just the GPUs and not the whole system. 
 
-_Source 0:_
-Asus GTX 1070 Strix, 1920 CUDA cores, 1860 MHz core clock, 8000 MHz mem clock
-i7 6700k 4.2 GHz boost clock
+_Source 0:_   
+Asus GTX 1070 Strix, 1920 CUDA cores, 1860 MHz core clock, 8000 MHz mem clock.
+i7 6700k 4.2 GHz boost clock.
 [Source](https://gist.github.com/erikbern/78ba519b97b440e10640#gistcomment-1849685)
 
 _Source 1 and 2:_   
