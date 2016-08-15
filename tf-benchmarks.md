@@ -28,6 +28,7 @@ Now the table above is just for academic exercises, system costs are at least do
 
 _Source 0:_
 Asus GTX 1070 Strix, 1920 CUDA cores, 1860 MHz core clock, 8000 MHz mem clock
+i7 6700k 4.2 GHz boost clock
 [Source](https://gist.github.com/erikbern/78ba519b97b440e10640#gistcomment-1849685)
 
 _Source 1 and 2:_   
