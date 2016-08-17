@@ -11,36 +11,36 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 
 | Num | Platform              | examples/sec | sec/batch | Price               | Perf/$  |
 |-----|-----------------------|--------------|-----------|---------------------|---------|
-| 0   | GTX 1070              | 1733.1       |  0.074    | price: $449         | 3.85    |
-| 1   | 2x Geforce TitanX     | 796.7        |  0.161    | price: $2060        | 0.38    |
-| 2   | 1x Geforce TitanX     | 550.1        |  0.233    | price: $1030        | 0.53    |
-| 3   | i7-3770K & GTX 970    | 641.4        |  0.200    | price: $630 CPU+GPU | 1.01    |
-| 4   | Xeon E5-2670 + 1 GPU  | 325.2        |  0.394    | Amazon g2.2xlarge   | 0.12    |
-| 5   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge   | 0.06    |
-| 6   | Tesla K40             | 350.0        |  0.250    | price: $3000        | 0.16    |
-| 7   | Tesla K20             | NA           |  0.350    | price: $2000        | NA      |
-| 8   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330         | 0.69    |
-| 9  | 4x NVIDIA Tesla K20M  | NA           |  0.100    | price: $10996       | NA      | 
+| 1   | GTX 1070              | 1733.1       |  0.074    | price: $449         | 3.85    |
+| 2   | 2x Geforce TitanX     | 796.7        |  0.161    | price: $2060        | 0.38    |
+| 3   | 1x Geforce TitanX     | 550.1        |  0.233    | price: $1030        | 0.53    |
+| 4   | i7-3770K & GTX 970    | 641.4        |  0.200    | price: $630 CPU+GPU | 1.01    |
+| 5   | Xeon E5-2670 + 1 GPU  | 325.2        |  0.394    | Amazon g2.2xlarge   | 0.12    |
+| 6   | Xeon E5-2670 + 4 GPUs | 337.9        |  0.379    | Amazon g2.8xlarge   | 0.06    |
+| 7   | Tesla K40             | 350.0        |  0.250    | price: $3000        | 0.16    |
+| 8   | Tesla K20             | NA           |  0.350    | price: $2000        | NA      |
+| 9   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330         | 0.69    |
+| 10  | 4x NVIDIA Tesla K20M  | NA           |  0.100    | price: $10996       | NA      | 
 
 One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with **i7-3770K & GTX 970** will give you the best bang for the buck. The fastest is the computer with 2x Nvidia Titan X for private use and  4 Tesla cards for business use.  
 
 Now the table above is just for academic exercises, system costs are at least double the price, and of course energy costs will eat away personal budgets very quickly. A Titan X under full power consumes around [250 Watts](http://www.tomshardware.com/reviews/nvidia-geforce-gtx-titan-x-gm200-maxwell,4091-5.html) meaning 4 cards under full power will eat 1 kW. Meaning if the computer runs full load for 20h a day it will consume 20kWh (kilo Watt hours). Energy costs will be 20 kWh × $0.05f/kWh = $1.00 in the US per day. For 360 days = 360 bucks. Thats just the GPUs and not the whole system. 
 
-_Source 0:_   
+_Source 1:_   
 Asus GTX 1070 Strix, 1920 CUDA cores, 1860 MHz core clock, 8000 MHz mem clock.
 i7 6700k 4.2 GHz boost clock.
 [Source](https://gist.github.com/erikbern/78ba519b97b440e10640#gistcomment-1849685)
 
-_Source 1 and 2:_   
+_Source 2 and 3:_   
 Geforce TitanX, Core Clock 1127 MHz ; 3072 CUDA Cores; no CPU info.
 [Source](http://d.hatena.ne.jp/shi3z/20151122/1448150781)
 
-_Source 3:_  
+_Source 4:_  
 GeForce GTX 970 (4 Gbyte RAM and 1.253 GHz clock rate, 7Ghz memory clock rate) with 1664 CUDA Cores  
 CPU: i7-3770K CPU @ 3.50GHz  CPU has 8 threads and 4 cores  
 [Source](http://qiita.com/naomi7325/items/789b256a2c61dbe8ed00)  
 
-_Source 4 & 5:_  
+_Source 5 & 6:_  
 On a g2.2xlarge: step 100, loss = 4.50 (325.2 examples/sec; 0.394 sec/batch)  
 1x NVIDIA GRID K520 GPUs, each with 1,536 CUDA and 8 cores  Intel Xeon E5-2670
 
@@ -51,7 +51,7 @@ doesn't seem like it is able to use the 4 GPU cards unfortunately :(
 [Source](https://gist.github.com/erikbern/78ba519b97b440e10640) and
 [EC2 defs](https://aws.amazon.com/ec2/instance-types/)  
 
-_Source 6 & 7:_  
+_Source 7 & 8:_  
 On a single Tesla K40, cifar10_train.py processes a single batch of 128 images
 in 0.25-0.35 sec (i.e. 350 - 600 images /sec). The model reaches ~86%
 accuracy after 100K steps in 8 hours of training time. ([source](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/models/image/cifar10/cifar10_eval.py))
@@ -62,10 +62,10 @@ System        | Step Time (sec/batch)  |     Accuracy
 1 Tesla K40m  | 0.25-0.35              | ~86% at 100K steps (4 hours)  
 [Source](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py)  
 
-_Source 8:_  
+_Source 9:_  
 Core i7-2600K 4.2 GHz (2011) CPU only running Oracle Virtual Box with Ubuntu 13 (EOL)
 
-_Source 9:_  
+_Source 10:_  
 Four [Tesla K20m](http://www.thinkmate.com/product/nvidia/900-22081-0010-000) each with 2496 CUDA Cores  
 [source](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_multi_gpu_train.py)
 
