@@ -11,6 +11,7 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 
 | Num | Platform              | examples/sec | sec/batch | Price               | Perf/$  |
 |-----|-----------------------|--------------|-----------|---------------------|---------|
+| 0   | GTX 1080              | 1780.0       |  0.072    | price: $814         | 2.19    |
 | 1   | GTX 1070              | 1733.1       |  0.074    | price: $449         | 3.85    |
 | 2   | 2x Geforce TitanX     | 796.7        |  0.161    | price: $2060        | 0.38    |
 | 3   | 1x Geforce TitanX     | 550.1        |  0.233    | price: $1030        | 0.53    |
@@ -25,6 +26,11 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with **i7-3770K & GTX 970** will give you the best bang for the buck. The fastest is the computer with 2x Nvidia Titan X for private use and  4 Tesla cards for business use.  
 
 Now the table above is just for academic exercises, system costs are at least double the price, and of course energy costs will eat away personal budgets very quickly. A Titan X under full power consumes around [250 Watts](http://www.tomshardware.com/reviews/nvidia-geforce-gtx-titan-x-gm200-maxwell,4091-5.html) meaning 4 cards under full power will eat 1 kW. Meaning if the computer runs full load for 20h a day it will consume 20kWh (kilo Watt hours). Energy costs will be 20 kWh × $0.05f/kWh = $1.00 in the US per day. For 360 days = 360 bucks. Thats just the GPUs and not the whole system. 
+
+_Source 0:_   
+Zotac GTX 1080 AMP Extreme, 2560 CUDA cores, 1771 MHz core clock, 10000 MHz mem clock. i7 930 3.8 GHz boost clock.
+step 100000, loss = 0.72 (1780.0 examples/sec; 0.072 sec/batch); time: 2h 5m.
+[Source](https://gist.github.com/erikbern/78ba519b97b440e10640#gistcomment-1866020)
 
 _Source 1:_   
 Asus GTX 1070 Strix, 1920 CUDA cores, 1860 MHz core clock, 8000 MHz mem clock.
