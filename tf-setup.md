@@ -18,7 +18,7 @@ Recommended installation of tensorflow under WINDOWS:
 
 ### **TensorFlow with Docker installation Ubuntu LTE**
 
-Many packages can fail, will fail. TF is no exception, with a large number of dependencies and libraries it surely will fail. Using docker visualization is probably the safest way to play around with TF. Docker should work under all OS. I use Ubuntu for brevety, but CentOS or El Capitan should work too.
+Many packages can fail, will fail. TF is no exception, with a large number of dependencies and libraries it surely will fail. Using docker visualization is probably the safest way to play around with TF. Docker should work under all OS. I use Ubuntu for brevity, but CentOS or El Capitan should work too.
 
 1) Install docker (OS and version dependent and quite complicated)  
 http://docs.docker.com/engine/installation/ubuntulinux/
