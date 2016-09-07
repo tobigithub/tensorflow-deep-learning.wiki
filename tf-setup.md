@@ -197,7 +197,7 @@ http://www.cnblogs.com/ahauzyy/p/4957520.html
 
 Currently (Nov 2015) tensorflow depends on Python 2.7 and Bazel (make environment from Google) and pip (python package manager tool) and CUDA (NVIDIA GPU library). That means platforms that utilized Python 3.1 or OSs that have no binaries for Bazel or computers with AMD GPUs are doomed. In principle. 
 
-As of August 2016 TensorFlow also supports Python 3.3. The installation procedures can be found (here)[https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html]
+As of August 2016 TensorFlow also supports Python 3.3. The installation procedures can be found here: [https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html]
 
 Also some of the required python packages are not installed by default or by the setups mentioned above. Here docker may help. The cifar10 and MNist examples probably run fine, others may fail. None of the above solutions is fail-safe. What is missing? A working VM image probably.
 
