@@ -43,4 +43,6 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * [Rakuten](http://global.rakuten.com/corp/careers/lp/data_scientist_jp/) - Data scientist at RAKUTEN in Japan, much fun!
 
+* [Baidu](http://usa.baidu.com/careers/) - ML artists at Baidu
+
 * [One year as data scientist](http://varianceexplained.org/r/year_data_scientist/) - Blog post and personal experience from David Robinson at StackOverFlow (Stack Exchange Inc.)
