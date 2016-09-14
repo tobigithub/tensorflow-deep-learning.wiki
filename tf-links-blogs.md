@@ -41,3 +41,4 @@ This page collects some of the recent interesting articles regarding the release
 * [DMTK](http://www.dmtk.io/) - Distributed Machine Learning Toolkit by Microsoft
 * [CNTK](https://www.cntk.ai/) - Computational Network Toolkit by Microsoft
 * [SystemML](https://developer.ibm.com/open/systemml/) - SystemML using the Declarative Machine Learning (DML) by IBM
+* [PaddlePaddle](https://github.com/baidu/Paddle) - PaddlePaddle the PArallel Distributed Deep LEarning by Baidu
