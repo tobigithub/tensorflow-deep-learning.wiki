@@ -1,14 +1,11 @@
 Well, I got news for you, [pigeons](http://www.theguardian.com/society/2015/nov/19/pigeons-can-identify-cancerous-tissue-on-x-rays-study-finds) are smarter than artificial intelligence (AI) algorithms. So why bother becoming a data scientist and applying AI and machine learning algorithms? Because demand is high, unless [pigeons](http://www.nbcnews.com/health/health-news/bird-brain-pigeons-make-good-pathologists-study-finds-n465787) take over. 
 
-### So what do data scientists do? 
-They try to make sense out of the soup ([source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8)). From big data interpretations (what does that mean?), to language recognition, cancer research, image classification, credit analysis, emerging trend analysis to paranoids monitoring. Anything that can be solved with statistics, visualizations, machine learning and AI applications.
-
 
 ![RAKUTEN](https://cloud.githubusercontent.com/assets/2569565/17391459/1e9ca722-59cb-11e6-9811-c38878ef2d7f.JPG)
 (Picture: Courtesy of RAKUTEN)
 
-
-
+### So what do data scientists do? 
+They try to make sense out of the soup ([source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8)). From big data interpretations (what does that mean?), to language recognition, cancer research, image classification, credit analysis, emerging trend analysis to paranoids monitoring. Anything that can be solved with statistics, visualizations, machine learning and AI applications.
 
 ### How much does a data scientists earn?
 
@@ -47,5 +44,6 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 
 ### Some blog posts for career endeavors into data sciences
+
 * [How to become a data scientist?](http://www.kdnuggets.com/2016/08/become-data-scientist-part-1.html) - An interesting article hosted at KDNuggets
 * [One year as data scientist](http://varianceexplained.org/r/year_data_scientist/) - Blog post and personal experience from David Robinson at StackOverFlow (Stack Exchange Inc.)
