@@ -139,4 +139,6 @@ LINKS:
 
 [AI gains](https://github.com/soumith/convnet-benchmarks/issues/56) - Looking back at performance gains in deep learning systems by Soumith Chintala from FaceBook AI
 
+[BIDMach](https://github.com/BIDData/BIDMach/wiki/Benchmarks) - Benchmarks from a CPU/GPU machine learning package
+
 
