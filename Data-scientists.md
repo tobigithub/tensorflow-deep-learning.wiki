@@ -9,6 +9,8 @@ They try to make sense out of the soup ([source](https://www.google.com/search?q
 
 ### How much does a data scientists earn?
 
+The table below lists some of the data scientist salaries, KDNuggets has a more realistic breakdown according to cost of living, location and experience, see [salaries by location](http://www.kdnuggets.com/2016/05/data-scientist-salaries-location.html).
+
 | Job Title                | Salary   |
 |--------------------------|----------|
 | Facebook Data Scientist  | $135,098 |
