@@ -44,6 +44,8 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * [Baidu](http://usa.baidu.com/careers/) - ML artists at Baidu
 
+* [jobs@Kaggle](https://www.kaggle.com/jobs) - Job listings featured by the Kaggle machine learning competition platform
+
 
 ### Some blog posts for career endeavors into data sciences
 
