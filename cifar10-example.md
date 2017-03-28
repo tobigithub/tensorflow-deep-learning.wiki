@@ -112,7 +112,7 @@ python cifar10_eval.py
 
 2015-11-23 22:33:43.662213: precision @ 1 = 0.855
 
-```
+````
 
 
 Training result:
