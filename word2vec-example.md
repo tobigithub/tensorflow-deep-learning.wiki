@@ -86,7 +86,7 @@ user	240m20.464s
 sys	24m18.860s
 root@fb729273837c:/tensorflow# 
 
-```
+````
 
 The **final accuracy** for tensorflow word2vec_optimized.py using the text8 corpus and questions-words.txt is 35.7%. The result is not deterministic but changes from time to time in this example. 
 
