@@ -43,4 +43,4 @@ This page collects some of the recent interesting articles regarding the release
 * [CNTK](https://www.cntk.ai/) - Computational Network Toolkit by Microsoft
 * [SystemML](https://developer.ibm.com/open/systemml/) - SystemML using the Declarative Machine Learning (DML) by IBM
 * [PaddlePaddle](https://github.com/baidu/Paddle) - PaddlePaddle the PArallel Distributed Deep LEarning by Baidu
-* [Caffe2](https://caffe2.ai/) - Facebook Lightweight, Modular, and Scalable Deep Learning Framework using GPUs 
+* [Caffe2](https://caffe2.ai/) - Facebook supported Lightweight, Modular, and Scalable Deep Learning Framework using GPUs 
