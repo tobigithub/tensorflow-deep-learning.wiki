@@ -3,8 +3,7 @@
 ----
 
 ### **WINDOWS installation**
-
-TensorFlow is not available under Windows. There are only virtual machine options. Or this [docker hack](https://caffinc.github.io/2015/11/tensorflow-windows/). Well its not rally a hack it just installs a docker linux VM and proceeds from there. The problem with using VMs is that no CUDA or OPENCL driver is available (yet) that can pass native GPU instructions through the VM layer. That means tensorflow with GPU option will compile, but will not be able to use the GPU in an virtual machine (VM). 
+Tensorflow is now available under Windows even with CUDA support. Currently TF requires python version 3.5 under Windows. See more here [TF Windows](https://developers.googleblog.com/2016/11/tensorflow-0-12-adds-support-for-windows.html). That was not always the case. TensorFlow is was originally not available under Windows. There were only virtual machine options. Or this [docker hack](https://caffinc.github.io/2015/11/tensorflow-windows/). Well its not rally a hack it just installs a docker linux VM and proceeds from there. The problem with using VMs is that no CUDA or OPENCL driver is available (yet) that can pass native GPU instructions through the VM layer. That means tensorflow with GPU option will compile, but will not be able to use the GPU in an virtual machine (VM). 
 
 Recommended installation of tensorflow under WINDOWS: 
 
