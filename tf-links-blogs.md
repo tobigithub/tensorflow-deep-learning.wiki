@@ -2,6 +2,7 @@ This page collects some of the recent interesting articles regarding the release
 
 
 ### TF Links
+* [Google Cloud TPU](https://cloud.google.com/tpu/) - //May 2017// Google makes powerful cloud TPU available to researchers  [(1000 TPUs)](https://www.tensorflow.org/tfrc/) [(Background)](https://arstechnica.com/information-technology/2017/05/google-brings-45-teraflops-tensor-flow-processors-to-its-compute-cloud/)
 * [TF-Slim](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/contrib/slim) - a simplified and lightweight package to train TF models ([Google Blog](https://research.googleblog.com/2016/08/tf-slim-high-level-library-to-define.html))
 * [Tensorflow TPU](https://cloudplatform.googleblog.com/2016/05/Google-supercharges-machine-learning-tasks-with-custom-chip.html) - a custom ASIC or application-specific integrated circuit, that is specifically designed for running TensorFlow  very efficiently (not 4U very soon, CPU <> GPU <> FPGA <> ASIC) check performance per Watt ([Video](https://www.youtube.com/watch?v=ae97jo4wtis))
 * [Parsey McParseface and SyntaxNet](https://github.com/tensorflow/models/tree/master/syntaxnet) - a syntactic parser that can identify the constructs of English sentences ([blog](http://googleresearch.blogspot.fr/2016/05/announcing-syntaxnet-worlds-most.html))
