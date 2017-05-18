@@ -2,9 +2,10 @@ This page collects some of the recent interesting articles regarding the release
 
 
 ### TF Links
-* [Google Cloud TPU](https://cloud.google.com/tpu/) - //May 2017// Google makes powerful cloud TPU available to researchers  [(1000 TPUs)](https://www.tensorflow.org/tfrc/) [(Background)](https://arstechnica.com/information-technology/2017/05/google-brings-45-teraflops-tensor-flow-processors-to-its-compute-cloud/)
+* [Google Cloud TPU](https://cloud.google.com/tpu/) - //May 2017// Google makes powerful cloud TPU available to researchers  [(1000 TPUs)](https://www.tensorflow.org/tfrc/) [(Background)](https://arstechnica.com/information-technology/2017/05/google-brings-45-teraflops-tensor-flow-processors-to-its-compute-cloud/) and here is some hardware and performance info from Norman P. Jouppi [(Background2)](https://www.nextplatform.com/2017/04/05/first-depth-look-googles-tpu-architecture/) [(PDF)](https://arxiv.org/ftp/arxiv/papers/1704/1704.04760.pdf)
+
 * [TF-Slim](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/contrib/slim) - a simplified and lightweight package to train TF models ([Google Blog](https://research.googleblog.com/2016/08/tf-slim-high-level-library-to-define.html))
-* [Tensorflow TPU](https://cloudplatform.googleblog.com/2016/05/Google-supercharges-machine-learning-tasks-with-custom-chip.html) - a custom ASIC or application-specific integrated circuit, that is specifically designed for running TensorFlow  very efficiently (not 4U very soon, CPU <> GPU <> FPGA <> ASIC) check performance per Watt ([Video](https://www.youtube.com/watch?v=ae97jo4wtis))
+* [Tensorflow TPU](https://cloudplatform.googleblog.com/2016/05/Google-supercharges-machine-learning-tasks-with-custom-chip.html) - a custom ASIC or application-specific integrated circuit, that is specifically designed for running TensorFlow  very efficiently (CPU <> GPU <> FPGA <> ASIC) check performance per Watt ([Video](https://www.youtube.com/watch?v=ae97jo4wtis))
 * [Parsey McParseface and SyntaxNet](https://github.com/tensorflow/models/tree/master/syntaxnet) - a syntactic parser that can identify the constructs of English sentences ([blog](http://googleresearch.blogspot.fr/2016/05/announcing-syntaxnet-worlds-most.html))
 * [TensorFlow PlayGround](http://playground.tensorflow.org) - tinker with a Neural Network (it will eat **your** CPU) a really cool, visual and mind-bending software implementation
 
