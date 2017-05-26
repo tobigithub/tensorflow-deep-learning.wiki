@@ -5,7 +5,7 @@ The [cifar10.py example](https://tensorflow.googlesource.com/tensorflow/+/master
 Wikipedia catdog: Peter Hannan Productions.
 
 
-Historically seen it is interesting that tensorflow also derives from an older Google project [cuda-convnet](https://code.google.com/p/cuda-convnet2/) which is a high-performance C++/CUDA implementation of convolutional neural networks. On a side note, there was also a the cifar10 Kaggle competition that used the same data set and achived  95.53% accuracy with a different algorithm. Plus the algorithm may help to invoke dreaming in [electric sheep](http://www.iflscience.com/technology/artificial-intelligence-dreams), a reference to this [interesting book] (https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F) by Philip K. Dick and the movie Blade Runner. 
+Historically seen it is interesting that tensorflow also derives from an older Google project [cuda-convnet](https://code.google.com/p/cuda-convnet2/) which is a high-performance C++/CUDA implementation of convolutional neural networks. On a side note, there was also a the cifar10 Kaggle competition that used the same data set and achived  95.53% accuracy with a different algorithm. Plus the algorithm may help to invoke dreaming in [electric sheep](http://www.iflscience.com/technology/artificial-intelligence-dreams), a reference to this [interesting book](https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F) by Philip K. Dick and the movie Blade Runner. 
 
 ----
 
@@ -116,7 +116,7 @@ python cifar10_eval.py
 
 
 Training result:
-According to the official [source code] (https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py.
+According to the official [source code](https://tensorflow.googlesource.com/tensorflow/+/master/tensorflow/models/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py.
 
 ````
 # Source: cifar10_train.py
