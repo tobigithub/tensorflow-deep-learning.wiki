@@ -11,6 +11,7 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 
 | Num | Platform              | examples/sec | sec/batch | Price               | Perf/$  |
 |-----|-----------------------|--------------|-----------|---------------------|---------|
+| 0   | 2x GTX 1080 TI & i7-6900K          | 1780.0       |  0.072    | price: $814         | 2.19    |
 | 0   | GTX 1080              | 1780.0       |  0.072    | price: $814         | 2.19    |
 | 1   | GTX 1070              | 1733.1       |  0.074    | price: $449         | 3.85    |
 | 2   | 2x Geforce TitanX     | 796.7        |  0.161    | price: $2060        | 0.38    |
