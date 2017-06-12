@@ -7,7 +7,7 @@ Benchmarks can be geared towards accuracy, standard deviations/errors, memory co
 ----
 
 ### cifar10
-This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn/index.md) performance covers GPU and CPU performances from November 2015, sources are added below. Some explanation the cifar10 program tries to distinguish camels from pigeons, cats from dogs etc. Example/batch - the higher the better and sec/batch the lower the better. The list is not sorted, thanks to the ... markdown language.
+This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn/index.md) performance covers GPU and CPU performances from November 2015, sources are added below. Some explanation the cifar10 program tries to distinguish camels from pigeons, cats from dogs etc. Example/batch - the higher the better and sec/batch the lower the better. The list can not be sorted, thanks to the ... markdown language.
 
 | Num | Platform              | examples/sec | sec/batch | Price               | Perf/$  |
 |-----|-----------------------|--------------|-----------|---------------------|---------|
@@ -24,13 +24,13 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 | 9   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330         | 0.69    |
 | 10  | 4x NVIDIA Tesla K20M  | NA           |  0.100    | price: $10996       | NA      | 
 
-One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with **i7-3770K & GTX 970** will give you the best bang for the buck. The fastest is the computer with 2x Nvidia Titan X for private use and  4 Tesla cards for business use.  
+One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with **i7-3770K & GTX 970** is the cheapest but also the slowest with CPU only, around 55-fold slower! The fastest computer contains 2x GTX 1080 TI (11 GB RAM), but also uses a fast i7-6900K CPU and intel server SSD. The data needs to be force-fed into the CPU and then into the GPU, so and SSD + fast CPU help + a modern GPU with lots of RAM.
 
 Now the table above is just for academic exercises, system costs are at least double the price, and of course energy costs will eat away personal budgets very quickly. A Titan X under full power consumes around [250 Watts](http://www.tomshardware.com/reviews/nvidia-geforce-gtx-titan-x-gm200-maxwell,4091-5.html) meaning 4 cards under full power will eat 1 kW. Meaning if the computer runs full load for 20h a day it will consume 20kWh (kilo Watt hours). Energy costs will be 20 kWh × $0.05f/kWh = $1.00 in the US per day. For 360 days = 360 bucks. Thats just the GPUs and not the whole system. 
 
 _Source -1:_  
-Core i7-6900K (8 core 3.2 Ghz), 2x  NVIDIA® GeForce® GTX 1080 Ti Founders Edition 11GB GDDR5X (1xHDMI, 3xDP) each 3584 CUDA Cores; total 7168 CUDA cores; 64 GByte RAM PC4-17000 2133MHz DDR4; 480GB Intel® SSD Pro 5400s;  
-Source: http://www.thinkmate.com/systems/workstations/gpx
+Core i7-6900K (8 core 3.2 Ghz), 2x  NVIDIA® GeForce® GTX 1080 Ti Founders Edition 11GB GDDR5X (1xHDMI, 3xDP) each 3584 CUDA Cores; total 7168 CUDA cores; 64 GByte RAM PC4-17000 2133MHz DDR4; 480GB Intel® SSD Pro 5400s; System price: $4500 
+[Source](http://www.thinkmate.com/systems/workstations/gpx)
 
 _Source 0:_   
 Zotac GTX 1080 AMP Extreme, 2560 CUDA cores, 1771 MHz core clock, 10000 MHz mem clock. i7 930 3.8 GHz boost clock.
