@@ -24,7 +24,9 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 | 9   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330         | 0.69    |
 | 10  | 4x NVIDIA Tesla K20M  | NA           |  0.100    | price: $10996       | NA      | 
 
-One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with **i7-3770K & GTX 970** is the cheapest but also the slowest with CPU only, around 20-fold slower! The fastest computer contains 2x GTX 1080 TI Founders Edition with each 11 GB RAM, but also uses a fast i7-6900K CPU and intel server SSD. The data needs to be force-fed from the CPU into the GPU, so SSD + fast CPU + a modern GPU with lost of GPU RAM help.
+One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with a Core i7-2600K0 is the cheapest but also the slowest with CPU only, around 54-times slower! 
+
+The fastest computer contains 2x GTX 1080 TI Founders Edition with each 11 GB RAM, but also uses a fast i7-6900K CPU and intel server SSD. The data needs to be force-fed from the CPU into the GPU, so SSD + fast CPU + a modern GPU with lost of GPU RAM help. However the cifar10 example currently does not scale very well. The same computer with just one GTX 1080 TI Founders Edition (11 GB) runs actually double the performance.
 
 Now the table above is just for academic exercises, system costs are at least double the price, and of course energy costs will eat away personal budgets very quickly. A Titan X under full power consumes around [250 Watts](http://www.tomshardware.com/reviews/nvidia-geforce-gtx-titan-x-gm200-maxwell,4091-5.html) meaning 4 cards under full power will eat 1 kW. Meaning if the computer runs full load for 20h a day it will consume 20kWh (kilo Watt hours). Energy costs will be 20 kWh × $0.05f/kWh = $1.00 in the US per day. For 360 days = 360 bucks. Thats just the GPUs and not the whole system. 
 
