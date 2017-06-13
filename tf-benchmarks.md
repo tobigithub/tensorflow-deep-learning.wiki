@@ -128,17 +128,17 @@ Source: own
 ----
 
 ### mnist
-This is the mnist LeNet-5-like convolutional MNIST model example. It achieves an test error of 0.8%. The TensorFlow tutorials can be downloaded from here [TF models](https://github.com/tensorflow/models/tree/master/tutorials). Loading the data to the GPU takes around 1 minute. Training for 10 epochs with a batch size of 64 on a GeForce GTX 1080 Ti  takes additional 54 seconds.
+This is the mnist LeNet-5-like convolutional MNIST model example. It achieves an test error of 0.8%. The TensorFlow tutorials can be downloaded from here [TF models](https://github.com/tensorflow/models/tree/master/tutorials). Loading the data to the GPU takes around 1 minute. Training for 10 epochs with a batch size of 64 on a GeForce GTX 1080 Ti  takes additional 54 seconds. Only one GPU is utilized.
 
 The benchmark is invoked by calling:
 ```
 $python tutorials/image/mnist/convolutional.py 
 ```
 
-| Num | Platform               | time (min)   |  Price $  |
-|-----|------------------------|--------------|-----------|
-| 1   | GeForce GTX 1080 Ti    | 1:54         |  $800     |
-| 2   |                        |              |           |
+| Num | Platform               | epoch time  | run time (min)   |  Price $  |
+|-----|------------------------|--------------------------------|-----------|
+| 1   | GeForce GTX 1080 Ti    | 5.7 ms      | 1:54 min         |  $800     |
+| 2   |                        |             |                  |           |
 
 _Source 1:_  
 Core i7-6900K (8 core 3.2 Ghz), 2x  NVIDIA® GeForce® GTX 1080 Ti Founders Edition 11GB GDDR5X (1xHDMI, 3xDP) each 3584 CUDA Cores; total 7168 CUDA cores; 64 GByte RAM PC4-17000 2133MHz DDR4; 480GB Intel® SSD Pro 5400s; System price: $4500 
