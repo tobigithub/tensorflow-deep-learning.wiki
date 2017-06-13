@@ -128,7 +128,8 @@ Source: own
 ----
 
 ### mnist
-This is the mnist LeNet-5-like convolutional MNIST model example. It achieves an test error of 0.8%. The TensorFlow tutorials can be downloaded from here [TF models](https://github.com/tensorflow/models/tree/master/tutorials). Loading the data to the GPU takes around 1 minute. Training for 10 epochs with a batch size of 64 on a GeForce GTX 1080 Ti  takes additional 54 seconds. Only one GPU is utilized.
+This is the mnist LeNet-5-like convolutional MNIST model example. It achieves an test error of 0.8%. The TensorFlow tutorials can be downloaded from here [TF models](https://github.com/tensorflow/models/tree/master/tutorials). Loading the data to the GPU takes around 1 minute. Training for 10 epochs with a batch size of 64 on a GeForce GTX 1080 Ti  takes additional 54 seconds. Only one GPU is utilized by this example. When running TF mnist on a 8-core CPU only, the runtime increases to 7 minutes, so the GPU example is roughly 4 times faster (even though batch time is 10-fold faster). TF CPU only was not compiled for SSE4.1, SSE4.2, AVX, AVX2 or FMA.
+
 
 The benchmark is invoked by calling:
 ```
@@ -138,13 +139,15 @@ $python tutorials/image/mnist/convolutional.py
 | Num | Platform               | epoch time  | run time (min)   |  Price $  | 
 |-----|------------------------|-------------|------------------|-----------| 
 | 1   | GeForce GTX 1080 Ti    | 5.7 ms      | 1:54 min         |  $800     | 
-| 2   |                        |             |                  |           | 
+| 2   | Core i7-6900 K         | 52.4 ms     | 7:36 min         |  $900     | 
 
 _Source 1:_  
 Core i7-6900K (8 core 3.2 Ghz), 2x  NVIDIA® GeForce® GTX 1080 Ti Founders Edition 11GB GDDR5X (1xHDMI, 3xDP) each 3584 CUDA Cores; total 7168 CUDA cores; 64 GByte RAM PC4-17000 2133MHz DDR4; 480GB Intel® SSD Pro 5400s; System price: $4500 
 [Source](http://www.thinkmate.com/systems/workstations/gpx)
 
-
+_Source 2:_  
+Core i7-6900K (8 core 3.2 Ghz), 2x  NVIDIA® GeForce® GTX 1080 Ti Founders Edition 11GB GDDR5X (1xHDMI, 3xDP) each 3584 CUDA Cores; total 7168 CUDA cores; 64 GByte RAM PC4-17000 2133MHz DDR4; 480GB Intel® SSD Pro 5400s; System price: $4500 
+[Source](http://www.thinkmate.com/systems/workstations/gpx)
 ----
 LINKS:
 
