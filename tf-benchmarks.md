@@ -135,10 +135,10 @@ The benchmark is invoked by calling:
 $python tutorials/image/mnist/convolutional.py 
 ```
 
-| Num | Platform               | epoch time  | run time (min)   |  Price $  |
-|-----|------------------------|--------------------------------|-----------|
-| 1   | GeForce GTX 1080 Ti    | 5.7 ms      | 1:54 min         |  $800     |
-| 2   |                        |             |                  |           |
+| Num | Platform               | epoch time  | run time (min)   |  Price $  | 
+|-----|------------------------|-------------|------------------|-----------| 
+| 1   | GeForce GTX 1080 Ti    | 5.7 ms      | 1:54 min         |  $800     | 
+| 2   |                        |             |                  |           | 
 
 _Source 1:_  
 Core i7-6900K (8 core 3.2 Ghz), 2x  NVIDIA® GeForce® GTX 1080 Ti Founders Edition 11GB GDDR5X (1xHDMI, 3xDP) each 3584 CUDA Cores; total 7168 CUDA cores; 64 GByte RAM PC4-17000 2133MHz DDR4; 480GB Intel® SSD Pro 5400s; System price: $4500 
