@@ -93,13 +93,14 @@ The benchmark is invoked by calling:
 $python tensorflow/models/image/alexnet/alexnet_benchmark.py
 ```
 
-| Num | Platform            | fwd ms/bat | fwd-bw ms/bat| Price $ | Perf (f+b)/$     |
-|-----|---------------------|--------------|-----------|----------|------------|
-| 1   | Titan X             | 70           | 244       | 1000     | 0.31     |
-| 2   | Tesla K40c          | 145          | 480       | 3000     | 0.21     |
-| 3   | GeForce TITAN X     | 91           | 301       | 1000     | 0.39     |
-| 4   | Geforce GTX TITAN X | 100          | 328       | 1000     | 0.43     |
-| 5   | i7-2600K 4.2 Ghz    | 2456         | 9981      | 330      | 37.69    |
+| Num | Platform            | fwd ms/bat | fwd-bw ms/bat| Price $ | 
+|-----|---------------------|--------------|-----------|----------|
+| 1   | GeForce GTX 1080 Ti | 0.025        | 0.076     | 800      |
+| 1   | Titan X             | 70           | 244       | 1000     |
+| 2   | Tesla K40c          | 145          | 480       | 3000     |
+| 3   | GeForce TITAN X     | 91           | 301       | 1000     |
+| 4   | Geforce GTX TITAN X | 100          | 328       | 1000     |
+| 5   | i7-2600K 4.2 Ghz    | 2456         | 9981      | 330      |
 
 The Sandy-Bridge Core i7-2600K CPU has only 4 cores and 8 threads running at 4.2 Ghz with a maximum DDR3 memory bandwidth of 21 GB/sec. In comparison the Geforce Titan X has around 3072 CUDA cores running at 1.1 Ghz and a maximum memory bandwidth of 336.5 GB/sec. So while the CPU GHz advantage for the CPU is 4:1 and the price advantage is 3:1, the core count disadvantage is 1:768(!) and the memory bandwidth disadvantage for the CPU is 1:16. The global performance disadvantage for the CPU is 1:40, basically the single Geforce Titan X GPU is 40-times faster than the CPU. 
 
@@ -109,6 +110,10 @@ For those compute centers that are not next to a nuclear power plant the perform
 
 It might be interesting to note that the tensorflow based alexnet benchmark is still [10-fold slower](https://github.com/soumith/convnet-benchmarks/issues/66) than the torch and neon deep learning kits.
 
+
+_Source 0:_  
+Core i7-6900K (8 core 3.2 Ghz), 2x  NVIDIA® GeForce® GTX 1080 Ti Founders Edition 11GB GDDR5X (1xHDMI, 3xDP) each 3584 CUDA Cores; total 7168 CUDA cores; 64 GByte RAM PC4-17000 2133MHz DDR4; 480GB Intel® SSD Pro 5400s; System price: $4500 
+[Source](http://www.thinkmate.com/systems/workstations/gpx)
 
 * Source 1 & 2:
 Titan X  and Tesla K40c from tensorflow's alexnet_benchmark.py
@@ -124,6 +129,7 @@ GeForce GTX TITAN X; major: 5 minor: 2; memoryClockRate (GHz) 1.076; Total memor
 * Source 5:
 i7-2600K 4.2 Ghz (4 cores, 8 threads)
 Source: own
+
 
 ----
 
