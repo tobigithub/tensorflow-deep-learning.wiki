@@ -103,6 +103,7 @@ $python tensorflow/models/image/alexnet/alexnet_benchmark.py
 | 5   | i7-2600K 4.2 Ghz    | 2456         | 9981      | 330      |
 | 6   | i7-6900K 3.2 Ghz    | 932          | 2864      | 900      |
 
+Total run time for the CPU only Core I7-6900K (8 core) is 7 minutes.
 
 The Sandy-Bridge Core i7-2600K CPU has only 4 cores and 8 threads running at 4.2 Ghz with a maximum DDR3 memory bandwidth of 21 GB/sec. In comparison the Geforce Titan X has around 3072 CUDA cores running at 1.1 Ghz and a maximum memory bandwidth of 336.5 GB/sec. So while the CPU GHz advantage for the CPU is 4:1 and the price advantage is 3:1, the core count disadvantage is 1:768(!) and the memory bandwidth disadvantage for the CPU is 1:16. The global performance disadvantage for the CPU is 1:40, basically the single Geforce Titan X GPU is 40-times faster than the CPU. 
 
