@@ -162,6 +162,16 @@ Core i7-6900K (8 core 3.2 Ghz), 2x  NVIDIA® GeForce® GTX 1080 Ti Founders Edit
 [Source](http://www.thinkmate.com/systems/workstations/gpx)
 
 ----
+### word2vec
+This is the implementation of the continuous bag-of-words and skip-gram architectures for computing vector representations of words. The tensorflow GPU implementation is missing, other implementations in theano or keras may use GPU acceleration. Hence the current benchmark only runs on CPU. For 15 epochs in the example the accuracy is 36.5%.
+
+
+| Num | Platform                | run time (min)   |  Price $  | 
+|-----|-------------------------|------------------|-----------| 
+| 1   | Core i7-6900K (8 core)  | 23:17 min        |  $900     | 
+| 2   | Core i7-2600K (4 core)  | 36:04 min        |  $300     | 
+
+----
 LINKS:
 
 [ConvNet Benchmarks](https://github.com/soumith/convnet-benchmarks/blob/master/README.md) - benchmarking convolutional neural network implementations such as Narvana or caffe
