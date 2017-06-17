@@ -140,7 +140,7 @@ Core i7-6900K (8 core 3.2 Ghz), 2x  NVIDIA® GeForce® GTX 1080 Ti Founders Edit
 ----
 
 ### mnist
-This is the mnist LeNet-5-like convolutional MNIST model example. It achieves an test error of 0.8%. The TensorFlow tutorials can be downloaded from here [TF models](https://github.com/tensorflow/models/tree/master/tutorials). Loading the data to the GPU takes around 1 minute. Training for 10 epochs with a batch size of 64 on a GeForce GTX 1080 Ti  takes additional 54 seconds. Only one GPU is utilized by this example. When running TF mnist on a 8-core CPU only, the runtime increases to 7 minutes, so the GPU example is roughly 4 times faster (even though batch time is 10-fold faster). TF CPU only was not compiled for SSE4.1, SSE4.2, AVX, AVX2 or FMA.
+This is the mnist LeNet-5-like convolutional MNIST model example. It achieves an test error of 0.8% (lower is better) and a validation error of 0.9% (lower is better). The TensorFlow tutorials can be downloaded from here [TF models](https://github.com/tensorflow/models/tree/master/tutorials). Loading the data to the GPU takes around 1 minute. Training for 10 epochs with a batch size of 64 on a GeForce GTX 1080 Ti takes additional 54 seconds. Only one GPU is utilized by this example. When running TF mnist on a 8-core CPU only, the runtime increases to 7 minutes, so the GPU example is roughly 4 times faster (even though batch time is 10-fold faster). TF CPU only was not compiled for SSE4.1, SSE4.2, AVX, AVX2 or FMA.
 
 
 The benchmark is invoked by calling:
