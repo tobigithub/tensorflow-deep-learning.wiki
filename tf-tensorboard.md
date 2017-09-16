@@ -66,11 +66,10 @@ Once we conveniently click the provided web address we open a browser window whi
 
 The Tensorboard is currently not geared towards general use.  
 1. Explanations are missing in the board, what is logloss, what is entropy, when is higher better, when is lower better.  
-2. Its slow, the local and online versions are slow. Maybe the sampling rates have to be adjusted.  
-3. It may break, there are no inbuilt checks to make sure all required plugins are installed prior use.  
-4. No instant parameter adjustment possible (aka insert graphite rods) nor regulation of the algorithm possible. Its just for visualization.   
-5. For regression, the MSE, RMSE, R2, absolute error are missing.     
-6. For classification, the confusion matrix (sic), FP, FN, TP, TN. accuracy, sensitivity, specificity are missing.  
+2. It may break, there are no inbuilt checks to make sure all required plugins are installed prior use.  
+3. No instant parameter adjustment possible (aka insert graphite rods) nor regulation of the algorithm possible. Its just for visualization.   
+4. For regression, the MSE, RMSE, R2, absolute error are missing (can be added with plugins).     
+5. For classification, the confusion matrix (sic), FP, FN, TP, TN. accuracy, sensitivity, specificity are missing (can be added with plugins).  
 
 If you are comfortable with yourself to step in as novice such as [Homer Simpson](https://en.wikipedia.org/wiki/The_Simpsons) to supervise a nuclear power plant or to land a Boeing 777 - Tensorboard is for you. Or you are a full grown expert in deep learning neural networks then maybe too. The missing explanations are surely a big drawback. Similar to the source code of an operating system with all comments stripped away. Not really useful  for the masses.
 
@@ -79,5 +78,6 @@ If you are comfortable with yourself to step in as novice such as [Homer Simpson
 ### Links
 * [Live Tensorboard](http://tensorflow.org/tensorboard/cifar.html) - A life tensorboard for the cifar example with Tesla K20 and K40
 * [TB examples](http://qiita.com/sergeant-wizard/items/af7a3bd90e786ec982d2) - TensorBoardでスカラのグラフを出力する minimum working examples
+* [Tensorboard API](https://github.com/tensorflow/tensorboard-plugin-example/blob/master/README.md) - Improvements for complex visualizations and plugins (Sept 2017) [Google Blog](https://research.googleblog.com/2017/09/build-your-own-machine-learning.html)
 
  
