@@ -37,6 +37,7 @@ This page collects some of the recent interesting articles regarding the release
 * [DL NNets explained](http://stats.stackexchange.com/questions/114385/what-is-the-difference-between-convolutional-neural-networks-restricted-boltzma) - Autoencoder, Restricted Boltzmann machine and Convolutional Neural Networks compared
 * [AlphaGo](http://www.nature.com/nature/journal/v529/n7587/full/nature16961.html) -  Monte-Carlo tree search with deep neural networks from [DeepMind/Google](http://deepmind.com)
 * [TrueNorth](https://www.ibm.com/blogs/research/2016/09/deep-learning-possible-embedded-systems-thanks-truenorth/) - a fast and energy efficient real time CMOS chip for deep learning from IBM 
+* [Nervana](https://www.intelnervana.com/) - Intels neural network specialty processor, an answer to NVIDIAs Volta GPU.
 
 ### Deep learning systems
 * [Torch](http://torch.ch/) - scientific computing framework with machine learning support with additional modules from  [Facebook AI Research](https://research.facebook.com/blog/879898285375829/fair-open-sources-deep-learning-modules-for-torch/)
