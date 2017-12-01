@@ -54,7 +54,7 @@ The performance curve below for a 8 thread (4 core) core i7-2600K @ 4.2 Ghz show
 
 ![tensorflow-cifar10-cpu-profile](https://cloud.githubusercontent.com/assets/2569565/11321221/5bb0e56c-906b-11e5-8e3c-affd090c6768.PNG)
 
-The program will then run endlessly on a CPU only. I suspected 4 hours on GPU (see benchmarks) and maybe 8 hours on a CPU only tensorflow. So far my hair is growing and getting gray. According to my task manager I am sitting here since 3 days and 6 hours. Well, instead of twiddling my thumbs I read all the tensorflow books (kidding) and learned about the independent but included application [TensorBoard](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard).  
+The program will then run endlessly on a CPU only. I suspected 4 hours on GPU (see [benchmarks](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks)) and maybe 8 hours on a CPU only tensorflow. So far my hair is growing and getting gray. According to my task manager I am sitting here since 3 days and 6 hours. Well, instead of twiddling my thumbs I read all the tensorflow books (kidding) and learned about the independent but included application [TensorBoard](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-tensorboard).  
 
 ```
 2015-11-21 17:11:43.034482: step 108870, loss = 0.59 (218.6 examples/sec; 0.586 sec/batch)
