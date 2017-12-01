@@ -116,7 +116,7 @@ python cifar10_eval.py
 
 
 Training result:
-According to the official [source code](https://github.com/tensorflow/models/blob/master/tutorials/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py.
+According to the official [source code](https://github.com/tensorflow/models/blob/master/tutorials/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py. See the comparison of Tesla and Pascal (1080Ti) chips at the [benchmark page](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks).
 
 ````
 # Source: cifar10_train.py
