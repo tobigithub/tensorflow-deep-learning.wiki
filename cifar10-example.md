@@ -116,18 +116,17 @@ python cifar10_eval.py
 
 
 Training result:
-According to the official [source code](https://github.com/tensorflow/models/blob/master/tutorials/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py. See the comparison of Tesla and Pascal (1080Ti) chips at the [benchmark page](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks).
+According to the official [source code](https://github.com/tensorflow/models/blob/master/tutorials/image/cifar10/cifar10_train.py) the training accuracy with cifar10_train.py achieves ~86% accuracy after 100K steps (256 epochs of data) as judged by cifar10_eval.py. See the comparison of Tesla and Pascal (1080Ti) chips at the [benchmark page](https://github.com/tobigithub/tensorflow-deep-learning/wiki/tf-benchmarks). We can see the tremendous 10-fold speed-up obtained over the years below, plus the prices for comparable consumer CUDA cards have fallen 10-fold. 
 
 ````
 # Source: cifar10_train.py
 Speed: With batch_size 128.
-System         | Step Time (sec/batch)  |     Accuracy                  | Price 
--------------------------------------------------------------------------------------------------
-1x Tesla K20m  | 0.35-0.60              | ~86% at 60K  steps (5 hours)  | $3,200 
-1x Tesla K40m  | 0.25-0.35              | ~86% at 100K steps (4 hours)  | $3,200
-4x Tesla K20m  | ~0.10                  | ~84% at 30K  steps (NA)       | $12,800
-
-2x 1080Ti FE   | 0.11                   | ~86% at 60k  steps (26 min)   | $1,500
+System        | Step Time (sec/batch) | Accuracy                      | Price 
+------------------------------------------------------------------------------------
+1x Tesla K20m | 0.35-0.60             | ~86% at 60K  steps (5 hours)  | $3,200 (2013)
+1x Tesla K40m | 0.25-0.35             | ~86% at 100K steps (4 hours)  | $3,200
+4x Tesla K20m | 0.10                  | ~84% at 30K  steps (NA)       | $12,800
+2x 1080Ti FE  | 0.011                 | ~86% at 60k  steps (26 min)   | $1,500 (2017)
 ````
 
 
