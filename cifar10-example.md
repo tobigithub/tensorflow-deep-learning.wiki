@@ -121,7 +121,7 @@ According to the official [source code](https://github.com/tensorflow/models/blo
 ````
 # Source: cifar10_train.py
 Speed: With batch_size 128.
-System         | Step Time (sec/batch)  |     Accuracy                  | Price (total at Launch)
+System         | Step Time (sec/batch)  |     Accuracy                  | Price 
 -------------------------------------------------------------------------------------------------
 1x Tesla K20m  | 0.35-0.60              | ~86% at 60K  steps (5 hours)  | $3,200 
 1x Tesla K40m  | 0.25-0.35              | ~86% at 100K steps (4 hours)  | $3,200
