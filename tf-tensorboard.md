@@ -73,6 +73,8 @@ The Tensorboard is currently not geared towards general use.
 
 If you are comfortable with yourself to step in as novice such as [Homer Simpson](https://en.wikipedia.org/wiki/The_Simpsons) to supervise a nuclear power plant or to land a Boeing 777 - Tensorboard is for you. Or you are a full grown expert in deep learning neural networks then maybe too. The missing explanations are surely a big drawback. Similar to the source code of an operating system with all comments stripped away. Not really useful  for the masses.
 
+Insertion 2017: The Tensorboard can be used in high abstraction layers, such as [Keras callback functions](https://keras.io/callbacks/) or keras.callbacks.TensorBoard.   
+
 ---
 
 ### Links
