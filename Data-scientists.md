@@ -5,7 +5,7 @@ Well, I got news for you, [pigeons](http://www.theguardian.com/society/2015/nov/
 (Picture: Courtesy of RAKUTEN)
 
 ### So what do data scientists do? 
-They try to make sense out of the soup ([source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8)). From big data interpretations (what does that mean?), to language recognition, cancer research, image classification, credit analysis, emerging trend analysis to paranoids monitoring. Anything that can be solved with statistics, visualizations, machine learning and AI applications.
+They try to make sense out of the soup ([source](https://www.google.com/search?q=what+do+data+scientists+do&ie=utf-8&oe=utf-8)). From big data interpretations (what does that mean?) to self driving cars to language recognition, cancer research, image classification, credit analysis, emerging trend analysis to paranoids monitoring. Anything that can be solved with statistics, visualizations, machine learning and AI applications.
 
 ### How much does a data scientists earn?
 
