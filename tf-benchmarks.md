@@ -24,7 +24,7 @@ This collection of [tensorflow cifar10](http://tensorflow.org/tutorials/deep_cnn
 | 9   | Core i7-2600K 4.2 GHz | 230.8        |  0.555    | price: $330         | 0.69    |
 | 10  | 4x NVIDIA Tesla K20M  | NA           |  0.100    | price: $10996       | NA      | 
 
-One interesting conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with a Core i7-2600K0 is the cheapest but also the slowest with CPU only, around 54-times slower! 
+One interesting not conclusion from the table above is, that with the Tesla K40 you get a premium tag but the performance does not really hold up to the three fold higher price. The desktop computer with a Core i7-2600K0 is the cheapest but also the slowest with CPU only, around 54-times slower! 
 
 The fastest computer contains 2x GTX 1080 TI Founders Edition with each 11 GB RAM, but also uses a fast i7-6900K CPU and intel server SSD. The data needs to be force-fed from the CPU into the GPU, so SSD + fast CPU + a modern GPU with lots of GPU RAM help. However the cifar10 example currently does not scale very well. The same computer with just one GTX 1080 TI Founders Edition (11 GB) runs actually double the performance.
 
