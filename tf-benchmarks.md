@@ -188,6 +188,7 @@ LINKS:
 
 [BIDMach](https://github.com/BIDData/BIDMach/wiki/Benchmarks) - Benchmarks from a CPU/GPU machine learning package
 
-[LambdaLabs] (https://lambdalabs.com/blog/best-gpu-tensorflow-2080-ti-vs-v100-vs-titan-v-vs-1080-ti-benchmark/) - Benchmarks from RTX 2080 Ti, RTX 2080, GTX 1080 Ti, Titan V, Tesla V100 (Oct 2018) via LambdaLabs [XLS](https://docs.google.com/spreadsheets/d/1La55B-AVHSv9LiQcs6GMhUyackNdhJ4WHprUnWfQOxI/edit?usp=sharing)
+[LambdaLabs](https://lambdalabs.com/blog/best-gpu-tensorflow-2080-ti-vs-v100-vs-titan-v-vs-1080-ti-benchmark/) - Benchmarks from RTX 2080 Ti, RTX 2080, GTX 1080 Ti, Titan V, Tesla V100 (Oct 2018) via LambdaLabs 
+[XLS](https://docs.google.com/spreadsheets/d/1La55B-AVHSv9LiQcs6GMhUyackNdhJ4WHprUnWfQOxI/edit?usp=sharing)
 
 
