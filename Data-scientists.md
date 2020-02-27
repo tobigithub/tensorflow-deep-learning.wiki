@@ -51,3 +51,4 @@ They actually work everywhere, insurers, banks, software companies (Yahoo, IBM),
 
 * [How to become a data scientist?](http://www.kdnuggets.com/2016/08/become-data-scientist-part-1.html) - An interesting article hosted at KDNuggets
 * [One year as data scientist](http://varianceexplained.org/r/year_data_scientist/) - Blog post and personal experience from David Robinson at StackOverFlow (Stack Exchange Inc.)
+* [Video: Interview with Triple Grandmaster @ Kaggle](https://www.youtube.com/watch?v=8lniZVqRLA0) - First Kaggle triple grand master Abhishek Thakur
